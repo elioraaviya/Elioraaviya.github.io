@@ -1,51 +1,75 @@
 {
-  "updated": "2026-11-28T05:46:13.723Z",
+  "updated": "2026-11-29T05:45:10.268Z",
   "intersection": [],
   "sports": [
     {
-      "headline": "Nike signs Mexico flag football captain Diana Flores ahead of LA28 Olympic debut",
-      "summary": "Two-time world champion Diana Flores, who captains and plays quarterback for Mexico, has joined Nike as its fourth women's flag football athlete. She will help shape Nike's flag football footwear and apparel. Flag football makes its Olympic debut at LA28, and Nike's $5m girls' flag football grant with the NFL sits behind the push. Nike's own announcement and NBC Sports coverage date from 23 November. The 26 November date used here is the Yahoo Sports/LA Times interview, and Sportico also covered the signing in its 27 November roundup.",
+      "headline": "USWNT clinch 2027 Women's World Cup spot with 8-0 rout of El Salvador",
+      "summary": "The US beat El Salvador 8-0 in the Concacaf W Championship quarterfinal to qualify for the 2027 World Cup in Brazil. Eight goals is the most in a game under coach Emma Hayes. Ashley Sanchez scored a hat-trick in under seven minutes.",
       "sources": [
-        "SportsNewsReport (Yahoo Sports, 26 Nov)",
-        "Sportico",
-        "NBC Sports"
+        "https://espn.com/soccer/story/_/id/50616962/united-states-clinch-women-world-cup-spot"
       ],
-      "date": "2026-11-26",
-      "url": "https://sportsnewsreport.com/stories/diana-flores-signs-with-nike-as-flag-football-prepares-for-olympics-mwti4umh-sz70",
+      "date": "2026-11-27",
+      "url": "https://espn.com/soccer/story/_/id/50616962/united-states-clinch-women-world-cup-spot",
       "scores": {
         "sports": "High",
-        "fashion": "Low",
+        "fashion": "Very low",
+        "marketing": "Low"
+      }
+    },
+    {
+      "headline": "Qatar GP organisers say race is on despite reports the final two Middle East rounds could be cancelled",
+      "summary": "The head of the Qatar Motor and Motorcycle Federation said all preparations are set for the penultimate round. He said no official decision has been issued to cancel the Qatar race or the Abu Dhabi finale. Mercedes' Kimi Antonelli has already clinched the drivers' title.",
+      "sources": [
+        "https://qna.org.qa/en/News-Area/News/2026-11/28/qmmf-president-all-set-for-successful-2026-formula-1-qatar-grand-prix-event"
+      ],
+      "date": "2026-11-28",
+      "url": "https://qna.org.qa/en/News-Area/News/2026-11/28/qmmf-president-all-set-for-successful-2026-formula-1-qatar-grand-prix-event",
+      "scores": {
+        "sports": "High",
+        "fashion": "Very low",
+        "marketing": "Low"
+      }
+    },
+    {
+      "headline": "SEC ran a coordinated media campaign against LSU, emails show",
+      "summary": "Emails obtained through a public records request show the SEC worked with a crisis communications firm. The campaign included interviews and op-eds with national outlets aimed at LSU's eligibility fight. It comes as the conference again weighs expelling LSU.",
+      "sources": [
+        "https://frontofficesports.com/article/sec-coordinated-media-campaign-against-lsu-emails-show/"
+      ],
+      "date": "2026-11-27",
+      "url": "https://frontofficesports.com/article/sec-coordinated-media-campaign-against-lsu-emails-show/",
+      "scores": {
+        "sports": "Medium",
+        "fashion": "Very low",
         "marketing": "Medium"
+      }
+    },
+    {
+      "headline": "Notre Dame nears CFP berth, but its special playoff guarantee is going away",
+      "summary": "A 2024 memorandum of understanding guarantees the Fighting Irish a spot if they finish in the top 12. This is the first and last season it applies, because the playoff expands to 24 teams next season.",
+      "sources": [
+        "https://frontofficesports.com/article/notre-dame-nears-cfp-berth-but-its-special-guarantee-is-going-away/"
+      ],
+      "date": "2026-11-28",
+      "url": "https://frontofficesports.com/article/notre-dame-nears-cfp-berth-but-its-special-guarantee-is-going-away/",
+      "scores": {
+        "sports": "Medium",
+        "fashion": "Very low",
+        "marketing": "Low"
       }
     }
   ],
   "fashion": [
     {
-      "headline": "Fashion Awards 2026: Ncuti Gatwa to host, Yohji Yamamoto to receive Outstanding Achievement Award",
-      "summary": "The British Fashion Council has named Ncuti Gatwa host of the Fashion Awards at the Royal Albert Hall on 30 November. Yohji Yamamoto receives the Outstanding Achievement Award, Awar Odhiang is Model of the Year and Sandra Choi gets a Special Recognition Award. The Designer of the Year nominees include The Row, Saint Laurent, Tom Ford (Haider Ackermann), Chanel, Celine and Givenchy. The event is the main fundraiser for the BFC Foundation.",
+      "headline": "Isabel Marant appoints Therese Lundström as marketing director",
+      "summary": "The French fashion house has named Lundström to lead global marketing strategy, succeeding Sophie Condroyer. She reports to CEO Catherine Jacquet, who took over in June. The hire is part of a wider leadership reshuffle as the brand targets product categories and expansion in Asia.",
       "sources": [
-        "WWD",
-        "FashionUnited"
+        "https://vogueadria.com/isabel-marant-therese-lundstrom/"
       ],
       "date": "2026-11-27",
-      "url": "https://wwd.com/fashion-news/designer-luxury/fashion-awards-2026-yohji-yamamoto-sandra-choi-ncuti-gatwa-1239467155/",
+      "url": "https://vogueadria.com/isabel-marant-therese-lundstrom/",
       "scores": {
-        "sports": "Low",
-        "fashion": "High",
-        "marketing": "Low"
-      }
-    },
-    {
-      "headline": "Martine Rose and Nike unveil the Trax MR, a track-spike-inspired sneaker due in December",
-      "summary": "The Trax MR reworks vintage sprinting spikes into a lifestyle sneaker with an exaggerated, elongated toe. It extends the pair's Shox MR4 collaborations. Rose has also reworked the Nike packaging, adding a vintage-style 'There Is No Finish Line' ad insert shot by Roxy Lee. Reports point to a December 2026 release at about $200. Nike has not yet confirmed the release details.",
-      "sources": [
-        "Pause Magazine",
-        "Sneakers Cartel"
-      ],
-      "date": "2026-11-27",
-      "url": "https://pausemag.co.uk/2026/11/martine-rose-and-nike-introduce-the-new-trax-mr-sneaker/",
-      "scores": {
-        "sports": "Medium",
+        "sports": "Very low",
         "fashion": "High",
         "marketing": "Medium"
       }
