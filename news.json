@@ -1,59 +1,32 @@
 {
-  "updated": "2026-11-29T05:45:10.268Z",
+  "updated": "2026-11-30T05:58:06.466Z",
   "intersection": [],
   "sports": [
     {
-      "headline": "USWNT clinch 2027 Women's World Cup spot with 8-0 rout of El Salvador",
-      "summary": "The US beat El Salvador 8-0 in the Concacaf W Championship quarterfinal to qualify for the 2027 World Cup in Brazil. Eight goals is the most in a game under coach Emma Hayes. Ashley Sanchez scored a hat-trick in under seven minutes.",
+      "headline": "Antonelli wins Qatar Grand Prix as car damage costs Russell a shot at victory",
+      "summary": "Kimi Antonelli took his 10th win of the season at Lusail. Mercedes finished one-two after George Russell lost the lead when debris damaged his car and the team repaired it in the pits. Oscar Piastri was third. Ferrari finished sixth and seventh, which was enough to secure second in the constructors' standings.",
       "sources": [
-        "https://espn.com/soccer/story/_/id/50616962/united-states-clinch-women-world-cup-spot"
+        "Formula1.com",
+        "The Race"
       ],
-      "date": "2026-11-27",
-      "url": "https://espn.com/soccer/story/_/id/50616962/united-states-clinch-women-world-cup-spot",
+      "date": "2026-11-29",
+      "url": "https://www.formula1.com/en/latest/article/antonelli-wins-qatar-grand-prix-as-car-damage-denies-mercedes-team-mate-russell-a-shot-at-victory.61oCN0LccWDDdxuxJJo8nT",
       "scores": {
-        "sports": "High",
+        "sports": "Very high",
         "fashion": "Very low",
         "marketing": "Low"
       }
     },
     {
-      "headline": "Qatar GP organisers say race is on despite reports the final two Middle East rounds could be cancelled",
-      "summary": "The head of the Qatar Motor and Motorcycle Federation said all preparations are set for the penultimate round. He said no official decision has been issued to cancel the Qatar race or the Abu Dhabi finale. Mercedes' Kimi Antonelli has already clinched the drivers' title.",
+      "headline": "Italy win fourth straight Davis Cup, with Musetti and Vavassori beating Alcaraz and Granollers in the deciding doubles",
+      "summary": "Italy beat Spain 2-1 in Bologna after a deciding doubles rubber. Lorenzo Musetti and Simone Vavassori beat Carlos Alcaraz and Marcel Granollers to give Italy a fourth consecutive Davis Cup title.",
       "sources": [
-        "https://qna.org.qa/en/News-Area/News/2026-11/28/qmmf-president-all-set-for-successful-2026-formula-1-qatar-grand-prix-event"
+        "ATP Tour"
       ],
-      "date": "2026-11-28",
-      "url": "https://qna.org.qa/en/News-Area/News/2026-11/28/qmmf-president-all-set-for-successful-2026-formula-1-qatar-grand-prix-event",
+      "date": "2026-11-29",
+      "url": "https://www.atptour.com/en/news/spain-italy-davis-cup-2026-final-doubles",
       "scores": {
         "sports": "High",
-        "fashion": "Very low",
-        "marketing": "Low"
-      }
-    },
-    {
-      "headline": "SEC ran a coordinated media campaign against LSU, emails show",
-      "summary": "Emails obtained through a public records request show the SEC worked with a crisis communications firm. The campaign included interviews and op-eds with national outlets aimed at LSU's eligibility fight. It comes as the conference again weighs expelling LSU.",
-      "sources": [
-        "https://frontofficesports.com/article/sec-coordinated-media-campaign-against-lsu-emails-show/"
-      ],
-      "date": "2026-11-27",
-      "url": "https://frontofficesports.com/article/sec-coordinated-media-campaign-against-lsu-emails-show/",
-      "scores": {
-        "sports": "Medium",
-        "fashion": "Very low",
-        "marketing": "Medium"
-      }
-    },
-    {
-      "headline": "Notre Dame nears CFP berth, but its special playoff guarantee is going away",
-      "summary": "A 2024 memorandum of understanding guarantees the Fighting Irish a spot if they finish in the top 12. This is the first and last season it applies, because the playoff expands to 24 teams next season.",
-      "sources": [
-        "https://frontofficesports.com/article/notre-dame-nears-cfp-berth-but-its-special-guarantee-is-going-away/"
-      ],
-      "date": "2026-11-28",
-      "url": "https://frontofficesports.com/article/notre-dame-nears-cfp-berth-but-its-special-guarantee-is-going-away/",
-      "scores": {
-        "sports": "Medium",
         "fashion": "Very low",
         "marketing": "Low"
       }
@@ -61,19 +34,53 @@
   ],
   "fashion": [
     {
-      "headline": "Isabel Marant appoints Therese Lundström as marketing director",
-      "summary": "The French fashion house has named Lundström to lead global marketing strategy, succeeding Sophie Condroyer. She reports to CEO Catherine Jacquet, who took over in June. The hire is part of a wider leadership reshuffle as the brand targets product categories and expansion in Asia.",
+      "headline": "The Fashion Awards 2026 take place tonight at the Royal Albert Hall, with Yohji Yamamoto and Sandra Choi among the honourees",
+      "summary": "The BFC ceremony in London is hosted by Ncuti Gatwa. Yohji Yamamoto receives the Outstanding Achievement Award, Sandra Choi a Special Recognition Award and Awar Odhiang Model of the Year. Designer of the Year nominees include The Row, Saint Laurent, Tom Ford, Chanel, Celine and Givenchy. The winners of the four open awards will be announced on the night.",
       "sources": [
-        "https://vogueadria.com/isabel-marant-therese-lundstrom/"
+        "Free Press Journal",
+        "Newsminimalist"
       ],
-      "date": "2026-11-27",
-      "url": "https://vogueadria.com/isabel-marant-therese-lundstrom/",
+      "date": "2026-11-29",
+      "url": "https://freepressjournal.in/lifestyle/the-fashion-awards-2026-meet-the-designers-and-creative-talents-in-the-spotlight-this-year",
       "scores": {
-        "sports": "Very low",
-        "fashion": "High",
+        "sports": "Low",
+        "fashion": "Very high",
+        "marketing": "Low"
+      }
+    },
+    {
+      "headline": "Lululemon distances itself from founder Chip Wilson after remarks at a Calgary women's leadership forum",
+      "summary": "Wilson spoke at a forum on 23 November. Attendees say he suggested employers hesitate to hire young women and that men are better suited to run womenswear brands. Some attendees walked out. Lululemon says his views are not the company's and that he has had no direct involvement since leaving its board in 2015. The remarks were first reported by The Globe and Mail and The Guardian. Regional coverage published on 30 November carries the company's response.",
+      "sources": [
+        "Marketing-Interactive",
+        "The Star (Malaysia)",
+        "The Globe and Mail"
+      ],
+      "date": "2026-11-30",
+      "url": "https://www.marketing-interactive.com/lululemon-founder-chip-wilson-under-fire-over-sexist-remarks-at-women-s-leadership-forum",
+      "scores": {
+        "sports": "Low",
+        "fashion": "Medium",
         "marketing": "Medium"
       }
     }
   ],
-  "marketing": []
+  "marketing": [
+    {
+      "headline": "JioStar names Google's Srikant Nayak head of sports marketing, replacing Vikram Passi",
+      "summary": "JioStar has hired Google Asia-Pacific marketing director Srikant Nayak to lead sports marketing. The function covers the IPL and international cricket. Nayak replaces Vikram Passi, who is expected to stay until December. Nayak's appointment continues a run of ex-Google and YouTube executives in JioStar's sports and digital leadership. The company has not officially announced the change.",
+      "sources": [
+        "Exchange4media",
+        "BestMediaInfo",
+        "afaqs"
+      ],
+      "date": "2026-11-29",
+      "url": "https://www.exchange4media.com/people-movement-news/e4mexclusive-jiostar-brings-in-googles-srikant-nayak-to-lead-sports-marketing-160783.html",
+      "scores": {
+        "sports": "Medium",
+        "fashion": "Very low",
+        "marketing": "High"
+      }
+    }
+  ]
 }
