@@ -1,16 +1,30 @@
 {
-  "updated": "2026-11-30T05:58:06.466Z",
-  "intersection": [],
+  "updated": "2026-12-01T07:02:41.049Z",
+  "intersection": [
+    {
+      "headline": "Moncler Grenoble fronts its Fall 2026 campaign with snowboarder Chloe Kim and skier Lucas Pinheiro Braathen",
+      "summary": "The campaign is fronted by brand ambassadors Braathen, Kim and Richard Permin, and uses an Aspen-inspired collection. Moncler Grenoble is also continuing its partnership with Shaun White on a new snowboard collection. It adds a Moon Boot collaboration that blends a snow boot with a cowboy boot. Elite winter-sport athletes are central to the brand's push into mountain performance wear.",
+      "sources": [
+        "WWD"
+      ],
+      "date": "2026-12-01",
+      "url": "https://wwd.com/fashion-news/fashion-features/moncler-grenoble-fall-2026-campaign-aspen-inspired-1239468887/",
+      "scores": {
+        "sports": "Medium",
+        "fashion": "High",
+        "marketing": "High"
+      }
+    }
+  ],
   "sports": [
     {
-      "headline": "Antonelli wins Qatar Grand Prix as car damage costs Russell a shot at victory",
-      "summary": "Kimi Antonelli took his 10th win of the season at Lusail. Mercedes finished one-two after George Russell lost the lead when debris damaged his car and the team repaired it in the pits. Oscar Piastri was third. Ferrari finished sixth and seventh, which was enough to secure second in the constructors' standings.",
+      "headline": "Neymar passes 500 career goals with a double for Santos",
+      "summary": "Neymar scored a free kick and a penalty in Santos' 3-2 win away at Vitoria, taking his career total to 501. The 34-year-old reached the milestone in the penultimate round of the Brazilian Serie A season. Both goals came in the second half, and he also set up the opening goal.",
       "sources": [
-        "Formula1.com",
-        "The Race"
+        "Anadolu Agency"
       ],
-      "date": "2026-11-29",
-      "url": "https://www.formula1.com/en/latest/article/antonelli-wins-qatar-grand-prix-as-car-damage-denies-mercedes-team-mate-russell-a-shot-at-victory.61oCN0LccWDDdxuxJJo8nT",
+      "date": "2026-12-01",
+      "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-1-2026/4143449",
       "scores": {
         "sports": "Very high",
         "fashion": "Very low",
@@ -18,13 +32,27 @@
       }
     },
     {
-      "headline": "Italy win fourth straight Davis Cup, with Musetti and Vavassori beating Alcaraz and Granollers in the deciding doubles",
-      "summary": "Italy beat Spain 2-1 in Bologna after a deciding doubles rubber. Lorenzo Musetti and Simone Vavassori beat Carlos Alcaraz and Marcel Granollers to give Italy a fourth consecutive Davis Cup title.",
+      "headline": "Arsenal hold a six-point lead after a dramatic 2-2 draw with Man City",
+      "summary": "Arsenal drew 2-2 with Manchester City and stayed six points clear at the top of the Premier League. Liverpool were held 1-1 by Everton in the Merseyside derby, and Brighton lost 1-0 at home to Newcastle. The Matchday 12 round produced 33 goals across 10 matches. The source is a regional outlet's weekend round-up.",
       "sources": [
-        "ATP Tour"
+        "Daily Express (Uganda)"
       ],
-      "date": "2026-11-29",
-      "url": "https://www.atptour.com/en/news/spain-italy-davis-cup-2026-final-doubles",
+      "date": "2026-11-30",
+      "url": "https://dailyexpress.co.ug/2026/11/30/premier-league-matchday-12-arsenal-city-draw-man-utd-brentford/",
+      "scores": {
+        "sports": "High",
+        "fashion": "Very low",
+        "marketing": "Low"
+      }
+    },
+    {
+      "headline": "Kieron Pollard becomes T20 cricket's all-time leading run-scorer",
+      "summary": "Pollard passed the T20 career run-scoring record, which myKhel led its December 1 sports bulletin with. The same bulletin reports the India-New Zealand Test series ended level after rain washed out the final day in Christchurch.",
+      "sources": [
+        "myKhel"
+      ],
+      "date": "2026-12-01",
+      "url": "https://www.mykhel.com/more-sports/december-1-sports-bulletin-rain-washes-out-christchurch-test-pollard-creates-t20-history-gukesh-s-460539.html",
       "scores": {
         "sports": "High",
         "fashion": "Very low",
@@ -34,52 +62,53 @@
   ],
   "fashion": [
     {
-      "headline": "The Fashion Awards 2026 take place tonight at the Royal Albert Hall, with Yohji Yamamoto and Sandra Choi among the honourees",
-      "summary": "The BFC ceremony in London is hosted by Ncuti Gatwa. Yohji Yamamoto receives the Outstanding Achievement Award, Sandra Choi a Special Recognition Award and Awar Odhiang Model of the Year. Designer of the Year nominees include The Row, Saint Laurent, Tom Ford, Chanel, Celine and Givenchy. The winners of the four open awards will be announced on the night.",
+      "headline": "Louis Vuitton names Damien Bertrand CEO as Pietro Beccari steps up to chairman",
+      "summary": "LVMH said Bertrand, Louis Vuitton's deputy CEO since June 2025, will take over as CEO on 1 January 2027. Beccari stays on as Louis Vuitton chairman and keeps his role as chairman and CEO of LVMH Fashion Group. The handover comes as the group's biggest brand works to reverse slipping sales, with analysts estimating a 4% sales contraction in the third quarter.",
       "sources": [
-        "Free Press Journal",
-        "Newsminimalist"
+        "WWD",
+        "Business of Fashion",
+        "Mr Magazine"
       ],
-      "date": "2026-11-29",
-      "url": "https://freepressjournal.in/lifestyle/the-fashion-awards-2026-meet-the-designers-and-creative-talents-in-the-spotlight-this-year",
+      "date": "2026-11-30",
+      "url": "https://wwd.com/business-news/human-resources/louis-vuitton-ceo-change-damien-bertrand-1239469017/",
       "scores": {
-        "sports": "Low",
+        "sports": "Very low",
         "fashion": "Very high",
-        "marketing": "Low"
+        "marketing": "Medium"
       }
     },
     {
-      "headline": "Lululemon distances itself from founder Chip Wilson after remarks at a Calgary women's leadership forum",
-      "summary": "Wilson spoke at a forum on 23 November. Attendees say he suggested employers hesitate to hire young women and that men are better suited to run womenswear brands. Some attendees walked out. Lululemon says his views are not the company's and that he has had no direct involvement since leaving its board in 2015. The remarks were first reported by The Globe and Mail and The Guardian. Regional coverage published on 30 November carries the company's response.",
+      "headline": "Fashion Awards 2026: Chanel's Matthieu Blazy named Designer of the Year",
+      "summary": "Blazy won the top prize at London's Royal Albert Hall at the end of his first year at Chanel. Louise Trotter won British Womenswear Designer of the Year for Bottega Veneta and Simone Rocha won British Menswear Designer of the Year. Conner Ives took the Vanguard Award, Awar Odhiang won Model of the Year, and Yohji Yamamoto received the Outstanding Achievement Award.",
       "sources": [
-        "Marketing-Interactive",
-        "The Star (Malaysia)",
-        "The Globe and Mail"
+        "Wallpaper",
+        "Yahoo Life UK",
+        "The Impression"
       ],
       "date": "2026-11-30",
-      "url": "https://www.marketing-interactive.com/lululemon-founder-chip-wilson-under-fire-over-sexist-remarks-at-women-s-leadership-forum",
+      "url": "https://www.wallpaper.com/fashion-beauty/fashion-awards-2026-winners",
       "scores": {
-        "sports": "Low",
-        "fashion": "Medium",
-        "marketing": "Medium"
+        "sports": "Very low",
+        "fashion": "Very high",
+        "marketing": "Low"
       }
     }
   ],
   "marketing": [
     {
-      "headline": "JioStar names Google's Srikant Nayak head of sports marketing, replacing Vikram Passi",
-      "summary": "JioStar has hired Google Asia-Pacific marketing director Srikant Nayak to lead sports marketing. The function covers the IPL and international cricket. Nayak replaces Vikram Passi, who is expected to stay until December. Nayak's appointment continues a run of ex-Google and YouTube executives in JioStar's sports and digital leadership. The company has not officially announced the change.",
+      "headline": "Skims appoints Julia Collier as its first-ever chief marketing officer",
+      "summary": "Collier returns to Skims less than two years after leaving for J.Crew, where she was CMO. She takes a newly created role reporting to CEO Jens Grede, leading global marketing, creative storytelling and cultural strategy. At J.Crew she led the Rollneck and Camp Crew campaigns. WWD broke the story and FashionUnited reported it citing WWD.",
       "sources": [
-        "Exchange4media",
-        "BestMediaInfo",
-        "afaqs"
+        "FashionUnited (citing WWD)",
+        "FashionNetwork",
+        "The Impression"
       ],
-      "date": "2026-11-29",
-      "url": "https://www.exchange4media.com/people-movement-news/e4mexclusive-jiostar-brings-in-googles-srikant-nayak-to-lead-sports-marketing-160783.html",
+      "date": "2026-11-30",
+      "url": "https://fashionunited.com/news/people/julia-collier-returns-to-skims-as-cmo-after-j-crew-stint/2026113075996",
       "scores": {
-        "sports": "Medium",
-        "fashion": "Very low",
-        "marketing": "High"
+        "sports": "Very low",
+        "fashion": "High",
+        "marketing": "Very high"
       }
     }
   ]
