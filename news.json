@@ -1,30 +1,47 @@
 {
-  "updated": "2026-12-01T07:02:41.049Z",
+  "updated": "2026-12-03T04:27:12.484Z",
   "intersection": [
     {
-      "headline": "Moncler Grenoble fronts its Fall 2026 campaign with snowboarder Chloe Kim and skier Lucas Pinheiro Braathen",
-      "summary": "The campaign is fronted by brand ambassadors Braathen, Kim and Richard Permin, and uses an Aspen-inspired collection. Moncler Grenoble is also continuing its partnership with Shaun White on a new snowboard collection. It adds a Moon Boot collaboration that blends a snow boot with a cowboy boot. Elite winter-sport athletes are central to the brand's push into mountain performance wear.",
+      "headline": "Nike Basketball unveils 'Naughty vs. Nice' Christmas collection across eight signature athletes",
+      "summary": "The collection spans A'ja Wilson, Sabrina Ionescu and Caitlin Clark alongside LeBron James, Kevin Durant, Giannis Antetokounmpo, Devin Booker and Ja Morant. Shoes use translucent lenticular materials, zippers and metallic finishes, with Christmas-ornament hangtags. Release is expected around 18 December. This is a seasonal product drop, so it is the weakest item on the list.",
       "sources": [
-        "WWD"
+        "https://sneakerbardetroit.com/nike-basketball-christmas-2026-collection/",
+        "https://sneakernews.com/2026/12/01/nike-basketball-christmas-naughty-nice-collection/"
       ],
       "date": "2026-12-01",
-      "url": "https://wwd.com/fashion-news/fashion-features/moncler-grenoble-fall-2026-campaign-aspen-inspired-1239468887/",
+      "url": "https://sneakerbardetroit.com/nike-basketball-christmas-2026-collection/",
       "scores": {
         "sports": "Medium",
-        "fashion": "High",
-        "marketing": "High"
+        "fashion": "Medium",
+        "marketing": "Medium"
       }
     }
   ],
   "sports": [
     {
-      "headline": "Neymar passes 500 career goals with a double for Santos",
-      "summary": "Neymar scored a free kick and a penalty in Santos' 3-2 win away at Vitoria, taking his career total to 501. The 34-year-old reached the milestone in the penultimate round of the Brazilian Serie A season. Both goals came in the second half, and he also set up the opening goal.",
+      "headline": "Max Verstappen to race the 2027 Rolex 24 at Daytona",
+      "summary": "Red Bull confirmed that the four-time F1 champion will race a Mercedes-AMG GT3 in the GTD Pro class on 30-31 January. It is his first US sports-car race. The announcement follows a November Daytona visit to film content for Red Bull, which gives the move a strong marketing angle.",
       "sources": [
-        "Anadolu Agency"
+        "https://www.nascar.com/news-media/2026/12/02/max-verstappen-to-compete-in-2027-rolex-24-at-daytona/",
+        "https://www.thescore.com/formula1/news/3672512/verstappen-entering-rolex-24-endurance-race-at-daytona",
+        "https://www.jalopnik.com/2333932/max-verstappen-rolex-24-daytona/"
       ],
-      "date": "2026-12-01",
-      "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-1-2026/4143449",
+      "date": "2026-12-02",
+      "url": "https://www.nascar.com/news-media/2026/12/02/max-verstappen-to-compete-in-2027-rolex-24-at-daytona/",
+      "scores": {
+        "sports": "Very high",
+        "fashion": "Very low",
+        "marketing": "High"
+      }
+    },
+    {
+      "headline": "MLB owners lock out players as salary-cap fight begins",
+      "summary": "Owners locked out players just after midnight, freezing player activity and ending the free-agency window. Owners want a hard salary cap and floor, which the players' union opposes. Commissioner Rob Manfred framed the lockout as the best chance to resolve the dispute in the offseason.",
+      "sources": [
+        "https://frontofficesports.com/newsletter/mlb-lockout-day-1/"
+      ],
+      "date": "2026-12-02",
+      "url": "https://frontofficesports.com/newsletter/mlb-lockout-day-1/",
       "scores": {
         "sports": "Very high",
         "fashion": "Very low",
@@ -32,83 +49,180 @@
       }
     },
     {
-      "headline": "Arsenal hold a six-point lead after a dramatic 2-2 draw with Man City",
-      "summary": "Arsenal drew 2-2 with Manchester City and stayed six points clear at the top of the Premier League. Liverpool were held 1-1 by Everton in the Merseyside derby, and Brighton lost 1-0 at home to Newcastle. The Matchday 12 round produced 33 goals across 10 matches. The source is a regional outlet's weekend round-up.",
+      "headline": "US women break world records on opening night of the swimming world championships",
+      "summary": "Kate Douglass lowered her own 200m IM world record to 2:00.55. The US women's 4x100m freestyle relay (Spink, Clark, Walsh, Douglass) won in 3:21.14, a world record. Gretchen Walsh broke her own 50m butterfly record in a semifinal, and Lani Pallister set a 400m freestyle mark of 3:49.35.",
       "sources": [
-        "Daily Express (Uganda)"
+        "https://sports.yahoo.com/olympics/article/2026-world-aquatics-swimming-championships-kate-douglass-gretchen-walsh-and-us-women-break-world-records-on-opening-night-in-beijing-141305622.html"
       ],
-      "date": "2026-11-30",
-      "url": "https://dailyexpress.co.ug/2026/11/30/premier-league-matchday-12-arsenal-city-draw-man-utd-brentford/",
+      "date": "2026-12-01",
+      "url": "https://sports.yahoo.com/olympics/article/2026-world-aquatics-swimming-championships-kate-douglass-gretchen-walsh-and-us-women-break-world-records-on-opening-night-in-beijing-141305622.html",
       "scores": {
-        "sports": "High",
+        "sports": "Very high",
         "fashion": "Very low",
         "marketing": "Low"
       }
     },
     {
-      "headline": "Kieron Pollard becomes T20 cricket's all-time leading run-scorer",
-      "summary": "Pollard passed the T20 career run-scoring record, which myKhel led its December 1 sports bulletin with. The same bulletin reports the India-New Zealand Test series ended level after rain washed out the final day in Christchurch.",
+      "headline": "TGL adds a seventh franchise and a women's league as TMRW Sports passes a $1bn valuation",
+      "summary": "Tiger Woods and Rory McIlroy's indoor golf league added Motor City Golf Club as its seventh team ahead of its third season, which starts 27 December. A parallel women's competition launched in November, and parent company TMRW Sports has finalised a funding round valuing it above $1bn. Ministry of Sport is reporting Front Office Sports' coverage, and I could not retrieve the original FOS article.",
       "sources": [
-        "myKhel"
+        "https://ministryofsport.com/tgl-adds-seventh-franchise-and-launches-womens-league-as-tmrw-sports-valuation-surpasses-1-billion"
       ],
-      "date": "2026-12-01",
-      "url": "https://www.mykhel.com/more-sports/december-1-sports-bulletin-rain-washes-out-christchurch-test-pollard-creates-t20-history-gukesh-s-460539.html",
+      "date": "2026-12-02",
+      "url": "https://ministryofsport.com/tgl-adds-seventh-franchise-and-launches-womens-league-as-tmrw-sports-valuation-surpasses-1-billion",
       "scores": {
         "sports": "High",
         "fashion": "Very low",
-        "marketing": "Low"
+        "marketing": "Medium"
+      }
+    },
+    {
+      "headline": "Bears-Lions leads a run of Thanksgiving NFL ratings records",
+      "summary": "The early Thanksgiving game averaged 50.2 million viewers, the biggest audience ever for that time slot. The holiday tripleheader produced multiple viewership records.",
+      "sources": [
+        "https://frontofficesports.com/article/bears-lions-leads-run-of-thanksgiving-records/"
+      ],
+      "date": "2026-12-02",
+      "url": "https://frontofficesports.com/article/bears-lions-leads-run-of-thanksgiving-records/",
+      "scores": {
+        "sports": "High",
+        "fashion": "Very low",
+        "marketing": "Medium"
       }
     }
   ],
   "fashion": [
     {
-      "headline": "Louis Vuitton names Damien Bertrand CEO as Pietro Beccari steps up to chairman",
-      "summary": "LVMH said Bertrand, Louis Vuitton's deputy CEO since June 2025, will take over as CEO on 1 January 2027. Beccari stays on as Louis Vuitton chairman and keeps his role as chairman and CEO of LVMH Fashion Group. The handover comes as the group's biggest brand works to reverse slipping sales, with analysts estimating a 4% sales contraction in the third quarter.",
+      "headline": "Louis Vuitton promotes Damien Bertrand to CEO",
+      "summary": "Bertrand succeeds Pietro Beccari, who stays on as Louis Vuitton chairman and as CEO of LVMH Fashion Group. BoF frames it as a move by LVMH and its biggest unit as they pursue a turnaround. The link is BoF's luxury topic page, because I could not retrieve the individual article URL.",
       "sources": [
-        "WWD",
-        "Business of Fashion",
-        "Mr Magazine"
+        "https://www.businessoffashion.com/topics/luxury/",
+        "https://us.fashionnetwork.com/"
       ],
-      "date": "2026-11-30",
-      "url": "https://wwd.com/business-news/human-resources/louis-vuitton-ceo-change-damien-bertrand-1239469017/",
-      "scores": {
-        "sports": "Very low",
-        "fashion": "Very high",
-        "marketing": "Medium"
-      }
-    },
-    {
-      "headline": "Fashion Awards 2026: Chanel's Matthieu Blazy named Designer of the Year",
-      "summary": "Blazy won the top prize at London's Royal Albert Hall at the end of his first year at Chanel. Louise Trotter won British Womenswear Designer of the Year for Bottega Veneta and Simone Rocha won British Menswear Designer of the Year. Conner Ives took the Vanguard Award, Awar Odhiang won Model of the Year, and Yohji Yamamoto received the Outstanding Achievement Award.",
-      "sources": [
-        "Wallpaper",
-        "Yahoo Life UK",
-        "The Impression"
-      ],
-      "date": "2026-11-30",
-      "url": "https://www.wallpaper.com/fashion-beauty/fashion-awards-2026-winners",
+      "date": "2026-12-01",
+      "url": "https://www.businessoffashion.com/topics/luxury/",
       "scores": {
         "sports": "Very low",
         "fashion": "Very high",
         "marketing": "Low"
+      }
+    },
+    {
+      "headline": "Chanel's Matthieu Blazy named Designer of the Year at the BFC Fashion Awards",
+      "summary": "Blazy took the top design prize at the British Fashion Council's awards on 1 December. Ellen Mirojnick was also named Costume Designer of the Year. The link is TheIndustry.fashion's homepage, because I could not retrieve the individual article URL.",
+      "sources": [
+        "https://www.theindustry.fashion/",
+        "https://us.fashionnetwork.com/"
+      ],
+      "date": "2026-12-01",
+      "url": "https://www.theindustry.fashion/",
+      "scores": {
+        "sports": "Very low",
+        "fashion": "Very high",
+        "marketing": "Low"
+      }
+    },
+    {
+      "headline": "L'Oréal CFO says Armani must stay independent as the house seeks outside investment",
+      "summary": "L'Oréal's finance chief said on Tuesday that Armani should remain independent even as it looks for outside investment. Separate reporting says the Armani heirs are considering buying a small slice of the house in a stake sale. The first link is BoF's mergers and acquisitions tag page, because I could not retrieve the individual article URL.",
+      "sources": [
+        "https://www.businessoffashion.com/tags/tag/mergers-acquisitions/",
+        "https://us.fashionnetwork.com/"
+      ],
+      "date": "2026-12-02",
+      "url": "https://www.businessoffashion.com/tags/tag/mergers-acquisitions/",
+      "scores": {
+        "sports": "Very low",
+        "fashion": "Very high",
+        "marketing": "Low"
+      }
+    },
+    {
+      "headline": "Celine x Reebok Freestyle Lo named Collaboration of the Year at the FN Achievement Awards",
+      "summary": "The sneaker launched in September and quickly sold out. Reebok reports an immediate sellout in China and strong sell-through in Europe. The Freestyle was the first athletic shoe made for women.",
+      "sources": [
+        "https://wwd.com/footwear-news/shoe-features/celine-reebok-collaboration-of-the-year-award-fnaas-2026-1239474437/"
+      ],
+      "date": "2026-12-01",
+      "url": "https://wwd.com/footwear-news/shoe-features/celine-reebok-collaboration-of-the-year-award-fnaas-2026-1239474437/",
+      "scores": {
+        "sports": "Low",
+        "fashion": "High",
+        "marketing": "Medium"
+      }
+    },
+    {
+      "headline": "Martine Rose and Nike release the MR Trax SP, a new silhouette",
+      "summary": "The shoe merges Nike's 2005 Bowerman Big Brother Track Pike with the 2008 Air Structure Triax 11. Nike says it draws on cofounder Bill Bowerman and the Tigerbelles track team. It released on 2 December on the designer's website.",
+      "sources": [
+        "https://wwd.com/footwear-news/sneaker-news/martine-rose-nike-mr-trax-sp-release-date-1239471363/"
+      ],
+      "date": "2026-12-02",
+      "url": "https://wwd.com/footwear-news/sneaker-news/martine-rose-nike-mr-trax-sp-release-date-1239471363/",
+      "scores": {
+        "sports": "Low",
+        "fashion": "High",
+        "marketing": "Medium"
       }
     }
   ],
   "marketing": [
     {
       "headline": "Skims appoints Julia Collier as its first-ever chief marketing officer",
-      "summary": "Collier returns to Skims less than two years after leaving for J.Crew, where she was CMO. She takes a newly created role reporting to CEO Jens Grede, leading global marketing, creative storytelling and cultural strategy. At J.Crew she led the Rollneck and Camp Crew campaigns. WWD broke the story and FashionUnited reported it citing WWD.",
+      "summary": "Collier returns from J.Crew, where she was CMO and led the Rollneck campaign. She helped build Skims' marketing organisation before its 2019 launch. In the new role she reports to CEO Jens Grede and leads global marketing, creative storytelling and cultural strategy. The announcement was first reported by WWD on 30 November, and I could not retrieve the original. The first link is the 1 December SGB Online article.",
       "sources": [
-        "FashionUnited (citing WWD)",
-        "FashionNetwork",
-        "The Impression"
+        "https://sgbonline.com/skims-names-julia-collier-its-first-chief-marketing-officer/",
+        "https://marketingdive.com/news/skims-hires-familiar-face-for-first-cmo-as-brand-scales-globally/875974",
+        "https://fashionunited.com/news/people/julia-collier-returns-to-skims-as-cmo-after-j-crew-stint/2026113075996"
       ],
-      "date": "2026-11-30",
-      "url": "https://fashionunited.com/news/people/julia-collier-returns-to-skims-as-cmo-after-j-crew-stint/2026113075996",
+      "date": "2026-12-01",
+      "url": "https://sgbonline.com/skims-names-julia-collier-its-first-chief-marketing-officer/",
       "scores": {
         "sports": "Very low",
         "fashion": "High",
-        "marketing": "Very high"
+        "marketing": "High"
+      }
+    },
+    {
+      "headline": "Ad Age names the 25 best ads of 2026 and the best celebrity-brand collaborations",
+      "summary": "Ad Age's year-end analysis covers the best ads of 2026. A second piece recognises four categories of celebrity-brand work, plus the hottest star spokesperson of the year. The link is Ad Age's news page, because I could not retrieve the individual article URLs.",
+      "sources": [
+        "https://adage.com/news/"
+      ],
+      "date": "2026-12-02",
+      "url": "https://adage.com/news/",
+      "scores": {
+        "sports": "Low",
+        "fashion": "Low",
+        "marketing": "High"
+      }
+    },
+    {
+      "headline": "DFS and Just Eat launch 'Just Seats' Christmas partnership",
+      "summary": "Customers can order last-minute DFS chairs through the Just Eat app for four-hour delivery. It is a pilot in London, Manchester and Glasgow, advertised from 2 to 6 December with PR, talent and social support.",
+      "sources": [
+        "https://www.marketingweek.com/christmas-blog-2026/"
+      ],
+      "date": "2026-12-02",
+      "url": "https://www.marketingweek.com/christmas-blog-2026/",
+      "scores": {
+        "sports": "Very low",
+        "fashion": "Very low",
+        "marketing": "High"
+      }
+    },
+    {
+      "headline": "Wonderhood Studios wins DMA Awards grand prix for Greenpeace",
+      "summary": "It is Wonderhood's first-ever DMA Awards grand prix, one of the industry's biggest awards. The link is Decision Marketing's homepage, because I could not retrieve the individual article URL.",
+      "sources": [
+        "https://www.decisionmarketing.co.uk/"
+      ],
+      "date": "2026-12-02",
+      "url": "https://www.decisionmarketing.co.uk/",
+      "scores": {
+        "sports": "Very low",
+        "fashion": "Very low",
+        "marketing": "Medium"
       }
     }
   ]
