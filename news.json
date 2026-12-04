@@ -1,91 +1,125 @@
 {
-  "updated": "2026-12-03T04:27:12.484Z",
+  "updated": "2026-12-04T05:39:57.196Z",
   "intersection": [
     {
-      "headline": "Nike Basketball unveils 'Naughty vs. Nice' Christmas collection across eight signature athletes",
-      "summary": "The collection spans A'ja Wilson, Sabrina Ionescu and Caitlin Clark alongside LeBron James, Kevin Durant, Giannis Antetokounmpo, Devin Booker and Ja Morant. Shoes use translucent lenticular materials, zippers and metallic finishes, with Christmas-ornament hangtags. Release is expected around 18 December. This is a seasonal product drop, so it is the weakest item on the list.",
+      "headline": "Puma signs 15-year-old cricketer Vaibhav Sooryavanshi in a multi-year deal after Virat Kohli's exit",
+      "summary": "Puma announced the association on 3 December as a landmark multi-year partnership. Sooryavanshi will represent the brand across footwear, apparel and accessories, and feature in advertising campaigns. He joins a roster that includes Neymar, Usain Bolt, Charles Leclerc, Armand Duplantis and PV Sindhu. Storyboard18 says the signing shifts Puma's endorsement strategy towards long-term youth investment after Kohli's departure.",
       "sources": [
-        "https://sneakerbardetroit.com/nike-basketball-christmas-2026-collection/",
-        "https://sneakernews.com/2026/12/01/nike-basketball-christmas-naughty-nice-collection/"
+        "https://www.storyboard18.com/brand-marketing/puma-signs-fifteen-year-old-vaibhav-sooryavanshi-in-india-strategy-shift-ws-l-116018.htm",
+        "https://marksmendaily.com/sports/vaibhav-sooryavanshi-puma-endorsement-deal/",
+        "https://www.sportzcraazy.com/vaibhav-sooryavanshi-signs-multi-year-puma-ambassadorship/"
       ],
-      "date": "2026-12-01",
-      "url": "https://sneakerbardetroit.com/nike-basketball-christmas-2026-collection/",
+      "date": "2026-12-03",
+      "url": "https://www.storyboard18.com/brand-marketing/puma-signs-fifteen-year-old-vaibhav-sooryavanshi-in-india-strategy-shift-ws-l-116018.htm",
       "scores": {
-        "sports": "Medium",
+        "sports": "High",
         "fashion": "Medium",
-        "marketing": "Medium"
+        "marketing": "High"
+      }
+    },
+    {
+      "headline": "On's football push with Mbappé: boots developed in his Madrid kitchen, with a women's boot designed for female players",
+      "summary": "On co-CEO David Allemann told AFP the brand is banking on innovation as it develops football boots with the best talent. He described developing the first boot with Mbappé on his kitchen table in Madrid. On has also partnered with Barcelona's Sydney Schertenleib on a women's model that is not just a male boot shrunk down. The Mbappé boot is expected to reach the market in 2027. This adds new detail to a deal first reported in September.",
+      "sources": [
+        "https://www.france24.com/en/live-news/20261202-with-mbapp%C3%A9-on-sportswear-takes-on-football-heavyweights",
+        "https://www.arabnews.com/football/with-mbapp%C3%A9-on-sportswear-takes-on-football-heavyweights-3014915",
+        "https://wisevoter.com/world/2026/12/02/on-partners-kylian-mbappe-football-boots"
+      ],
+      "date": "2026-12-02",
+      "url": "https://www.france24.com/en/live-news/20261202-with-mbapp%C3%A9-on-sportswear-takes-on-football-heavyweights",
+      "scores": {
+        "sports": "High",
+        "fashion": "Medium",
+        "marketing": "High"
       }
     }
   ],
   "sports": [
     {
-      "headline": "Max Verstappen to race the 2027 Rolex 24 at Daytona",
-      "summary": "Red Bull confirmed that the four-time F1 champion will race a Mercedes-AMG GT3 in the GTD Pro class on 30-31 January. It is his first US sports-car race. The announcement follows a November Daytona visit to film content for Red Bull, which gives the move a strong marketing angle.",
+      "headline": "MLB locks out its players after talks on a new collective bargaining agreement fail",
+      "summary": "MLB and its owners locked out the players just after midnight on 2 December, the 10th labour stoppage in modern MLB history. The main dispute is the owners' proposal for a salary cap. On 3 December MLB scrubbed active-player likenesses from its sites, and all 30 team sites now redirect to a stripped-down MLB homepage. No trades or signings can happen during the lockout.",
       "sources": [
-        "https://www.nascar.com/news-media/2026/12/02/max-verstappen-to-compete-in-2027-rolex-24-at-daytona/",
-        "https://www.thescore.com/formula1/news/3672512/verstappen-entering-rolex-24-endurance-race-at-daytona",
-        "https://www.jalopnik.com/2333932/max-verstappen-rolex-24-daytona/"
+        "https://www.mlb.com/news/mlb-lockout-begins-december-2-2026",
+        "https://www.cbssports.com/mlb/news/mlb-cba-negotiations-timeline-2026/",
+        "https://www.espn.com/mlb/story/_/id/50665834/longest-lockout-mlb-history"
       ],
       "date": "2026-12-02",
-      "url": "https://www.nascar.com/news-media/2026/12/02/max-verstappen-to-compete-in-2027-rolex-24-at-daytona/",
+      "url": "https://www.mlb.com/news/mlb-lockout-begins-december-2-2026",
       "scores": {
         "sports": "Very high",
-        "fashion": "Very low",
-        "marketing": "High"
-      }
-    },
-    {
-      "headline": "MLB owners lock out players as salary-cap fight begins",
-      "summary": "Owners locked out players just after midnight, freezing player activity and ending the free-agency window. Owners want a hard salary cap and floor, which the players' union opposes. Commissioner Rob Manfred framed the lockout as the best chance to resolve the dispute in the offseason.",
-      "sources": [
-        "https://frontofficesports.com/newsletter/mlb-lockout-day-1/"
-      ],
-      "date": "2026-12-02",
-      "url": "https://frontofficesports.com/newsletter/mlb-lockout-day-1/",
-      "scores": {
-        "sports": "Very high",
-        "fashion": "Very low",
-        "marketing": "Low"
-      }
-    },
-    {
-      "headline": "US women break world records on opening night of the swimming world championships",
-      "summary": "Kate Douglass lowered her own 200m IM world record to 2:00.55. The US women's 4x100m freestyle relay (Spink, Clark, Walsh, Douglass) won in 3:21.14, a world record. Gretchen Walsh broke her own 50m butterfly record in a semifinal, and Lani Pallister set a 400m freestyle mark of 3:49.35.",
-      "sources": [
-        "https://sports.yahoo.com/olympics/article/2026-world-aquatics-swimming-championships-kate-douglass-gretchen-walsh-and-us-women-break-world-records-on-opening-night-in-beijing-141305622.html"
-      ],
-      "date": "2026-12-01",
-      "url": "https://sports.yahoo.com/olympics/article/2026-world-aquatics-swimming-championships-kate-douglass-gretchen-walsh-and-us-women-break-world-records-on-opening-night-in-beijing-141305622.html",
-      "scores": {
-        "sports": "Very high",
-        "fashion": "Very low",
-        "marketing": "Low"
-      }
-    },
-    {
-      "headline": "TGL adds a seventh franchise and a women's league as TMRW Sports passes a $1bn valuation",
-      "summary": "Tiger Woods and Rory McIlroy's indoor golf league added Motor City Golf Club as its seventh team ahead of its third season, which starts 27 December. A parallel women's competition launched in November, and parent company TMRW Sports has finalised a funding round valuing it above $1bn. Ministry of Sport is reporting Front Office Sports' coverage, and I could not retrieve the original FOS article.",
-      "sources": [
-        "https://ministryofsport.com/tgl-adds-seventh-franchise-and-launches-womens-league-as-tmrw-sports-valuation-surpasses-1-billion"
-      ],
-      "date": "2026-12-02",
-      "url": "https://ministryofsport.com/tgl-adds-seventh-franchise-and-launches-womens-league-as-tmrw-sports-valuation-surpasses-1-billion",
-      "scores": {
-        "sports": "High",
         "fashion": "Very low",
         "marketing": "Medium"
       }
     },
     {
-      "headline": "Bears-Lions leads a run of Thanksgiving NFL ratings records",
-      "summary": "The early Thanksgiving game averaged 50.2 million viewers, the biggest audience ever for that time slot. The holiday tripleheader produced multiple viewership records.",
+      "headline": "Sportico's highest-paid female athletes of 2026: Coco Gauff first, with tennis dominating the list",
+      "summary": "Sportico's list, published 3 December, puts Coco Gauff first at an estimated $41.8m and Serena Williams second at $40.2m. Tennis players take 12 of the top 20 places, and the top 20's combined earnings rose about 16% to roughly $375m. Eileen Gu's Olympic success lifted her to fourth, and WNBA pay and endorsement growth helped Caitlin Clark and Angel Reese. The list is a strong marker of women's sport's commercial progress.",
       "sources": [
-        "https://frontofficesports.com/article/bears-lions-leads-run-of-thanksgiving-records/"
+        "https://www.sportico.com/",
+        "https://particle.news/story/coco-gauff-tops-sporticos-2026-list-as-womens-sports-see-a-commercial-surge",
+        "https://collegefootballnetwork.com/tennis/naomi-osaka-coco-gauff-fans-react-tennis-dominates-highest-paid-female-athletes-list-in-2026/"
       ],
-      "date": "2026-12-02",
-      "url": "https://frontofficesports.com/article/bears-lions-leads-run-of-thanksgiving-records/",
+      "date": "2026-12-03",
+      "url": "https://www.sportico.com/",
       "scores": {
         "sports": "High",
+        "fashion": "Low",
+        "marketing": "High"
+      }
+    },
+    {
+      "headline": "Verstappen confirms Abu Dhabi will be his last race with engineer Gianpiero Lambiase before Lambiase joins McLaren",
+      "summary": "Max Verstappen confirmed the Abu Dhabi Grand Prix will be his last with Gianpiero Lambiase as race engineer, ahead of Lambiase's move to McLaren. Abu Dhabi is the 23rd and final round of the 2026 season. Red Bull and McLaren go into the finale tied on points in the fight for third in the constructors' standings.",
+      "sources": [
+        "https://www.skysports.com/f1/news/13619452/max-verstappen-confirms-abu-dhabi-grand-prix-will-be-final-red-bull-race-for-engineer-gianpiero-lambiase-before-joining-mclaren",
+        "https://www.formula1.com/en/latest/article/need-to-know-the-most-important-facts-stats-and-trivia-ahead-of-the-2026-abu-dhabi-grand-prix.2VoPE7vh4aYnpjowln9nOf"
+      ],
+      "date": "2026-12-03",
+      "url": "https://www.skysports.com/f1/news/13619452/max-verstappen-confirms-abu-dhabi-grand-prix-will-be-final-red-bull-race-for-engineer-gianpiero-lambiase-before-joining-mclaren",
+      "scores": {
+        "sports": "Very high",
+        "fashion": "Very low",
+        "marketing": "Low"
+      }
+    },
+    {
+      "headline": "Temwa Chawinga named African Player of the Year",
+      "summary": "The NWSL's official site reported on 3 December that Temwa Chawinga has been named African Player of the Year. The award adds to the recognition of women's football stars based in the NWSL.",
+      "sources": [
+        "https://www.nwslsoccer.com/"
+      ],
+      "date": "2026-12-03",
+      "url": "https://www.nwslsoccer.com/",
+      "scores": {
+        "sports": "High",
+        "fashion": "Very low",
+        "marketing": "Low"
+      }
+    },
+    {
+      "headline": "Disney+ wants to double or triple its sports rights outside the US and enter at least five new markets",
+      "summary": "Disney wants to double or triple its rights portfolio outside the US as sport becomes more important to Disney+. Speaking at the SportsPro Media Summit in Madrid, Disney's Diego Londono said more acquisitions and further expansion are planned in the next 12 months.",
+      "sources": [
+        "https://www.sportspro.com/broadcast-ott/disney-plus-espn-expansion-europe-december-2026/"
+      ],
+      "date": "2026-12-03",
+      "url": "https://www.sportspro.com/broadcast-ott/disney-plus-espn-expansion-europe-december-2026/",
+      "scores": {
+        "sports": "Medium",
+        "fashion": "Very low",
+        "marketing": "Medium"
+      }
+    },
+    {
+      "headline": "Amazon's Black Friday sports marathon: NBA ratings soar, football flat",
+      "summary": "Front Office Sports reports that Amazon's Black Friday TV ratings were strong for the NBA but flat for football, with the streamer's sports marathon blunted by a runaway Steelers win.",
+      "sources": [
+        "https://frontofficesports.com/"
+      ],
+      "date": "2026-12-03",
+      "url": "https://frontofficesports.com/",
+      "scores": {
+        "sports": "Medium",
         "fashion": "Very low",
         "marketing": "Medium"
       }
@@ -93,44 +127,15 @@
   ],
   "fashion": [
     {
-      "headline": "Louis Vuitton promotes Damien Bertrand to CEO",
-      "summary": "Bertrand succeeds Pietro Beccari, who stays on as Louis Vuitton chairman and as CEO of LVMH Fashion Group. BoF frames it as a move by LVMH and its biggest unit as they pursue a turnaround. The link is BoF's luxury topic page, because I could not retrieve the individual article URL.",
+      "headline": "Alexander McQueen appoints Virginia Burlina as creative director",
+      "summary": "Kering and Alexander McQueen announced that Burlina's appointment took effect on 2 December. Before Margiela she held senior creative roles at Acne Studios and Loewe. She is the third designer to lead the house after its founder. The date of her debut show at London Fashion Week will be announced in due course. Note: the Kering announcement was made on 1 December; the sources listed here were published on 2 and 3 December.",
       "sources": [
-        "https://www.businessoffashion.com/topics/luxury/",
-        "https://us.fashionnetwork.com/"
-      ],
-      "date": "2026-12-01",
-      "url": "https://www.businessoffashion.com/topics/luxury/",
-      "scores": {
-        "sports": "Very low",
-        "fashion": "Very high",
-        "marketing": "Low"
-      }
-    },
-    {
-      "headline": "Chanel's Matthieu Blazy named Designer of the Year at the BFC Fashion Awards",
-      "summary": "Blazy took the top design prize at the British Fashion Council's awards on 1 December. Ellen Mirojnick was also named Costume Designer of the Year. The link is TheIndustry.fashion's homepage, because I could not retrieve the individual article URL.",
-      "sources": [
-        "https://www.theindustry.fashion/",
-        "https://us.fashionnetwork.com/"
-      ],
-      "date": "2026-12-01",
-      "url": "https://www.theindustry.fashion/",
-      "scores": {
-        "sports": "Very low",
-        "fashion": "Very high",
-        "marketing": "Low"
-      }
-    },
-    {
-      "headline": "L'Oréal CFO says Armani must stay independent as the house seeks outside investment",
-      "summary": "L'Oréal's finance chief said on Tuesday that Armani should remain independent even as it looks for outside investment. Separate reporting says the Armani heirs are considering buying a small slice of the house in a stake sale. The first link is BoF's mergers and acquisitions tag page, because I could not retrieve the individual article URL.",
-      "sources": [
-        "https://www.businessoffashion.com/tags/tag/mergers-acquisitions/",
-        "https://us.fashionnetwork.com/"
+        "https://vogue.ph/lifestyle/news/mcqueen-virginia-burlina-creative-director/",
+        "https://www.theretailbulletin.com/fashion/alexander-mcqueen-appoints-virginia-burlina-as-creative-director-03-12-2026/",
+        "https://us.fashionnetwork.com/news/Margiela-s-virginia-burlina-is-new-creative-chief-of-alexander-mcqueen,1889821.html"
       ],
       "date": "2026-12-02",
-      "url": "https://www.businessoffashion.com/tags/tag/mergers-acquisitions/",
+      "url": "https://vogue.ph/lifestyle/news/mcqueen-virginia-burlina-creative-director/",
       "scores": {
         "sports": "Very low",
         "fashion": "Very high",
@@ -138,59 +143,90 @@
       }
     },
     {
-      "headline": "Celine x Reebok Freestyle Lo named Collaboration of the Year at the FN Achievement Awards",
-      "summary": "The sneaker launched in September and quickly sold out. Reebok reports an immediate sellout in China and strong sell-through in Europe. The Freestyle was the first athletic shoe made for women.",
+      "headline": "LVMH names Damien Bertrand CEO of Louis Vuitton, succeeding Pietro Beccari",
+      "summary": "Bertrand's appointment as Louis Vuitton CEO takes effect on 1 January 2027. He succeeds Pietro Beccari, who stays as chairman and focuses on leading LVMH Fashion Group. Bertrand previously ran Loro Piana. Note: LVMH first announced the move on 30 November or 1 December; the sources listed here were published from 2 December.",
       "sources": [
-        "https://wwd.com/footwear-news/shoe-features/celine-reebok-collaboration-of-the-year-award-fnaas-2026-1239474437/"
+        "https://hypebeast.com/2026/12/louis-vuitton-names-damien-bertrand-chief-executive-officer-news",
+        "https://www.theindustry.fashion/louis-vuitton-damien-bertrand-ceo/",
+        "https://www.storyboard18.com/brand-makers/louis-vuitton-appoints-damien-bertrand-as-ceo-pietro-beccari-to-remain-chairman-ws-l-115906.htm"
       ],
-      "date": "2026-12-01",
-      "url": "https://wwd.com/footwear-news/shoe-features/celine-reebok-collaboration-of-the-year-award-fnaas-2026-1239474437/",
+      "date": "2026-12-02",
+      "url": "https://hypebeast.com/2026/12/louis-vuitton-names-damien-bertrand-chief-executive-officer-news",
       "scores": {
-        "sports": "Low",
-        "fashion": "High",
+        "sports": "Very low",
+        "fashion": "Very high",
         "marketing": "Medium"
       }
     },
     {
-      "headline": "Martine Rose and Nike release the MR Trax SP, a new silhouette",
-      "summary": "The shoe merges Nike's 2005 Bowerman Big Brother Track Pike with the 2008 Air Structure Triax 11. Nike says it draws on cofounder Bill Bowerman and the Tigerbelles track team. It released on 2 December on the designer's website.",
+      "headline": "Prada Group renames itself 1913 Group after the Versace acquisition",
+      "summary": "The Italian luxury group is changing its name to 1913 Group, effective immediately. The change reflects its more global portfolio following the December 2025 Versace acquisition. The Prada brand itself is unchanged and generated roughly two-thirds of group net revenue in 2025. Note: the announcement was made on 1 December; the first source listed here was published on 2 December.",
       "sources": [
-        "https://wwd.com/footwear-news/sneaker-news/martine-rose-nike-mr-trax-sp-release-date-1239471363/"
+        "https://www.dezeen.com/2026/12/02/prada-group-changes-name-1913-group/",
+        "https://www.cnbc.com/2026/12/01/prada-1913-group-name-change.html",
+        "https://www.highsnobiety.com/p/prada-1913-group-new/"
       ],
       "date": "2026-12-02",
-      "url": "https://wwd.com/footwear-news/sneaker-news/martine-rose-nike-mr-trax-sp-release-date-1239471363/",
+      "url": "https://www.dezeen.com/2026/12/02/prada-group-changes-name-1913-group/",
       "scores": {
         "sports": "Low",
-        "fashion": "High",
+        "fashion": "Very high",
         "marketing": "Medium"
+      }
+    },
+    {
+      "headline": "Sir Paul Smith pledges his entire estate to his foundation for emerging creatives",
+      "summary": "Smith and his wife Pauline have pledged to donate his entire estate to Paul Smith's Foundation. The estate includes his interests in Paul Smith Limited, a significant property portfolio and an art collection. He wants the money used for a multidisciplinary building to help emerging creatives build business skills. The Guardian reports the estate is valued at £242m.",
+      "sources": [
+        "https://www.businessoffashion.com/news/luxury/paul-smith-to-donate-estate-to-support-british-talent/",
+        "https://www.drapersonline.com/news/paul-smith-to-donate-estate-to-paul-smiths-foundation"
+      ],
+      "date": "2026-12-03",
+      "url": "https://www.businessoffashion.com/news/luxury/paul-smith-to-donate-estate-to-support-british-talent/",
+      "scores": {
+        "sports": "Very low",
+        "fashion": "High",
+        "marketing": "Low"
       }
     }
   ],
   "marketing": [
     {
-      "headline": "Skims appoints Julia Collier as its first-ever chief marketing officer",
-      "summary": "Collier returns from J.Crew, where she was CMO and led the Rollneck campaign. She helped build Skims' marketing organisation before its 2019 launch. In the new role she reports to CEO Jens Grede and leads global marketing, creative storytelling and cultural strategy. The announcement was first reported by WWD on 30 November, and I could not retrieve the original. The first link is the 1 December SGB Online article.",
+      "headline": "McCann's Singh to succeed Karen Martin as BBH London chief executive in April 2027",
+      "summary": "Campaign reports that McCann's Singh will take over from BBH London chief executive Karen Martin in April 2027. It is a notable agency leadership move.",
       "sources": [
-        "https://sgbonline.com/skims-names-julia-collier-its-first-chief-marketing-officer/",
-        "https://marketingdive.com/news/skims-hires-familiar-face-for-first-cmo-as-brand-scales-globally/875974",
-        "https://fashionunited.com/news/people/julia-collier-returns-to-skims-as-cmo-after-j-crew-stint/2026113075996"
+        "https://www.campaignlive.co.uk/"
       ],
-      "date": "2026-12-01",
-      "url": "https://sgbonline.com/skims-names-julia-collier-its-first-chief-marketing-officer/",
+      "date": "2026-12-03",
+      "url": "https://www.campaignlive.co.uk/",
       "scores": {
         "sports": "Very low",
-        "fashion": "High",
+        "fashion": "Very low",
         "marketing": "High"
       }
     },
     {
-      "headline": "Ad Age names the 25 best ads of 2026 and the best celebrity-brand collaborations",
-      "summary": "Ad Age's year-end analysis covers the best ads of 2026. A second piece recognises four categories of celebrity-brand work, plus the hottest star spokesperson of the year. The link is Ad Age's news page, because I could not retrieve the individual article URLs.",
+      "headline": "Stagwell acquires Future's B2B division for $74m",
+      "summary": "Campaign reports that Stagwell is buying Future's B2B division for $74m. The deal is a notable move in agency and media-group consolidation.",
       "sources": [
-        "https://adage.com/news/"
+        "https://www.campaignlive.co.uk/news"
+      ],
+      "date": "2026-12-03",
+      "url": "https://www.campaignlive.co.uk/news",
+      "scores": {
+        "sports": "Very low",
+        "fashion": "Very low",
+        "marketing": "High"
+      }
+    },
+    {
+      "headline": "Ad Age's 25 best ads of 2026: Nos. 10-6 revealed, including Columbia's Flat Earth challenge",
+      "summary": "This batch features two very different approaches to World Cup advertising, a hugely ambitious video game launch, and a tech company's accessibility series. It also includes Columbia Sportswear's adam&eve campaign challenging Flat Earthers to find the edge of the planet.",
+      "sources": [
+        "https://adage.com/events-awards/year-in-review/2026/aa-25-best-ads-of-2026/"
       ],
       "date": "2026-12-02",
-      "url": "https://adage.com/news/",
+      "url": "https://adage.com/events-awards/year-in-review/2026/aa-25-best-ads-of-2026/",
       "scores": {
         "sports": "Low",
         "fashion": "Low",
@@ -198,31 +234,31 @@
       }
     },
     {
-      "headline": "DFS and Just Eat launch 'Just Seats' Christmas partnership",
-      "summary": "Customers can order last-minute DFS chairs through the Just Eat app for four-hour delivery. It is a pilot in London, Manchester and Glasgow, advertised from 2 to 6 December with PR, talent and social support.",
+      "headline": "Academy Sports + Outdoors turns sporting goods into giant toys in a playful holiday campaign",
+      "summary": "The campaign reimagines sporting goods and outdoor gear as oversized children's toys, poking fun at a tech-heavy holiday shopping season. McGarrah Jessee created it, using childhood nostalgia to position the products as gifts that bring families together.",
       "sources": [
-        "https://www.marketingweek.com/christmas-blog-2026/"
+        "https://adage.com/creativity/creative-strategy-tactics/aa-academy-sports-outdoors-fun-is-the-best-toy/"
       ],
-      "date": "2026-12-02",
-      "url": "https://www.marketingweek.com/christmas-blog-2026/",
+      "date": "2026-12-03",
+      "url": "https://adage.com/creativity/creative-strategy-tactics/aa-academy-sports-outdoors-fun-is-the-best-toy/",
       "scores": {
-        "sports": "Very low",
-        "fashion": "Very low",
+        "sports": "Low",
+        "fashion": "Low",
         "marketing": "High"
       }
     },
     {
-      "headline": "Wonderhood Studios wins DMA Awards grand prix for Greenpeace",
-      "summary": "It is Wonderhood's first-ever DMA Awards grand prix, one of the industry's biggest awards. The link is Decision Marketing's homepage, because I could not retrieve the individual article URL.",
+      "headline": "Study: 76% of marketers to boost spend on out-of-category creators",
+      "summary": "Marketing Week reports that amid market saturation, more marketers are turning to influencers outside their own categories, with statistically significant results across the funnel.",
       "sources": [
-        "https://www.decisionmarketing.co.uk/"
+        "https://www.marketingweek.com/"
       ],
-      "date": "2026-12-02",
-      "url": "https://www.decisionmarketing.co.uk/",
+      "date": "2026-12-03",
+      "url": "https://www.marketingweek.com/",
       "scores": {
         "sports": "Very low",
-        "fashion": "Very low",
-        "marketing": "Medium"
+        "fashion": "Low",
+        "marketing": "High"
       }
     }
   ]
