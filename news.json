@@ -1,32 +1,14 @@
 {
-  "updated": "2026-12-04T05:39:57.196Z",
+  "updated": "2026-12-05T13:54:33.574Z",
   "intersection": [
     {
-      "headline": "Puma signs 15-year-old cricketer Vaibhav Sooryavanshi in a multi-year deal after Virat Kohli's exit",
-      "summary": "Puma announced the association on 3 December as a landmark multi-year partnership. Sooryavanshi will represent the brand across footwear, apparel and accessories, and feature in advertising campaigns. He joins a roster that includes Neymar, Usain Bolt, Charles Leclerc, Armand Duplantis and PV Sindhu. Storyboard18 says the signing shifts Puma's endorsement strategy towards long-term youth investment after Kohli's departure.",
+      "headline": "Puma signs 15-year-old cricket star Vaibhav Sooryavanshi in multi-year deal",
+      "summary": "Puma has signed 15-year-old cricket star Vaibhav Sooryavanshi to a multi-year partnership, making him the brand's newest global athlete. The deal launched with a campaign film, so it is a sports-marketing move aimed at a fast-rising young star.",
       "sources": [
-        "https://www.storyboard18.com/brand-marketing/puma-signs-fifteen-year-old-vaibhav-sooryavanshi-in-india-strategy-shift-ws-l-116018.htm",
-        "https://marksmendaily.com/sports/vaibhav-sooryavanshi-puma-endorsement-deal/",
-        "https://www.sportzcraazy.com/vaibhav-sooryavanshi-signs-multi-year-puma-ambassadorship/"
+        "Storyboard18"
       ],
       "date": "2026-12-03",
-      "url": "https://www.storyboard18.com/brand-marketing/puma-signs-fifteen-year-old-vaibhav-sooryavanshi-in-india-strategy-shift-ws-l-116018.htm",
-      "scores": {
-        "sports": "High",
-        "fashion": "Medium",
-        "marketing": "High"
-      }
-    },
-    {
-      "headline": "On's football push with Mbappé: boots developed in his Madrid kitchen, with a women's boot designed for female players",
-      "summary": "On co-CEO David Allemann told AFP the brand is banking on innovation as it develops football boots with the best talent. He described developing the first boot with Mbappé on his kitchen table in Madrid. On has also partnered with Barcelona's Sydney Schertenleib on a women's model that is not just a male boot shrunk down. The Mbappé boot is expected to reach the market in 2027. This adds new detail to a deal first reported in September.",
-      "sources": [
-        "https://www.france24.com/en/live-news/20261202-with-mbapp%C3%A9-on-sportswear-takes-on-football-heavyweights",
-        "https://www.arabnews.com/football/with-mbapp%C3%A9-on-sportswear-takes-on-football-heavyweights-3014915",
-        "https://wisevoter.com/world/2026/12/02/on-partners-kylian-mbappe-football-boots"
-      ],
-      "date": "2026-12-02",
-      "url": "https://www.france24.com/en/live-news/20261202-with-mbapp%C3%A9-on-sportswear-takes-on-football-heavyweights",
+      "url": "https://storyboard18.com/brand-marketing/puma-signs-fifteen-year-old-cricketer-vaibhav-sooryavanshi-ws-l-115982.htm",
       "scores": {
         "sports": "High",
         "fashion": "Medium",
@@ -36,31 +18,15 @@
   ],
   "sports": [
     {
-      "headline": "MLB locks out its players after talks on a new collective bargaining agreement fail",
-      "summary": "MLB and its owners locked out the players just after midnight on 2 December, the 10th labour stoppage in modern MLB history. The main dispute is the owners' proposal for a salary cap. On 3 December MLB scrubbed active-player likenesses from its sites, and all 30 team sites now redirect to a stripped-down MLB homepage. No trades or signings can happen during the lockout.",
+      "headline": "Sportico: Coco Gauff tops highest-paid female athletes for a fourth straight year as top-20 earnings jump 16%",
+      "summary": "Coco Gauff led a dozen tennis players at $41.8 million, ahead of Serena Williams ($40.2 million). The top 20 earned an estimated $375 million in 2026. More than 20 female athletes made at least $10 million this year, versus just six in 2023. The list shows how far commercial investment in women's sport has grown.",
       "sources": [
-        "https://www.mlb.com/news/mlb-lockout-begins-december-2-2026",
-        "https://www.cbssports.com/mlb/news/mlb-cba-negotiations-timeline-2026/",
-        "https://www.espn.com/mlb/story/_/id/50665834/longest-lockout-mlb-history"
-      ],
-      "date": "2026-12-02",
-      "url": "https://www.mlb.com/news/mlb-lockout-begins-december-2-2026",
-      "scores": {
-        "sports": "Very high",
-        "fashion": "Very low",
-        "marketing": "Medium"
-      }
-    },
-    {
-      "headline": "Sportico's highest-paid female athletes of 2026: Coco Gauff first, with tennis dominating the list",
-      "summary": "Sportico's list, published 3 December, puts Coco Gauff first at an estimated $41.8m and Serena Williams second at $40.2m. Tennis players take 12 of the top 20 places, and the top 20's combined earnings rose about 16% to roughly $375m. Eileen Gu's Olympic success lifted her to fourth, and WNBA pay and endorsement growth helped Caitlin Clark and Angel Reese. The list is a strong marker of women's sport's commercial progress.",
-      "sources": [
-        "https://www.sportico.com/",
-        "https://particle.news/story/coco-gauff-tops-sporticos-2026-list-as-womens-sports-see-a-commercial-surge",
-        "https://collegefootballnetwork.com/tennis/naomi-osaka-coco-gauff-fans-react-tennis-dominates-highest-paid-female-athletes-list-in-2026/"
+        "Sportico",
+        "Just Women's Sports",
+        "USA Today (via AOL)"
       ],
       "date": "2026-12-03",
-      "url": "https://www.sportico.com/",
+      "url": "https://www.sportico.com/personalities/athletes/2026/highest-paid-female-athletes-coco-gauff-serena-williams-1234959884/",
       "scores": {
         "sports": "High",
         "fashion": "Low",
@@ -68,42 +34,27 @@
       }
     },
     {
-      "headline": "Verstappen confirms Abu Dhabi will be his last race with engineer Gianpiero Lambiase before Lambiase joins McLaren",
-      "summary": "Max Verstappen confirmed the Abu Dhabi Grand Prix will be his last with Gianpiero Lambiase as race engineer, ahead of Lambiase's move to McLaren. Abu Dhabi is the 23rd and final round of the 2026 season. Red Bull and McLaren go into the finale tied on points in the fight for third in the constructors' standings.",
+      "headline": "Record opening day of ticket sales for the 2027 Women's World Cup in Brazil",
+      "summary": "FIFA recorded the biggest day of ticket sales in Women's World Cup history, with supporters across 99 countries buying 518,333 tickets in the opening 24 hours. The pass covering Brazil's three group games was gone in 90 minutes. Sales came before any group had been drawn.",
       "sources": [
-        "https://www.skysports.com/f1/news/13619452/max-verstappen-confirms-abu-dhabi-grand-prix-will-be-final-red-bull-race-for-engineer-gianpiero-lambiase-before-joining-mclaren",
-        "https://www.formula1.com/en/latest/article/need-to-know-the-most-important-facts-stats-and-trivia-ahead-of-the-2026-abu-dhabi-grand-prix.2VoPE7vh4aYnpjowln9nOf"
+        "Inside World Football"
       ],
       "date": "2026-12-03",
-      "url": "https://www.skysports.com/f1/news/13619452/max-verstappen-confirms-abu-dhabi-grand-prix-will-be-final-red-bull-race-for-engineer-gianpiero-lambiase-before-joining-mclaren",
+      "url": "https://insideworldfootball.com/2026/12/03/supply-and-demand-record-day-of-sales-for-2027-womens-world-cup-in-brazil",
       "scores": {
         "sports": "Very high",
         "fashion": "Very low",
-        "marketing": "Low"
+        "marketing": "Medium"
       }
     },
     {
-      "headline": "Temwa Chawinga named African Player of the Year",
-      "summary": "The NWSL's official site reported on 3 December that Temwa Chawinga has been named African Player of the Year. The award adds to the recognition of women's football stars based in the NWSL.",
+      "headline": "Michael Johnson's bankrupt Grand Slam Track says creditor payments are coming 'ASAP'",
+      "summary": "Grand Slam Track, the bankrupt track-and-field circuit founded by Olympic legend Michael Johnson, is preparing to begin creditor payments in the coming weeks. This is a development in the fallout of one of athletics' most high-profile commercial experiments.",
       "sources": [
-        "https://www.nwslsoccer.com/"
+        "Sportico"
       ],
-      "date": "2026-12-03",
-      "url": "https://www.nwslsoccer.com/",
-      "scores": {
-        "sports": "High",
-        "fashion": "Very low",
-        "marketing": "Low"
-      }
-    },
-    {
-      "headline": "Disney+ wants to double or triple its sports rights outside the US and enter at least five new markets",
-      "summary": "Disney wants to double or triple its rights portfolio outside the US as sport becomes more important to Disney+. Speaking at the SportsPro Media Summit in Madrid, Disney's Diego Londono said more acquisitions and further expansion are planned in the next 12 months.",
-      "sources": [
-        "https://www.sportspro.com/broadcast-ott/disney-plus-espn-expansion-europe-december-2026/"
-      ],
-      "date": "2026-12-03",
-      "url": "https://www.sportspro.com/broadcast-ott/disney-plus-espn-expansion-europe-december-2026/",
+      "date": "2026-12-04",
+      "url": "https://www.sportico.com/",
       "scores": {
         "sports": "Medium",
         "fashion": "Very low",
@@ -111,13 +62,13 @@
       }
     },
     {
-      "headline": "Amazon's Black Friday sports marathon: NBA ratings soar, football flat",
-      "summary": "Front Office Sports reports that Amazon's Black Friday TV ratings were strong for the NBA but flat for football, with the streamer's sports marathon blunted by a runaway Steelers win.",
+      "headline": "On Location lands two-edition FIFA Women's World Cup hospitality deal for 2027 and 2031",
+      "summary": "On Location secures a two-edition FIFA Women's World Cup hospitality deal, and the tournament will expand to 48 teams and 104 matches. Financial terms have not been disclosed, but the appointment reinforces FIFA's efforts to expand the commercial potential of women's football through premium experiences.",
       "sources": [
-        "https://frontofficesports.com/"
+        "Sportsmint Media"
       ],
-      "date": "2026-12-03",
-      "url": "https://frontofficesports.com/",
+      "date": "2026-12-05",
+      "url": "https://sportsmintmedia.com/on-location-secures-two-edition-fifa-womens-world-cup-hospitality-deal",
       "scores": {
         "sports": "Medium",
         "fashion": "Very low",
@@ -127,31 +78,13 @@
   ],
   "fashion": [
     {
-      "headline": "Alexander McQueen appoints Virginia Burlina as creative director",
-      "summary": "Kering and Alexander McQueen announced that Burlina's appointment took effect on 2 December. Before Margiela she held senior creative roles at Acne Studios and Loewe. She is the third designer to lead the house after its founder. The date of her debut show at London Fashion Week will be announced in due course. Note: the Kering announcement was made on 1 December; the sources listed here were published on 2 and 3 December.",
+      "headline": "Jonathan Anderson stages Dior Pre-Fall 2027 show in Dublin, spotlighting Irish craft and culture",
+      "summary": "Jonathan Anderson scoured Ireland's libraries and museums and tapped local craftspeople, makers and creatives to help him put together his pre-fall 2027 show at the Old Library, Trinity College, Dublin. The show is a high-profile cultural moment for Dior under its creative director.",
       "sources": [
-        "https://vogue.ph/lifestyle/news/mcqueen-virginia-burlina-creative-director/",
-        "https://www.theretailbulletin.com/fashion/alexander-mcqueen-appoints-virginia-burlina-as-creative-director-03-12-2026/",
-        "https://us.fashionnetwork.com/news/Margiela-s-virginia-burlina-is-new-creative-chief-of-alexander-mcqueen,1889821.html"
+        "WWD"
       ],
-      "date": "2026-12-02",
-      "url": "https://vogue.ph/lifestyle/news/mcqueen-virginia-burlina-creative-director/",
-      "scores": {
-        "sports": "Very low",
-        "fashion": "Very high",
-        "marketing": "Low"
-      }
-    },
-    {
-      "headline": "LVMH names Damien Bertrand CEO of Louis Vuitton, succeeding Pietro Beccari",
-      "summary": "Bertrand's appointment as Louis Vuitton CEO takes effect on 1 January 2027. He succeeds Pietro Beccari, who stays as chairman and focuses on leading LVMH Fashion Group. Bertrand previously ran Loro Piana. Note: LVMH first announced the move on 30 November or 1 December; the sources listed here were published from 2 December.",
-      "sources": [
-        "https://hypebeast.com/2026/12/louis-vuitton-names-damien-bertrand-chief-executive-officer-news",
-        "https://www.theindustry.fashion/louis-vuitton-damien-bertrand-ceo/",
-        "https://www.storyboard18.com/brand-makers/louis-vuitton-appoints-damien-bertrand-as-ceo-pietro-beccari-to-remain-chairman-ws-l-115906.htm"
-      ],
-      "date": "2026-12-02",
-      "url": "https://hypebeast.com/2026/12/louis-vuitton-names-damien-bertrand-chief-executive-officer-news",
+      "date": "2026-12-05",
+      "url": "https://wwd.com/fashion-news/fashion-features/jonathan-anderson-irish-culture-dior-pre-fall-2027-dublin-1239482493/",
       "scores": {
         "sports": "Very low",
         "fashion": "Very high",
@@ -159,32 +92,17 @@
       }
     },
     {
-      "headline": "Prada Group renames itself 1913 Group after the Versace acquisition",
-      "summary": "The Italian luxury group is changing its name to 1913 Group, effective immediately. The change reflects its more global portfolio following the December 2025 Versace acquisition. The Prada brand itself is unchanged and generated roughly two-thirds of group net revenue in 2025. Note: the announcement was made on 1 December; the first source listed here was published on 2 December.",
+      "headline": "Authentic Brands Group in exclusive talks to buy True Religion for under $1bn",
+      "summary": "Authentic Brands Group is in exclusive talks to acquire True Religion in a deal that would value the apparel brand at under $1 billion, according to two people familiar with the matter. Using its licensing model, Authentic would buy True Religion's intellectual property and partner with an operator to run the brand's operations. The people cautioned that a deal was not guaranteed. It would follow Authentic's $1bn Lee acquisition in November.",
       "sources": [
-        "https://www.dezeen.com/2026/12/02/prada-group-changes-name-1913-group/",
-        "https://www.cnbc.com/2026/12/01/prada-1913-group-name-change.html",
-        "https://www.highsnobiety.com/p/prada-1913-group-new/"
-      ],
-      "date": "2026-12-02",
-      "url": "https://www.dezeen.com/2026/12/02/prada-group-changes-name-1913-group/",
-      "scores": {
-        "sports": "Low",
-        "fashion": "Very high",
-        "marketing": "Medium"
-      }
-    },
-    {
-      "headline": "Sir Paul Smith pledges his entire estate to his foundation for emerging creatives",
-      "summary": "Smith and his wife Pauline have pledged to donate his entire estate to Paul Smith's Foundation. The estate includes his interests in Paul Smith Limited, a significant property portfolio and an art collection. He wants the money used for a multidisciplinary building to help emerging creatives build business skills. The Guardian reports the estate is valued at £242m.",
-      "sources": [
-        "https://www.businessoffashion.com/news/luxury/paul-smith-to-donate-estate-to-support-british-talent/",
-        "https://www.drapersonline.com/news/paul-smith-to-donate-estate-to-paul-smiths-foundation"
+        "Reuters (via TradingView)",
+        "WWD",
+        "Chain Store Age"
       ],
       "date": "2026-12-03",
-      "url": "https://www.businessoffashion.com/news/luxury/paul-smith-to-donate-estate-to-support-british-talent/",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47D14W:0-authentic-brands-group-in-exclusive-talks-to-buy-true-religion-sources-say/",
       "scores": {
-        "sports": "Very low",
+        "sports": "Low",
         "fashion": "High",
         "marketing": "Low"
       }
@@ -192,72 +110,32 @@
   ],
   "marketing": [
     {
-      "headline": "McCann's Singh to succeed Karen Martin as BBH London chief executive in April 2027",
-      "summary": "Campaign reports that McCann's Singh will take over from BBH London chief executive Karen Martin in April 2027. It is a notable agency leadership move.",
+      "headline": "Ulta Beauty becomes the NFL's first official beauty retail partner in a multi-year deal",
+      "summary": "Ulta Beauty CEO Kecia Steelman announced on Thursday's earnings call that Ulta is the NFL's first and exclusive official beauty retail partner. It is Ulta's first league sponsorship and its biggest bet in sports yet. Ulta gets the rights to use the NFL shield and all 32 team logos. The first major activation is scheduled for Super Bowl LXI in Los Angeles in February 2027.",
       "sources": [
-        "https://www.campaignlive.co.uk/"
+        "Glossy",
+        "NFL",
+        "KTLA"
       ],
       "date": "2026-12-03",
-      "url": "https://www.campaignlive.co.uk/",
+      "url": "https://www.glossy.co/beauty/ulta-beauty-signs-on-as-the-nfls-first-exclusive-beauty-retail-partner/",
+      "scores": {
+        "sports": "Medium",
+        "fashion": "Low",
+        "marketing": "High"
+      }
+    },
+    {
+      "headline": "Marketing Week data: Tesco leads Christmas ad visibility while McDonald's Home Alone spot is most persuasive",
+      "summary": "Tesco's ad starring Roisin Conaty and Anna Maxwell Martin leads on visibility, while McDonald's Home Alone-inspired ad is the most persuasive, data finds. Marketing Week's quarter-final vote on its 12 standout marketing initiatives of 2026 closes on 10 December.",
+      "sources": [
+        "Marketing Week"
+      ],
+      "date": "2026-12-04",
+      "url": "https://www.marketingweek.com/vote-campaign-2026-quarter-final/",
       "scores": {
         "sports": "Very low",
         "fashion": "Very low",
-        "marketing": "High"
-      }
-    },
-    {
-      "headline": "Stagwell acquires Future's B2B division for $74m",
-      "summary": "Campaign reports that Stagwell is buying Future's B2B division for $74m. The deal is a notable move in agency and media-group consolidation.",
-      "sources": [
-        "https://www.campaignlive.co.uk/news"
-      ],
-      "date": "2026-12-03",
-      "url": "https://www.campaignlive.co.uk/news",
-      "scores": {
-        "sports": "Very low",
-        "fashion": "Very low",
-        "marketing": "High"
-      }
-    },
-    {
-      "headline": "Ad Age's 25 best ads of 2026: Nos. 10-6 revealed, including Columbia's Flat Earth challenge",
-      "summary": "This batch features two very different approaches to World Cup advertising, a hugely ambitious video game launch, and a tech company's accessibility series. It also includes Columbia Sportswear's adam&eve campaign challenging Flat Earthers to find the edge of the planet.",
-      "sources": [
-        "https://adage.com/events-awards/year-in-review/2026/aa-25-best-ads-of-2026/"
-      ],
-      "date": "2026-12-02",
-      "url": "https://adage.com/events-awards/year-in-review/2026/aa-25-best-ads-of-2026/",
-      "scores": {
-        "sports": "Low",
-        "fashion": "Low",
-        "marketing": "High"
-      }
-    },
-    {
-      "headline": "Academy Sports + Outdoors turns sporting goods into giant toys in a playful holiday campaign",
-      "summary": "The campaign reimagines sporting goods and outdoor gear as oversized children's toys, poking fun at a tech-heavy holiday shopping season. McGarrah Jessee created it, using childhood nostalgia to position the products as gifts that bring families together.",
-      "sources": [
-        "https://adage.com/creativity/creative-strategy-tactics/aa-academy-sports-outdoors-fun-is-the-best-toy/"
-      ],
-      "date": "2026-12-03",
-      "url": "https://adage.com/creativity/creative-strategy-tactics/aa-academy-sports-outdoors-fun-is-the-best-toy/",
-      "scores": {
-        "sports": "Low",
-        "fashion": "Low",
-        "marketing": "High"
-      }
-    },
-    {
-      "headline": "Study: 76% of marketers to boost spend on out-of-category creators",
-      "summary": "Marketing Week reports that amid market saturation, more marketers are turning to influencers outside their own categories, with statistically significant results across the funnel.",
-      "sources": [
-        "https://www.marketingweek.com/"
-      ],
-      "date": "2026-12-03",
-      "url": "https://www.marketingweek.com/",
-      "scores": {
-        "sports": "Very low",
-        "fashion": "Low",
         "marketing": "High"
       }
     }
