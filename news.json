@@ -1,141 +1,65 @@
 {
-  "updated": "2026-12-05T13:54:33.574Z",
-  "intersection": [
-    {
-      "headline": "Puma signs 15-year-old cricket star Vaibhav Sooryavanshi in multi-year deal",
-      "summary": "Puma has signed 15-year-old cricket star Vaibhav Sooryavanshi to a multi-year partnership, making him the brand's newest global athlete. The deal launched with a campaign film, so it is a sports-marketing move aimed at a fast-rising young star.",
-      "sources": [
-        "Storyboard18"
-      ],
-      "date": "2026-12-03",
-      "url": "https://storyboard18.com/brand-marketing/puma-signs-fifteen-year-old-cricketer-vaibhav-sooryavanshi-ws-l-115982.htm",
-      "scores": {
-        "sports": "High",
-        "fashion": "Medium",
-        "marketing": "High"
-      }
-    }
-  ],
-  "sports": [
-    {
-      "headline": "Sportico: Coco Gauff tops highest-paid female athletes for a fourth straight year as top-20 earnings jump 16%",
-      "summary": "Coco Gauff led a dozen tennis players at $41.8 million, ahead of Serena Williams ($40.2 million). The top 20 earned an estimated $375 million in 2026. More than 20 female athletes made at least $10 million this year, versus just six in 2023. The list shows how far commercial investment in women's sport has grown.",
-      "sources": [
-        "Sportico",
-        "Just Women's Sports",
-        "USA Today (via AOL)"
-      ],
-      "date": "2026-12-03",
-      "url": "https://www.sportico.com/personalities/athletes/2026/highest-paid-female-athletes-coco-gauff-serena-williams-1234959884/",
-      "scores": {
-        "sports": "High",
-        "fashion": "Low",
-        "marketing": "High"
-      }
-    },
-    {
-      "headline": "Record opening day of ticket sales for the 2027 Women's World Cup in Brazil",
-      "summary": "FIFA recorded the biggest day of ticket sales in Women's World Cup history, with supporters across 99 countries buying 518,333 tickets in the opening 24 hours. The pass covering Brazil's three group games was gone in 90 minutes. Sales came before any group had been drawn.",
-      "sources": [
-        "Inside World Football"
-      ],
-      "date": "2026-12-03",
-      "url": "https://insideworldfootball.com/2026/12/03/supply-and-demand-record-day-of-sales-for-2027-womens-world-cup-in-brazil",
-      "scores": {
-        "sports": "Very high",
-        "fashion": "Very low",
-        "marketing": "Medium"
-      }
-    },
-    {
-      "headline": "Michael Johnson's bankrupt Grand Slam Track says creditor payments are coming 'ASAP'",
-      "summary": "Grand Slam Track, the bankrupt track-and-field circuit founded by Olympic legend Michael Johnson, is preparing to begin creditor payments in the coming weeks. This is a development in the fallout of one of athletics' most high-profile commercial experiments.",
-      "sources": [
-        "Sportico"
-      ],
-      "date": "2026-12-04",
-      "url": "https://www.sportico.com/",
-      "scores": {
-        "sports": "Medium",
-        "fashion": "Very low",
-        "marketing": "Medium"
-      }
-    },
-    {
-      "headline": "On Location lands two-edition FIFA Women's World Cup hospitality deal for 2027 and 2031",
-      "summary": "On Location secures a two-edition FIFA Women's World Cup hospitality deal, and the tournament will expand to 48 teams and 104 matches. Financial terms have not been disclosed, but the appointment reinforces FIFA's efforts to expand the commercial potential of women's football through premium experiences.",
-      "sources": [
-        "Sportsmint Media"
-      ],
-      "date": "2026-12-05",
-      "url": "https://sportsmintmedia.com/on-location-secures-two-edition-fifa-womens-world-cup-hospitality-deal",
-      "scores": {
-        "sports": "Medium",
-        "fashion": "Very low",
-        "marketing": "Medium"
-      }
-    }
-  ],
+  "updated": "2026-12-06T14:02:26.424Z",
+  "intersection": [],
+  "sports": [],
   "fashion": [
     {
-      "headline": "Jonathan Anderson stages Dior Pre-Fall 2027 show in Dublin, spotlighting Irish craft and culture",
-      "summary": "Jonathan Anderson scoured Ireland's libraries and museums and tapped local craftspeople, makers and creatives to help him put together his pre-fall 2027 show at the Old Library, Trinity College, Dublin. The show is a high-profile cultural moment for Dior under its creative director.",
+      "headline": "Saint Laurent's Levi's 501 collaboration goes on sale after the CEO confirmed it at BoF VOICES",
+      "summary": "Levi's CEO Michelle Gass confirmed the project on 2 December. The jeans reportedly went on sale on 4 December in three washes, based on a vintage 1970 pair from the Levi's archive. They are sold only through around 50 Saint Laurent boutiques and the website, and no price has been published. Business of Fashion's session report is the original source but was not retrievable, so this release-stage coverage is listed first. Date is approximate (4 December, per the release coverage it cites).",
       "sources": [
-        "WWD"
+        "https://stupiddope.com/2026/12/saint-laurents-levis-501s-are-out-three-named-washes-a-big-e-tab-and-a-vintage-program-at-rive-droite/",
+        "https://www.complex.com/style/a/jaelaniturnerwilliams/levis-saint-laurent-501-collab-michelle-gass",
+        "https://ww.fashionnetwork.com/news/Levi-s-and-saint-laurent-to-team-up-on-exclusive-501-denim-collaboration,1890315.html"
       ],
-      "date": "2026-12-05",
-      "url": "https://wwd.com/fashion-news/fashion-features/jonathan-anderson-irish-culture-dior-pre-fall-2027-dublin-1239482493/",
+      "date": "2026-12-04",
+      "url": "https://stupiddope.com/2026/12/saint-laurents-levis-501s-are-out-three-named-washes-a-big-e-tab-and-a-vintage-program-at-rive-droite/",
       "scores": {
         "sports": "Very low",
-        "fashion": "Very high",
-        "marketing": "Medium"
-      }
-    },
-    {
-      "headline": "Authentic Brands Group in exclusive talks to buy True Religion for under $1bn",
-      "summary": "Authentic Brands Group is in exclusive talks to acquire True Religion in a deal that would value the apparel brand at under $1 billion, according to two people familiar with the matter. Using its licensing model, Authentic would buy True Religion's intellectual property and partner with an operator to run the brand's operations. The people cautioned that a deal was not guaranteed. It would follow Authentic's $1bn Lee acquisition in November.",
-      "sources": [
-        "Reuters (via TradingView)",
-        "WWD",
-        "Chain Store Age"
-      ],
-      "date": "2026-12-03",
-      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47D14W:0-authentic-brands-group-in-exclusive-talks-to-buy-true-religion-sources-say/",
-      "scores": {
-        "sports": "Low",
         "fashion": "High",
-        "marketing": "Low"
+        "marketing": "Medium"
       }
     }
   ],
   "marketing": [
     {
-      "headline": "Ulta Beauty becomes the NFL's first official beauty retail partner in a multi-year deal",
-      "summary": "Ulta Beauty CEO Kecia Steelman announced on Thursday's earnings call that Ulta is the NFL's first and exclusive official beauty retail partner. It is Ulta's first league sponsorship and its biggest bet in sports yet. Ulta gets the rights to use the NFL shield and all 32 team logos. The first major activation is scheduled for Super Bowl LXI in Los Angeles in February 2027.",
+      "headline": "Texas A&M's $515M Playfly multimedia rights deal still has no signed agreement",
+      "summary": "Sportico reports that Texas A&M answered public records requests with a memorandum of understanding but no executed contract. The MOU also gave Playfly a share of revenue from jersey patches and naming rights. It raises questions about one of the largest college sports media-rights deals.",
       "sources": [
-        "Glossy",
-        "NFL",
-        "KTLA"
+        "https://www.sportico.com/leagues/college-sports/2026/texas-am-playfly-mou-agreement-unsigned-1234960134/"
       ],
-      "date": "2026-12-03",
-      "url": "https://www.glossy.co/beauty/ulta-beauty-signs-on-as-the-nfls-first-exclusive-beauty-retail-partner/",
+      "date": "2026-12-05",
+      "url": "https://www.sportico.com/leagues/college-sports/2026/texas-am-playfly-mou-agreement-unsigned-1234960134/",
       "scores": {
         "sports": "Medium",
-        "fashion": "Low",
+        "fashion": "Very low",
         "marketing": "High"
       }
     },
     {
-      "headline": "Marketing Week data: Tesco leads Christmas ad visibility while McDonald's Home Alone spot is most persuasive",
-      "summary": "Tesco's ad starring Roisin Conaty and Anna Maxwell Martin leads on visibility, while McDonald's Home Alone-inspired ad is the most persuasive, data finds. Marketing Week's quarter-final vote on its 12 standout marketing initiatives of 2026 closes on 10 December.",
+      "headline": "Elo buys naming rights to Brasília's Mané Garrincha stadium",
+      "summary": "The card brand has bought the naming rights to Brazil's second-largest outdoor arena. SportBusiness describes it as the latest payments company to put its name on a major Brazilian sports venue. The link is to the sponsorship section page rather than a standalone article.",
       "sources": [
-        "Marketing Week"
+        "https://www.sportbusiness.com/sector/sponsorship/"
       ],
       "date": "2026-12-04",
-      "url": "https://www.marketingweek.com/vote-campaign-2026-quarter-final/",
+      "url": "https://www.sportbusiness.com/sector/sponsorship/",
+      "scores": {
+        "sports": "Medium",
+        "fashion": "Very low",
+        "marketing": "High"
+      }
+    },
+    {
+      "headline": "Tesco pulls ahead on Christmas ad recognition while M&S stays the public favourite",
+      "summary": "Marketing Week analysis of how the UK's big Christmas campaigns are performing with the public. It compares Tesco's recognition lead with M&S's lead in public preference. The link is to the Marketing Week homepage, where the article was listed.",
+      "sources": [
+        "https://www.marketingweek.com/"
+      ],
+      "date": "2026-12-04",
+      "url": "https://www.marketingweek.com/",
       "scores": {
         "sports": "Very low",
-        "fashion": "Very low",
+        "fashion": "Low",
         "marketing": "High"
       }
     }
