@@ -1,66 +1,98 @@
 {
-  "updated": "2026-12-06T14:02:26.424Z",
-  "intersection": [],
-  "sports": [],
-  "fashion": [
+  "updated": "2026-12-07T16:28:23.402Z",
+  "intersection": [
     {
-      "headline": "Saint Laurent's Levi's 501 collaboration goes on sale after the CEO confirmed it at BoF VOICES",
-      "summary": "Levi's CEO Michelle Gass confirmed the project on 2 December. The jeans reportedly went on sale on 4 December in three washes, based on a vintage 1970 pair from the Levi's archive. They are sold only through around 50 Saint Laurent boutiques and the website, and no price has been published. Business of Fashion's session report is the original source but was not retrievable, so this release-stage coverage is listed first. Date is approximate (4 December, per the release coverage it cites).",
+      "headline": "Adidas CEO Gulden says he has given up on Haaland and reveals ten-year chase for Ødegaard",
+      "summary": "In an interview with Norway's VG, Bjørn Gulden said Erling Haaland is too closely tied to Nike for Adidas to pursue him, because consumers link a player's personality to a brand very early. He said he signed Arsenal captain Martin Ødegaard after hunting him for about ten years, since Ødegaard was 15. He also confirmed regular talks with FIFA president Gianni Infantino. It is a candid look at how the sportswear giants fight over football stars.",
       "sources": [
-        "https://stupiddope.com/2026/12/saint-laurents-levis-501s-are-out-three-named-washes-a-big-e-tab-and-a-vintage-program-at-rive-droite/",
-        "https://www.complex.com/style/a/jaelaniturnerwilliams/levis-saint-laurent-501-collab-michelle-gass",
-        "https://ww.fashionnetwork.com/news/Levi-s-and-saint-laurent-to-team-up-on-exclusive-501-denim-collaboration,1890315.html"
+        "VG"
       ],
-      "date": "2026-12-04",
-      "url": "https://stupiddope.com/2026/12/saint-laurents-levis-501s-are-out-three-named-washes-a-big-e-tab-and-a-vintage-program-at-rive-droite/",
+      "date": "2026-12-07",
+      "url": "https://www.vg.no/sport/i/qOAVmL/adidas-toppsjef-bjoern-gulden-avsloerer-aarelang-oedegaard-jakt-har-gitt-opp-haaland",
       "scores": {
-        "sports": "Very low",
-        "fashion": "High",
+        "sports": "Medium",
+        "fashion": "Medium",
+        "marketing": "High"
+      }
+    }
+  ],
+  "sports": [
+    {
+      "headline": "Verstappen wins Abu Dhabi GP in season finale as McLaren lose third in the constructors' standings",
+      "summary": "Max Verstappen passed Oscar Piastri on the penultimate lap to win the 2026 finale, a record sixth win at Yas Marina. It was also the last race of his 10-year partnership with engineer Gianpiero Lambiase. A post-race penalty for Lando Norris dropped McLaren to fourth in the constructors' standings and handed third to Red Bull. Kimi Antonelli had already secured the drivers' title.",
+      "sources": [
+        "Sky Sports",
+        "Formula1.com",
+        "RaceFans"
+      ],
+      "date": "2026-12-06",
+      "url": "https://www.skysports.com/f1/news/13620685/abu-dhabi-gp-max-verstappen-wins-thrilling-2026-formula-1-season-finale-from-oscar-piastri-and-kimi-antonelli",
+      "scores": {
+        "sports": "Very high",
+        "fashion": "Very low",
+        "marketing": "Low"
+      }
+    },
+    {
+      "headline": "Kate Douglass breaks three world records at short course worlds as Gretchen Walsh wins fifth gold",
+      "summary": "At the World Short Course Championships in Beijing, Kate Douglass set a new 50m freestyle world record of 22.65 and was part of a US mixed medley relay team that broke the world record by 5.59 seconds. She also won her 17th career short course world title, tying the female record. Gretchen Walsh won her fifth gold of the week.",
+      "sources": [
+        "NBC Sports"
+      ],
+      "date": "2026-12-05",
+      "url": "https://www.nbcsports.com/olympics/news/gretchen-walsh-kate-douglass-swimming-world-championships-short-course-2026",
+      "scores": {
+        "sports": "High",
+        "fashion": "Very low",
+        "marketing": "Low"
+      }
+    },
+    {
+      "headline": "NWSL's 18th franchise unveiled as the Columbus Flight, to begin play in 2028",
+      "summary": "The NWSL expansion club revealed its name and identity, drawing on Ohio's aviation history and Jerrie Mock, the first woman to fly solo around the world. The owners say its fanbase skews much more female than that of their MLS club, the Columbus Crew. The announcement is another sign of the league's growing commercial footprint.",
+      "sources": [
+        "CBS Sports",
+        "Yahoo Sports (WCMH)"
+      ],
+      "date": "2026-12-07",
+      "url": "https://cbssports.com/soccer/news/columbus-flight-unveiled-as-nwsls-18th-team-will-begin-play-in-2028",
+      "scores": {
+        "sports": "High",
+        "fashion": "Low",
         "marketing": "Medium"
       }
     }
   ],
+  "fashion": [],
   "marketing": [
     {
-      "headline": "Texas A&M's $515M Playfly multimedia rights deal still has no signed agreement",
-      "summary": "Sportico reports that Texas A&M answered public records requests with a memorandum of understanding but no executed contract. The MOU also gave Playfly a share of revenue from jersey patches and naming rights. It raises questions about one of the largest college sports media-rights deals.",
+      "headline": "Stake signs Anthony Joshua as global ambassador days before Netflix fight with Tyson Fury",
+      "summary": "Stake.com branding will appear on Joshua's fightwear for the 11 December bout against Tyson Fury in Cardiff, which streams on Netflix. The deal continues after the fight and includes social and media content. Stake has held no UK gambling licence since 2023, and the government is consulting on banning unlicensed operators from sponsoring British sport. That makes the timing and the target audience, which is international rather than British, notable.",
       "sources": [
-        "https://www.sportico.com/leagues/college-sports/2026/texas-am-playfly-mou-agreement-unsigned-1234960134/"
+        "Insider Sport",
+        "Next.io",
+        "Gambling.com"
       ],
-      "date": "2026-12-05",
-      "url": "https://www.sportico.com/leagues/college-sports/2026/texas-am-playfly-mou-agreement-unsigned-1234960134/",
+      "date": "2026-12-07",
+      "url": "https://insidersport.com/2026/12/07/stake-sponsors-anthony-joshua-fight/",
       "scores": {
-        "sports": "Medium",
-        "fashion": "Very low",
-        "marketing": "High"
-      }
-    },
-    {
-      "headline": "Elo buys naming rights to Brasília's Mané Garrincha stadium",
-      "summary": "The card brand has bought the naming rights to Brazil's second-largest outdoor arena. SportBusiness describes it as the latest payments company to put its name on a major Brazilian sports venue. The link is to the sponsorship section page rather than a standalone article.",
-      "sources": [
-        "https://www.sportbusiness.com/sector/sponsorship/"
-      ],
-      "date": "2026-12-04",
-      "url": "https://www.sportbusiness.com/sector/sponsorship/",
-      "scores": {
-        "sports": "Medium",
-        "fashion": "Very low",
-        "marketing": "High"
-      }
-    },
-    {
-      "headline": "Tesco pulls ahead on Christmas ad recognition while M&S stays the public favourite",
-      "summary": "Marketing Week analysis of how the UK's big Christmas campaigns are performing with the public. It compares Tesco's recognition lead with M&S's lead in public preference. The link is to the Marketing Week homepage, where the article was listed.",
-      "sources": [
-        "https://www.marketingweek.com/"
-      ],
-      "date": "2026-12-04",
-      "url": "https://www.marketingweek.com/",
-      "scores": {
-        "sports": "Very low",
+        "sports": "High",
         "fashion": "Low",
         "marketing": "High"
+      }
+    },
+    {
+      "headline": "Co-op launches social-first Christmas campaign built around a micro-drama series",
+      "summary": "Co-op's festive push centres on a micro-drama series and two short-form films starring comedian Jake Bhardwaj, launching 11 December on Instagram and TikTok. The retailer is deliberately favouring social-first entertainment over a traditional TV spot. Press, radio and YouTube will support it.",
+      "sources": [
+        "Grocery Gazette"
+      ],
+      "date": "2026-12-07",
+      "url": "https://grocerygazette.co.uk/2026/12/07/co-op-unveils-christmas-campaign",
+      "scores": {
+        "sports": "Very low",
+        "fashion": "Very low",
+        "marketing": "Medium"
       }
     }
   ]
