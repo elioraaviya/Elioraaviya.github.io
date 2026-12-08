@@ -1,25 +1,10 @@
 {
-  "updated": "2026-12-07T16:28:23.402Z",
-  "intersection": [
-    {
-      "headline": "Adidas CEO Gulden says he has given up on Haaland and reveals ten-year chase for Ødegaard",
-      "summary": "In an interview with Norway's VG, Bjørn Gulden said Erling Haaland is too closely tied to Nike for Adidas to pursue him, because consumers link a player's personality to a brand very early. He said he signed Arsenal captain Martin Ødegaard after hunting him for about ten years, since Ødegaard was 15. He also confirmed regular talks with FIFA president Gianni Infantino. It is a candid look at how the sportswear giants fight over football stars.",
-      "sources": [
-        "VG"
-      ],
-      "date": "2026-12-07",
-      "url": "https://www.vg.no/sport/i/qOAVmL/adidas-toppsjef-bjoern-gulden-avsloerer-aarelang-oedegaard-jakt-har-gitt-opp-haaland",
-      "scores": {
-        "sports": "Medium",
-        "fashion": "Medium",
-        "marketing": "High"
-      }
-    }
-  ],
+  "updated": "2026-12-08T16:03:37.229Z",
+  "intersection": [],
   "sports": [
     {
-      "headline": "Verstappen wins Abu Dhabi GP in season finale as McLaren lose third in the constructors' standings",
-      "summary": "Max Verstappen passed Oscar Piastri on the penultimate lap to win the 2026 finale, a record sixth win at Yas Marina. It was also the last race of his 10-year partnership with engineer Gianpiero Lambiase. A post-race penalty for Lando Norris dropped McLaren to fourth in the constructors' standings and handed third to Red Bull. Kimi Antonelli had already secured the drivers' title.",
+      "headline": "Verstappen wins Abu Dhabi GP finale with a penultimate-lap move on Piastri",
+      "summary": "Max Verstappen won the 2026 season finale at Yas Marina after passing McLaren's Oscar Piastri on the penultimate lap. A post-race penalty for Lando Norris cost McLaren third place in the Constructors' Championship, which went to Red Bull. Kimi Antonelli had already been crowned the youngest-ever F1 world champion.",
       "sources": [
         "Sky Sports",
         "Formula1.com",
@@ -34,13 +19,13 @@
       }
     },
     {
-      "headline": "Kate Douglass breaks three world records at short course worlds as Gretchen Walsh wins fifth gold",
-      "summary": "At the World Short Course Championships in Beijing, Kate Douglass set a new 50m freestyle world record of 22.65 and was part of a US mixed medley relay team that broke the world record by 5.59 seconds. She also won her 17th career short course world title, tying the female record. Gretchen Walsh won her fifth gold of the week.",
+      "headline": "Guardians pitchers' pitch-fixing convictions could signal a new era of federal sports prosecutions",
+      "summary": "Sportico's legal analysis by Michael McCann says the federal convictions of Cleveland pitchers Emmanuel Clase and Luis Ortiz for a pitch-rigging scheme may mark a new approach by US prosecutors to sports betting integrity cases.",
       "sources": [
-        "NBC Sports"
+        "Sportico"
       ],
-      "date": "2026-12-05",
-      "url": "https://www.nbcsports.com/olympics/news/gretchen-walsh-kate-douglass-swimming-world-championships-short-course-2026",
+      "date": "2026-12-07",
+      "url": "https://www.sportico.com/",
       "scores": {
         "sports": "High",
         "fashion": "Very low",
@@ -48,51 +33,149 @@
       }
     },
     {
-      "headline": "NWSL's 18th franchise unveiled as the Columbus Flight, to begin play in 2028",
-      "summary": "The NWSL expansion club revealed its name and identity, drawing on Ohio's aviation history and Jerrie Mock, the first woman to fly solo around the world. The owners say its fanbase skews much more female than that of their MLS club, the Columbus Crew. The announcement is another sign of the league's growing commercial footprint.",
+      "headline": "Colts release Daniel Jones 11 games into an $88M deal",
+      "summary": "Indianapolis has released quarterback Daniel Jones, who becomes a free agent if he clears waivers. The move comes only 11 games into an $88 million contract.",
       "sources": [
-        "CBS Sports",
-        "Yahoo Sports (WCMH)"
+        "Front Office Sports"
       ],
       "date": "2026-12-07",
-      "url": "https://cbssports.com/soccer/news/columbus-flight-unveiled-as-nwsls-18th-team-will-begin-play-in-2028",
+      "url": "https://frontofficesports.com/",
       "scores": {
         "sports": "High",
+        "fashion": "Very low",
+        "marketing": "Low"
+      }
+    },
+    {
+      "headline": "Duke extends Nike partnership through 2037 and joins Nike's Blue Ribbon Elite NIL programme",
+      "summary": "Duke Athletics and Nike have extended their apparel relationship, which dates to 1992, to at least 2037. The deal also brings Duke into Nike's NIL programme for student-athletes.",
+      "sources": [
+        "Yahoo Sports (Duke Wire)"
+      ],
+      "date": "2026-12-07",
+      "url": "https://sports.yahoo.com/sports-business/articles/duke-extends-partnership-nike-2037-214514286.html",
+      "scores": {
+        "sports": "Medium",
         "fashion": "Low",
         "marketing": "Medium"
       }
     }
   ],
-  "fashion": [],
-  "marketing": [
+  "fashion": [
     {
-      "headline": "Stake signs Anthony Joshua as global ambassador days before Netflix fight with Tyson Fury",
-      "summary": "Stake.com branding will appear on Joshua's fightwear for the 11 December bout against Tyson Fury in Cardiff, which streams on Netflix. The deal continues after the fight and includes social and media content. Stake has held no UK gambling licence since 2023, and the government is consulting on banning unlicensed operators from sponsoring British sport. That makes the timing and the target audience, which is international rather than British, notable.",
+      "headline": "Authentic Brands reportedly lines up banks for a New York IPO valuing it at $25–30bn",
+      "summary": "Sky News reported that the brand-management group, whose portfolio spans many fashion and lifestyle labels, is preparing a US listing. The valuation under discussion is around $25bn to $30bn. BoF carried the report; the original Sky News piece was not retrieved.",
       "sources": [
-        "Insider Sport",
-        "Next.io",
-        "Gambling.com"
+        "Business of Fashion",
+        "Sky News"
       ],
       "date": "2026-12-07",
-      "url": "https://insidersport.com/2026/12/07/stake-sponsors-anthony-joshua-fight/",
+      "url": "https://www.businessoffashion.com/news/",
       "scores": {
-        "sports": "High",
+        "sports": "Low",
+        "fashion": "High",
+        "marketing": "Medium"
+      }
+    },
+    {
+      "headline": "SKIMS and The North Face reunite for a third collaboration, launching 10 December",
+      "summary": "Kim Kardashian's SKIMS and The North Face have a new winter capsule. It pairs base layers with puffy outerwear in an exclusive camo print and expanded colours. The collection lands days after SKIMS named Julia Collier as its first CMO.",
+      "sources": [
+        "Hypebeast",
+        "TheIndustry.fashion"
+      ],
+      "date": "2026-12-07",
+      "url": "https://hypebeast.com/2026/12/the-north-face-skims-winter-2026-collaboration-collection-release-info",
+      "scores": {
+        "sports": "Low",
+        "fashion": "High",
+        "marketing": "Medium"
+      }
+    }
+  ],
+  "marketing": [
+    {
+      "headline": "WPP Media lifts 2026 global ad growth forecast to 11% ($1.3tn), sees 8.5% in 2027",
+      "summary": "WPP Media raised its outlook from a midyear estimate of 8.9% despite volatility including the Iran war and fuel prices. It expects growth to cool through 2031 and flags AI-related risks. Trade coverage also highlights generative search ad revenue rising from $9.8bn to $22.9bn in 2027.",
+      "sources": [
+        "Marketing Dive"
+      ],
+      "date": "2026-12-07",
+      "url": "https://www.marketingdive.com/news/ad-growth-for-2026-gets-an-upgrade-but-resilience-will-be-tested/876558/",
+      "scores": {
+        "sports": "Very low",
+        "fashion": "Very low",
+        "marketing": "Very high"
+      }
+    },
+    {
+      "headline": "Palmeiras signs fintech CloudWalk as main front-of-shirt sponsor amid betting uncertainty",
+      "summary": "The Brazilian Série A club has a new main shirt sponsor but is leaving the door open for Sportingbet to return in some capacity. The deal reflects the uncertainty in the sports betting market.",
+      "sources": [
+        "SportBusiness"
+      ],
+      "date": "2026-12-07",
+      "url": "https://sportbusiness.com/news/palmeiras-finds-new-sponsor-amid-betting-doubts",
+      "scores": {
+        "sports": "Medium",
         "fashion": "Low",
         "marketing": "High"
       }
     },
     {
-      "headline": "Co-op launches social-first Christmas campaign built around a micro-drama series",
-      "summary": "Co-op's festive push centres on a micro-drama series and two short-form films starring comedian Jake Bhardwaj, launching 11 December on Instagram and TikTok. The retailer is deliberately favouring social-first entertainment over a traditional TV spot. Press, radio and YouTube will support it.",
+      "headline": "36 ads that were hits with creatives in 2026",
+      "summary": "Ad Age asks agency leaders which work they most envied this year, from stunts to crafted films. The picks include Mahila's 'Dinner Date' and a Toyota Camry covered in synthetic skin.",
       "sources": [
-        "Grocery Gazette"
+        "Ad Age"
       ],
-      "date": "2026-12-07",
-      "url": "https://grocerygazette.co.uk/2026/12/07/co-op-unveils-christmas-campaign",
+      "date": "2026-12-08",
+      "url": "https://adage.com/events-awards/year-in-review/2026/aa-creatives-favorite-ads-of-2026/",
       "scores": {
         "sports": "Very low",
         "fashion": "Very low",
-        "marketing": "Medium"
+        "marketing": "High"
+      }
+    },
+    {
+      "headline": "Advertisers undervalued creator media by $50B in 2026, Comscore says",
+      "summary": "Comscore estimates the $11.6bn spent on creators this year would have cost $61.6bn on linear TV for the same exposure. Sponsored creator content also retained about 77% of creators' organic audience, against roughly 58% for linear TV ads.",
+      "sources": [
+        "Marketing Dive"
+      ],
+      "date": "2026-12-07",
+      "url": "https://www.marketingdive.com/news/advertisers-undervalued-creator-media-by-50b-in-2026-comscore/876519/",
+      "scores": {
+        "sports": "Very low",
+        "fashion": "Very low",
+        "marketing": "High"
+      }
+    },
+    {
+      "headline": "Inside Netflix's cinematic brand films and its playful take on fandom",
+      "summary": "Ad Age speaks with Mother and directors Vania & Muggia about making three very different films about fandom for Netflix.",
+      "sources": [
+        "Ad Age"
+      ],
+      "date": "2026-12-07",
+      "url": "https://adage.com/creativity/campaigns-commercials/",
+      "scores": {
+        "sports": "Very low",
+        "fashion": "Very low",
+        "marketing": "High"
+      }
+    },
+    {
+      "headline": "Taco Bell's US CMO on turning fandom, music collaborations and live events into growth",
+      "summary": "CMO Luis Restrepo explains how the brand is trying to transcend the QSR category through Nacho Fries fandom, musical collaborations and its own live events.",
+      "sources": [
+        "Marketing Dive"
+      ],
+      "date": "2026-12-08",
+      "url": "https://marketingdive.com/news/taco-bells-cmo-on-turning-customer-obsessions-into-marketing-gold/876359",
+      "scores": {
+        "sports": "Very low",
+        "fashion": "Very low",
+        "marketing": "High"
       }
     }
   ]
