@@ -1,73 +1,138 @@
 {
-  "updated": "2026-12-08T16:03:37.229Z",
-  "intersection": [],
+  "updated": "2026-12-09T18:34:32.223Z",
+  "intersection": [
+    {
+      "headline": "Lululemon to exit footwear as new CEO Heidi O'Neill makes her first major shift",
+      "summary": "The athletic brand cut its annual revenue forecast and is phasing out footwear, laying off all workers tied to the business. CEO Heidi O'Neill took over in September. She set out five priorities in her first earnings call, a strategic reset at a major performance-apparel brand.",
+      "sources": [
+        "WWD",
+        "The Business of Fashion",
+        "TheIndustry.fashion"
+      ],
+      "date": "2026-12-08",
+      "url": "https://wwd.com/business-news/financial/lululemon-q3-2026-ceo-heidi-oneill-1239485926/",
+      "scores": {
+        "sports": "Medium",
+        "fashion": "High",
+        "marketing": "Medium"
+      }
+    },
+    {
+      "headline": "Luxury fashion is finally courting China's overlooked sports stars",
+      "summary": "Brands from Louis Vuitton to Maison Margiela are signing table tennis and badminton champions. These athletes have little visibility in the West but huge followings in China. The story shows a shift in how luxury houses use sport for ambassador marketing.",
+      "sources": [
+        "The Business of Fashion"
+      ],
+      "date": "2026-12-08",
+      "url": "https://www.businessoffashion.com/tags/tag/bof500/",
+      "scores": {
+        "sports": "Medium",
+        "fashion": "High",
+        "marketing": "High"
+      }
+    },
+    {
+      "headline": "PUMA's campaign around teenage cricket sensation Vaibhav Sooryavanshi, its first multi-year signing since Kohli's exit",
+      "summary": "The 15-year-old record-setter becomes PUMA's first official sportswear partner under a multi-year deal announced on 3 December. The campaign features Brian Lara and Kareena Kapoor Khan. It teases his reveal with clues such as an Orange Cap on a graffiti wall and an ice cream truck named '72 Scoops'. Campaign India's write-up was published on 7 December, but the announcement itself is older than 48 hours.",
+      "sources": [
+        "Campaign India",
+        "Storyboard18"
+      ],
+      "date": "2026-12-07",
+      "url": "https://campaignindia.in/article/puma-signs-vaibhav-sooryavanshi-for-multi-year-partnership/4107z4jtg60ce427ag1kzss9cz",
+      "scores": {
+        "sports": "High",
+        "fashion": "Medium",
+        "marketing": "High"
+      }
+    }
+  ],
   "sports": [
     {
-      "headline": "Verstappen wins Abu Dhabi GP finale with a penultimate-lap move on Piastri",
-      "summary": "Max Verstappen won the 2026 season finale at Yas Marina after passing McLaren's Oscar Piastri on the penultimate lap. A post-race penalty for Lando Norris cost McLaren third place in the Constructors' Championship, which went to Red Bull. Kimi Antonelli had already been crowned the youngest-ever F1 world champion.",
+      "headline": "Fury v Joshua fight week opens in Cardiff as documents reveal failed $10M bid to move the Netflix fight to MSG",
+      "summary": "Tyson Fury and Anthony Joshua meet on Friday 11 December at the Principality Stadium for the vacant WBA 'super' heavyweight title, live on Netflix. Front Office Sports obtained documents showing Matchroom sought an extra $10M and a ban on Zuffa officials, including Dana White and Nick Khan, promoting the event. Sky Sports reports Fury plans to fight again in early 2027.",
       "sources": [
+        "Front Office Sports",
         "Sky Sports",
-        "Formula1.com",
-        "RaceFans"
+        "Yahoo Sports"
       ],
-      "date": "2026-12-06",
-      "url": "https://www.skysports.com/f1/news/13620685/abu-dhabi-gp-max-verstappen-wins-thrilling-2026-formula-1-season-finale-from-oscar-piastri-and-kimi-antonelli",
+      "date": "2026-12-08",
+      "url": "https://frontofficesports.com/newsletter/failed-10m-deal-to-move-fury-fight",
       "scores": {
         "sports": "Very high",
         "fashion": "Very low",
-        "marketing": "Low"
+        "marketing": "Medium"
       }
     },
     {
-      "headline": "Guardians pitchers' pitch-fixing convictions could signal a new era of federal sports prosecutions",
-      "summary": "Sportico's legal analysis by Michael McCann says the federal convictions of Cleveland pitchers Emmanuel Clase and Luis Ortiz for a pitch-rigging scheme may mark a new approach by US prosecutors to sports betting integrity cases.",
+      "headline": "Bezos-backed consortium cleared to buy 38% of Liverpool in his first sports-team investment",
+      "summary": "Regulators approved the roughly £2bn purchase by 1892 Holdings, led by Amit Bhatia, with Jeff Bezos's K5 Sports and Eduardo Saverin's EE Capital as backers. FSG keeps majority control, and the deal values the club at about £5–6bn. Bhatia becomes vice-chairman.",
       "sources": [
-        "Sportico"
+        "Al Jazeera",
+        "Forbes",
+        "Yahoo Sports"
       ],
       "date": "2026-12-07",
-      "url": "https://www.sportico.com/",
+      "url": "https://www.aljazeera.com/sports/2026/12/7/bezos-backed-consortium-approved-to-buy-a-38-percent-stake-in-liverpool",
       "scores": {
         "sports": "High",
         "fashion": "Very low",
-        "marketing": "Low"
+        "marketing": "Medium"
       }
     },
     {
-      "headline": "Colts release Daniel Jones 11 games into an $88M deal",
-      "summary": "Indianapolis has released quarterback Daniel Jones, who becomes a free agent if he clears waivers. The move comes only 11 games into an $88 million contract.",
+      "headline": "Tiger Woods' comeback at the Hero World Challenge lifts TV audiences for Golf Channel and NBC",
+      "summary": "Golf Channel averaged 365,000 viewers across the four days, up 60% on 2025. NBC's weekend coverage averaged 1 million, its best for the event since 2017. This came even though Woods finished near the bottom of the field in his first tournament since July 2024. Woods says he wants to play majors and PGA Tour events in 2027.",
       "sources": [
-        "Front Office Sports"
+        "Front Office Sports",
+        "Yahoo Sports",
+        "FOGOLF"
       ],
-      "date": "2026-12-07",
-      "url": "https://frontofficesports.com/",
+      "date": "2026-12-08",
+      "url": "https://frontofficesports.com/article/tiger-woods-return-boosted-viewership-golf-channel-nbc/",
       "scores": {
         "sports": "High",
         "fashion": "Very low",
-        "marketing": "Low"
-      }
-    },
-    {
-      "headline": "Duke extends Nike partnership through 2037 and joins Nike's Blue Ribbon Elite NIL programme",
-      "summary": "Duke Athletics and Nike have extended their apparel relationship, which dates to 1992, to at least 2037. The deal also brings Duke into Nike's NIL programme for student-athletes.",
-      "sources": [
-        "Yahoo Sports (Duke Wire)"
-      ],
-      "date": "2026-12-07",
-      "url": "https://sports.yahoo.com/sports-business/articles/duke-extends-partnership-nike-2037-214514286.html",
-      "scores": {
-        "sports": "Medium",
-        "fashion": "Low",
         "marketing": "Medium"
       }
     }
   ],
   "fashion": [
     {
-      "headline": "Authentic Brands reportedly lines up banks for a New York IPO valuing it at $25–30bn",
-      "summary": "Sky News reported that the brand-management group, whose portfolio spans many fashion and lifestyle labels, is preparing a US listing. The valuation under discussion is around $25bn to $30bn. BoF carried the report; the original Sky News piece was not retrieved.",
+      "headline": "The North Face and SKIMS reunite for a third collection with a custom camo print, launching 10 December",
+      "summary": "Kim Kardashian's SKIMS and The North Face launch a limited-edition winter capsule priced from $45 to $575. It features the first print created specifically for the partnership. The campaign was shot in New Zealand by Jackie Nickerson. The first collaboration reportedly sold out in key markets within hours.",
       "sources": [
-        "Business of Fashion",
-        "Sky News"
+        "Yahoo News Singapore (WWD)",
+        "FashionNetwork",
+        "TheIndustry.fashion"
+      ],
+      "date": "2026-12-07",
+      "url": "https://sg.news.yahoo.com/skims-north-face-return-snowboard-050100997.html",
+      "scores": {
+        "sports": "Low",
+        "fashion": "Very high",
+        "marketing": "High"
+      }
+    },
+    {
+      "headline": "Adidas and Rick Owens reissue the Mastodon sneaker for its 10th anniversary",
+      "summary": "The limited MSTDN Pro 10Y is produced in a run of 1,000 individually numbered pairs. It keeps the exaggerated midsole and leather upper of the original and is the latest release in the pair's renewed partnership.",
+      "sources": [
+        "FashionUnited"
+      ],
+      "date": "2026-12-08",
+      "url": "https://fashionunited.com/news/fashion",
+      "scores": {
+        "sports": "Low",
+        "fashion": "High",
+        "marketing": "Medium"
+      }
+    },
+    {
+      "headline": "Authentic Brands Group reportedly lines up banks for a New York IPO",
+      "summary": "Sky News reported the brand-management group is eyeing a listing that could value it at around $25–30bn. The company's portfolio spans major fashion, entertainment and sports-linked licences.",
+      "sources": [
+        "The Business of Fashion"
       ],
       "date": "2026-12-07",
       "url": "https://www.businessoffashion.com/news/",
@@ -78,102 +143,59 @@
       }
     },
     {
-      "headline": "SKIMS and The North Face reunite for a third collaboration, launching 10 December",
-      "summary": "Kim Kardashian's SKIMS and The North Face have a new winter capsule. It pairs base layers with puffy outerwear in an exclusive camo print and expanded colours. The collection lands days after SKIMS named Julia Collier as its first CMO.",
+      "headline": "NEIGHBORHOOD and adidas Originals reunite for an all-black Superstar",
+      "summary": "The SSTR N 2026 is the Japanese label's first footwear collaboration with adidas in nearly two years. It reworks the Superstar in NEIGHBORHOOD's signature monochrome look.",
       "sources": [
-        "Hypebeast",
-        "TheIndustry.fashion"
+        "Hypebeast"
       ],
-      "date": "2026-12-07",
-      "url": "https://hypebeast.com/2026/12/the-north-face-skims-winter-2026-collaboration-collection-release-info",
+      "date": "2026-12-09",
+      "url": "https://hypebeast.com/2026/12/neighborhood-adidas-originals-sstr-n-2026-collaboration-release-info",
       "scores": {
         "sports": "Low",
+        "fashion": "Medium",
+        "marketing": "Low"
+      }
+    },
+    {
+      "headline": "McKinsey and BoF's State of Fashion 2027: public fashion companies have lost shareholder value since 2023",
+      "summary": "The annual report finds investors no longer value fashion stocks above the wider market. It says brands must show a clear value proposition to win them back in 2027.",
+      "sources": [
+        "The Business of Fashion"
+      ],
+      "date": "2026-12-08",
+      "url": "https://businessoffashion.com/articles/retail/the-state-of-fashion-2027-report-fashion-stocks-shareholder-returns",
+      "scores": {
+        "sports": "Very low",
         "fashion": "High",
-        "marketing": "Medium"
+        "marketing": "Low"
       }
     }
   ],
   "marketing": [
     {
-      "headline": "WPP Media lifts 2026 global ad growth forecast to 11% ($1.3tn), sees 8.5% in 2027",
-      "summary": "WPP Media raised its outlook from a midyear estimate of 8.9% despite volatility including the Iran war and fuel prices. It expects growth to cool through 2031 and flags AI-related risks. Trade coverage also highlights generative search ad revenue rising from $9.8bn to $22.9bn in 2027.",
+      "headline": "Unilever hires former Olaplex CEO as beauty chief growth and marketing officer",
+      "summary": "Unilever has made a senior marketing and growth appointment to lead its beauty business, a notable leadership move at one of the world's largest advertisers.",
       "sources": [
-        "Marketing Dive"
+        "Marketing Week"
       ],
       "date": "2026-12-07",
-      "url": "https://www.marketingdive.com/news/ad-growth-for-2026-gets-an-upgrade-but-resilience-will-be-tested/876558/",
+      "url": "https://www.marketingweek.com/marketing-news/",
       "scores": {
         "sports": "Very low",
-        "fashion": "Very low",
-        "marketing": "Very high"
-      }
-    },
-    {
-      "headline": "Palmeiras signs fintech CloudWalk as main front-of-shirt sponsor amid betting uncertainty",
-      "summary": "The Brazilian Série A club has a new main shirt sponsor but is leaving the door open for Sportingbet to return in some capacity. The deal reflects the uncertainty in the sports betting market.",
-      "sources": [
-        "SportBusiness"
-      ],
-      "date": "2026-12-07",
-      "url": "https://sportbusiness.com/news/palmeiras-finds-new-sponsor-amid-betting-doubts",
-      "scores": {
-        "sports": "Medium",
         "fashion": "Low",
         "marketing": "High"
       }
     },
     {
-      "headline": "36 ads that were hits with creatives in 2026",
-      "summary": "Ad Age asks agency leaders which work they most envied this year, from stunts to crafted films. The picks include Mahila's 'Dinner Date' and a Toyota Camry covered in synthetic skin.",
+      "headline": "Kalshi-linked influencers keep posting undisclosed ads despite regulator warnings",
+      "summary": "Sportico reports paid Kalshi affiliates are still running undisclosed promotions. This comes as the CFTC proposes rules on deceptive social media practices and California sues the prediction-market firm. It is a live test case for influencer-marketing disclosure in sports betting.",
       "sources": [
-        "Ad Age"
-      ],
-      "date": "2026-12-08",
-      "url": "https://adage.com/events-awards/year-in-review/2026/aa-creatives-favorite-ads-of-2026/",
-      "scores": {
-        "sports": "Very low",
-        "fashion": "Very low",
-        "marketing": "High"
-      }
-    },
-    {
-      "headline": "Advertisers undervalued creator media by $50B in 2026, Comscore says",
-      "summary": "Comscore estimates the $11.6bn spent on creators this year would have cost $61.6bn on linear TV for the same exposure. Sponsored creator content also retained about 77% of creators' organic audience, against roughly 58% for linear TV ads.",
-      "sources": [
-        "Marketing Dive"
+        "Sportico"
       ],
       "date": "2026-12-07",
-      "url": "https://www.marketingdive.com/news/advertisers-undervalued-creator-media-by-50b-in-2026-comscore/876519/",
+      "url": "https://www.sportico.com/business/sports-betting/2026/kalshi-undisclosed-ad-rules-prediction-markets-1234960214/",
       "scores": {
-        "sports": "Very low",
-        "fashion": "Very low",
-        "marketing": "High"
-      }
-    },
-    {
-      "headline": "Inside Netflix's cinematic brand films and its playful take on fandom",
-      "summary": "Ad Age speaks with Mother and directors Vania & Muggia about making three very different films about fandom for Netflix.",
-      "sources": [
-        "Ad Age"
-      ],
-      "date": "2026-12-07",
-      "url": "https://adage.com/creativity/campaigns-commercials/",
-      "scores": {
-        "sports": "Very low",
-        "fashion": "Very low",
-        "marketing": "High"
-      }
-    },
-    {
-      "headline": "Taco Bell's US CMO on turning fandom, music collaborations and live events into growth",
-      "summary": "CMO Luis Restrepo explains how the brand is trying to transcend the QSR category through Nacho Fries fandom, musical collaborations and its own live events.",
-      "sources": [
-        "Marketing Dive"
-      ],
-      "date": "2026-12-08",
-      "url": "https://marketingdive.com/news/taco-bells-cmo-on-turning-customer-obsessions-into-marketing-gold/876359",
-      "scores": {
-        "sports": "Very low",
+        "sports": "Medium",
         "fashion": "Very low",
         "marketing": "High"
       }
