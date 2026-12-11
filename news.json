@@ -1,16 +1,17 @@
 {
-  "updated": "2026-12-10T20:24:13.958Z",
+  "updated": "2026-12-11T21:33:27.417Z",
   "intersection": [],
   "sports": [
     {
-      "headline": "Ligue 1 awards all domestic rights to beIN Sports in €1.5bn five-year deal",
-      "summary": "Qatari-owned beIN Media Group beat Disney to win every Ligue 1 domestic broadcast package for five seasons, for about €1.5bn. SportsPro published an explainer on the deal on 9 December. The link is SportsPro's homepage because I couldn't confirm a direct article URL.",
+      "headline": "Netflix wins US rights to the 2030 and 2034 men's World Cups",
+      "summary": "Netflix has reportedly outbid Amazon and a Fox-Univision bid for English- and Spanish-language US rights to both tournaments, for around $3.75–4bn. It is the first time the men's World Cup has gone to a streamer in the US. Fox, which held the rights for the last three editions, said FIFA told it the rights would not be retained. Netflix and FIFA had not confirmed the deal when the story broke, and the National Association of Broadcasters criticised the move to a paywalled service.",
       "sources": [
-        "SportsPro",
-        "Sports Biz Briefing (Weck Enterprises)"
+        "AP (via OPB)",
+        "CNBC",
+        "The Hollywood Reporter"
       ],
-      "date": "2026-12-09",
-      "url": "https://www.sportspro.com/",
+      "date": "2026-12-11",
+      "url": "https://www.opb.org/article/2026/12/11/netflix-wins-us-broadcast-rights-to-the-2030-and-2034-men-s-world-cups-ap-sources-say/",
       "scores": {
         "sports": "Very high",
         "fashion": "Very low",
@@ -18,14 +19,62 @@
       }
     },
     {
-      "headline": "Emirates signs eight-year front-of-shirt deal with New Zealand Rugby",
-      "summary": "From January 2028 Emirates becomes Major Global Partner and Official Airline of NZ Rugby. Its logo will appear on the All Blacks and Black Ferns jerseys. It is NZR's longest initial sponsorship term and replaces Altrad, arriving as NZR runs a structural deficit of roughly $20m a year.",
+      "headline": "2027 Women's World Cup draw sets up USA v Sweden, Spain v Australia",
+      "summary": "The eight groups for the first Women's World Cup in South America were drawn in Rio de Janeiro. It is the biggest edition yet, with 32 teams, and Netflix streamed the draw as its first Women's World Cup content. Group games include USA v Sweden, Germany v Norway, Japan v Netherlands and defending champion Spain v Australia.",
       "sources": [
-        "Gulf News",
-        "World Today Journal"
+        "AP (via Yahoo Sports)",
+        "Netflix Tudum"
       ],
-      "date": "2026-12-09",
-      "url": "https://gulfnews.com/amp/story/sport/rugby/emirates-signs-eight-year-sponsorship-deal-with-new-zealand-rugby-1.500776793",
+      "date": "2026-12-11",
+      "url": "https://sports.yahoo.com/womens-college-basketball/articles/2027-women-world-cup-draw-130000402.html",
+      "scores": {
+        "sports": "Very high",
+        "fashion": "Very low",
+        "marketing": "Medium"
+      }
+    }
+  ],
+  "fashion": [
+    {
+      "headline": "Aisling Camps wins 2026 Empowered Vision Award with $100,000 grant and mentoring",
+      "summary": "The Trinidad-born, Brooklyn-based knitwear designer won the award for her designs, entrepreneurial vision and commitment to building a sustainable brand. The prize includes a $100,000 financial grant and mentoring.",
+      "sources": [
+        "WWD"
+      ],
+      "date": "2026-12-10",
+      "url": "https://wwd.com/fashion-news/designer-luxury/aisling-camps-wins-2026-empowered-vision-award-100000-financial-grant-and-mentoring-1239490094",
+      "scores": {
+        "sports": "Very low",
+        "fashion": "Medium",
+        "marketing": "Low"
+      }
+    }
+  ],
+  "marketing": [
+    {
+      "headline": "OpenAI appoints Uber's Georgie Jeffreys as CMO ahead of expected 2027 IPO",
+      "summary": "Jeffreys spent eleven years at Uber, most recently as CMO. She will lead OpenAI's global marketing team, a post vacant since inaugural CMO Kate Rouch stepped down. She reports to chief corporate affairs officer Jill Hazelbaker, who now oversees both marketing and communications. She joins Colin Fleming, who continues as CMO for business operations, so the role is split between consumer and B2B.",
+      "sources": [
+        "Marketing Week",
+        "Social Samosa (citing Bloomberg)",
+        "AI Weekly"
+      ],
+      "date": "2026-12-11",
+      "url": "https://www.marketingweek.com/open-ai-cmo-uber/",
+      "scores": {
+        "sports": "Very low",
+        "fashion": "Very low",
+        "marketing": "Very high"
+      }
+    },
+    {
+      "headline": "Emirates becomes All Blacks major global partner in eight-year NZR deal from 2028",
+      "summary": "New Zealand Rugby confirmed an eight-year major global partnership with Emirates from 2028. It covers the All Blacks, Black Ferns, the Sevens sides, Māori All Blacks, All Blacks XV, Black Ferns XV and the U20s. Former NZR chief executive David Moffett welcomed the deal, noting it is the longest initial term NZR has signed with a partner.",
+      "sources": [
+        "Planet Rugby"
+      ],
+      "date": "2026-12-11",
+      "url": "https://planetrugby.com/news/ex-new-zealand-rugby-boss-verdict-on-sponsorship-deal-for-all-blacks-who-should-always-be-unique",
       "scores": {
         "sports": "High",
         "fashion": "Low",
@@ -34,132 +83,41 @@
     },
     {
       "headline": "TikTok extends FIFA content partnership to the 2027 Women's World Cup",
-      "summary": "TikTok's FIFA partnership, which covered this year's men's World Cup, now runs through the 2027 Women's World Cup in Brazil. The deal was announced on the eve of the group-stage draw in Rio. Its value was not disclosed.",
+      "summary": "Rights-holding broadcasters can stream the first 10 minutes of games on TikTok, and some games in full. Selected creators get special access at the 64-game tournament in Brazil. The value was not disclosed, and the deal was announced on the eve of the group draw.",
       "sources": [
-        "AP via The Telegraph"
+        "AP (via The Telegraph)",
+        "News4Jax (AP)"
       ],
       "date": "2026-12-10",
       "url": "https://www.thetelegraph.com/sports/article/tiktok-and-fifa-extend-content-deal-to-2027-22574490.php",
       "scores": {
         "sports": "High",
-        "fashion": "Very low",
-        "marketing": "High"
-      }
-    },
-    {
-      "headline": "Christian Eriksen announces retirement at 34",
-      "summary": "The Danish midfielder, a hugely popular figure in the game, announced his retirement on 9 December. Sky Sports covered it in its football news live blog.",
-      "sources": [
-        "Sky Sports"
-      ],
-      "date": "2026-12-09",
-      "url": "https://www.skysports.com/football/live-blog/12507208/football-latest-news-and-gossip",
-      "scores": {
-        "sports": "High",
-        "fashion": "Very low",
-        "marketing": "Low"
-      }
-    }
-  ],
-  "fashion": [
-    {
-      "headline": "Lululemon to exit footwear as new CEO Heidi O'Neill resets the business",
-      "summary": "Lululemon will stop selling shoes in the first half of 2027 and lay off staff tied to the category. It also cut its annual revenue forecast. This is one of O'Neill's first big moves since she became CEO in September. Bloomberg reported it first; the link is WWD's 9 December fallout piece.",
-      "sources": [
-        "WWD",
-        "Business of Fashion",
-        "Bloomberg (via Reuters)"
-      ],
-      "date": "2026-12-09",
-      "url": "https://wwd.com/footwear-news/shoe-industry-news/lululemon-shoes-exit-consumer-wall-street-reactions-1239488236",
-      "scores": {
-        "sports": "Medium",
-        "fashion": "High",
-        "marketing": "Low"
-      }
-    },
-    {
-      "headline": "Authentic Brands Group reportedly lines up banks for a New York IPO",
-      "summary": "Sky News reports the brand-licensing giant is eyeing an IPO that could value it at about $25bn–$30bn. BoF also ran an interview with founder Jamie Salter on 10 December about building a fashion conglomerate mainly from intellectual property. The link is BoF's news index because I couldn't confirm a direct article URL.",
-      "sources": [
-        "Business of Fashion",
-        "Sky News (original report, via BoF)"
-      ],
-      "date": "2026-12-08",
-      "url": "https://www.businessoffashion.com/news/",
-      "scores": {
-        "sports": "Low",
-        "fashion": "High",
-        "marketing": "Medium"
-      }
-    },
-    {
-      "headline": "Princess Diana's 'Revenge Dress' sells for a record $7.2m",
-      "summary": "The dress is now the most expensive dress ever sold at auction. The buyer was not disclosed. The link is BoF's search page because I couldn't confirm a direct article URL.",
-      "sources": [
-        "Business of Fashion"
-      ],
-      "date": "2026-12-09",
-      "url": "https://www.businessoffashion.com/search/",
-      "scores": {
-        "sports": "Very low",
-        "fashion": "High",
-        "marketing": "Low"
-      }
-    }
-  ],
-  "marketing": [
-    {
-      "headline": "Mischief named ADWEEK's 2026 Independent Creative Agency of the Year",
-      "summary": "Mischief won 18 new clients in 2026, including Verizon, Reddit and Cracker Barrel, and grew 12%. Its Goldfish campaign lifted sales by more than 15%. ADWEEK published the Agency of the Year winners on 8 December. The link is ADWEEK's homepage because I couldn't confirm a direct article URL.",
-      "sources": [
-        "ADWEEK",
-        "Wisevoter (secondary)"
-      ],
-      "date": "2026-12-08",
-      "url": "https://www.adweek.com/",
-      "scores": {
-        "sports": "Very low",
-        "fashion": "Very low",
-        "marketing": "High"
-      }
-    },
-    {
-      "headline": "ADWEEK's 2026 Experiential Awards round up the year's standout activations",
-      "summary": "The winners include a stunt with zero media spend that drew 70.5bn impressions. Another campaign helped lift a Polish second-division club's average attendance by 42% to 26,183. A third was fronted by Tate McRae and tied music, sport and fashion together. The link points to NewsBreak's copy because I couldn't find ADWEEK's own URL.",
-      "sources": [
-        "ADWEEK (via NewsBreak)"
-      ],
-      "date": "2026-12-08",
-      "url": "https://newsbreak.com/adweek-310357647/5055420027111-adweek-s-2026-experiential-awards-making-irl-the-place-to-be",
-      "scores": {
-        "sports": "Low",
         "fashion": "Low",
         "marketing": "High"
       }
     },
     {
-      "headline": "Alzheimer's Society Christmas ad uses a family word game to show early dementia signs",
-      "summary": "The campaign was created by New Commercial Arts. It is one of the more creative charity Christmas campaigns of the season.",
+      "headline": "Visa enters pro cycling for the first time with Red Bull-Bora-Hansgrohe",
+      "summary": "Visa branding will appear on the team kit from 2027, adding cycling to a portfolio that includes the Olympics, FIFA, the NFL and Red Bull's F1 operations. The team includes Remco Evenepoel.",
       "sources": [
-        "Campaign"
+        "Reuters (via NewsBreak)"
       ],
-      "date": "2026-12-08",
-      "url": "https://www.campaignlive.co.uk/news/new-campaigns",
+      "date": "2026-12-09",
+      "url": "https://www.newsbreak.com/reuters-555486/5057794856974-cycling-visa-expands-sports-sponsorship-portfolio-with-red-bull-bora-hansgrohe-deal",
       "scores": {
-        "sports": "Very low",
+        "sports": "Medium",
         "fashion": "Very low",
-        "marketing": "Medium"
+        "marketing": "High"
       }
     },
     {
-      "headline": "WFA's outgoing CEO Stephan Loerke reflects on 20+ years leading the advertiser body",
-      "summary": "In the Marketing Week Podcast, Loerke looks back on his time as CEO of the World Federation of Advertisers and says marketers should trust their guts. It is a leadership-transition story for the marketing industry.",
+      "headline": "Booking.com on its test-and-learn creator pivot",
+      "summary": "Booking.com is leaving more room for experimentation in its creator strategy while looking to prove cost effectiveness. Its influencer team is integrating further with the wider marketing function.",
       "sources": [
         "Marketing Week"
       ],
-      "date": "2026-12-10",
-      "url": "https://marketingweek.com/vote-campaign-2026-semi-final",
+      "date": "2026-12-11",
+      "url": "https://www.marketingweek.com/booking-com-influencers-test-learn/",
       "scores": {
         "sports": "Very low",
         "fashion": "Very low",
