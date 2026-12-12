@@ -1,17 +1,47 @@
 {
-  "updated": "2026-12-11T21:33:27.417Z",
-  "intersection": [],
-  "sports": [
+  "updated": "2026-12-12T20:16:04.155Z",
+  "intersection": [
     {
-      "headline": "Netflix wins US rights to the 2030 and 2034 men's World Cups",
-      "summary": "Netflix has reportedly outbid Amazon and a Fox-Univision bid for English- and Spanish-language US rights to both tournaments, for around $3.75–4bn. It is the first time the men's World Cup has gone to a streamer in the US. Fox, which held the rights for the last three editions, said FIFA told it the rights would not be retained. Netflix and FIFA had not confirmed the deal when the story broke, and the National Association of Broadcasters criticised the move to a paywalled service.",
+      "headline": "Coco Gauff tops Sportico's highest-paid female athletes list for a fourth year with $41.8m",
+      "summary": "Sportico's 2026 ranking puts Gauff first at $41.8m, with $34m coming from endorsements. New deals this year include Chase and Miu Miu, which works with New Balance on her Grand Slam kits. Her wider portfolio includes Rolex, Bose, Fanatics and Head. The ranking shows how far women's sport has grown commercially, and it links tennis, luxury fashion and brand marketing.",
       "sources": [
-        "AP (via OPB)",
-        "CNBC",
-        "The Hollywood Reporter"
+        "https://secretmiami.com/coco-gauff-highest-paid-female-athlete-2026/"
       ],
       "date": "2026-12-11",
-      "url": "https://www.opb.org/article/2026/12/11/netflix-wins-us-broadcast-rights-to-the-2030-and-2034-men-s-world-cups-ap-sources-say/",
+      "url": "https://secretmiami.com/coco-gauff-highest-paid-female-athlete-2026/",
+      "scores": {
+        "sports": "High",
+        "fashion": "Medium",
+        "marketing": "High"
+      }
+    },
+    {
+      "headline": "Nike brand president Amy Montagne on winning the next generation as Nike expects no revenue growth for two years",
+      "summary": "In a Sportico interview after Nike's November investor day, Montagne says Nike's next hit will come from communities, not from Beaverton. She names Vinícius Jr., Caitlin Clark and JuJu Watkins as athletes Nike is building around, and points to growth in women's signature shoes. Nike told investors it does not expect revenue growth for two years. The interview covers the company's push to reconnect with young consumers through athletes, product and culture.",
+      "sources": [
+        "https://www.sportico.com/business/commerce/2026/nike-president-amy-montagne-social-media-1234960502/",
+        "https://youthsportshq.substack.com/p/how-nike-plans-to-reach-the-next"
+      ],
+      "date": "2026-12-10",
+      "url": "https://www.sportico.com/business/commerce/2026/nike-president-amy-montagne-social-media-1234960502/",
+      "scores": {
+        "sports": "Medium",
+        "fashion": "Medium",
+        "marketing": "High"
+      }
+    }
+  ],
+  "sports": [
+    {
+      "headline": "2027 Women's World Cup draw: USWNT land Sweden again, England face Morocco",
+      "summary": "The eight groups for the 32-team 2027 Women's World Cup were drawn in Rio on 11 December. The US face Sweden, who knocked them out in 2023, plus Ireland and the Philippines. Defending champions Spain meet Australia, and England start against Jorge Vilda's Morocco. Brazil open against New Zealand at the Maracanã on 24 June, and the final is at the same stadium on 25 July. Netflix is the exclusive US and Canada broadcaster.",
+      "sources": [
+        "https://who13.com/sports/ap-sports/ap-womens-world-cup-draw-set-to-take-place-in-rio-as-attention-turns-to-growth-of-the-sport/",
+        "https://www.npr.org/2026/12/11/nx-s1-6069495/fifa-womens-world-cup-soccer-brazil-2027",
+        "https://www.thescore.com/wwcup/news/3679971/womens-world-cup-draw-follow-live-as-groups-are-revealed"
+      ],
+      "date": "2026-12-11",
+      "url": "https://who13.com/sports/ap-sports/ap-womens-world-cup-draw-set-to-take-place-in-rio-as-attention-turns-to-growth-of-the-sport/",
       "scores": {
         "sports": "Very high",
         "fashion": "Very low",
@@ -19,48 +49,64 @@
       }
     },
     {
-      "headline": "2027 Women's World Cup draw sets up USA v Sweden, Spain v Australia",
-      "summary": "The eight groups for the first Women's World Cup in South America were drawn in Rio de Janeiro. It is the biggest edition yet, with 32 teams, and Netflix streamed the draw as its first Women's World Cup content. Group games include USA v Sweden, Germany v Norway, Japan v Netherlands and defending champion Spain v Australia.",
+      "headline": "Emirates signs record eight-year jersey deal with New Zealand Rugby, covering All Blacks and Black Ferns",
+      "summary": "Emirates will become front-of-jersey and official airline partner for all New Zealand Rugby national teams from 2028, replacing Altrad. It is the longest initial sponsorship term NZR has signed, and it covers the women's Black Ferns and Black Ferns XV as well as the All Blacks. The deal comes as NZR deals with a structural financial deficit. The announcement was made on 9 December, with coverage and reaction through 10 and 11 December.",
       "sources": [
-        "AP (via Yahoo Sports)",
-        "Netflix Tudum"
+        "https://kickoff.com/rugby/international-news/all-blacks-to-wear-emirates-logo-from-2028-in-new-deal",
+        "https://planetrugby.com/news/ex-new-zealand-rugby-boss-verdict-on-sponsorship-deal-for-all-blacks-who-should-always-be-unique"
       ],
-      "date": "2026-12-11",
-      "url": "https://sports.yahoo.com/womens-college-basketball/articles/2027-women-world-cup-draw-130000402.html",
+      "date": "2026-12-10",
+      "url": "https://kickoff.com/rugby/international-news/all-blacks-to-wear-emirates-logo-from-2028-in-new-deal",
       "scores": {
-        "sports": "Very high",
-        "fashion": "Very low",
-        "marketing": "Medium"
+        "sports": "High",
+        "fashion": "Low",
+        "marketing": "High"
       }
     }
   ],
   "fashion": [
     {
-      "headline": "Aisling Camps wins 2026 Empowered Vision Award with $100,000 grant and mentoring",
-      "summary": "The Trinidad-born, Brooklyn-based knitwear designer won the award for her designs, entrepreneurial vision and commitment to building a sustainable brand. The prize includes a $100,000 financial grant and mentoring.",
+      "headline": "Puma warns of wider 2026 operating loss as US licensing partner United Legwear fails to pay",
+      "summary": "Puma said on 11 December that its 2026 operating loss will exceed its guided range of €80m to €130m. The cause is a roughly €30m impairment on receivables from its US and Canada licensing partner, identified as United Legwear. Puma also said the problem will hit 2027 and it is too early to quantify the impact. This is a blow to the turnaround of a major sportswear brand.",
       "sources": [
-        "WWD"
+        "https://www.bloomberg.com/news/articles/2026-12-11/puma-projects-steeper-losses-as-licensing-partner-unable-to-pay",
+        "https://kelo.com/2026/12/11/puma-warns-of-bigger-operating-loss-on-us-licensing-partner-impairment/"
+      ],
+      "date": "2026-12-11",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/puma-projects-steeper-losses-as-licensing-partner-unable-to-pay",
+      "scores": {
+        "sports": "Medium",
+        "fashion": "High",
+        "marketing": "Low"
+      }
+    },
+    {
+      "headline": "Princess Diana's 'Revenge Dress' sells for record $7.2m; Chilean fashion museum revealed as buyer",
+      "summary": "The black silk Christina Stambolian dress sold at Sotheby's New York on 9 December for $7.2m (£5.5m). The Museo de la Moda in Santiago, Chile later confirmed it bought the garment. It is a landmark price for a fashion item and a cultural moment for fashion history collecting.",
+      "sources": [
+        "https://www.businessoffashion.com/topics/fashion-week/",
+        "https://hypebeast.com/2026/12/dior-stages-fall-2027-in-dublin-virgil-abloh-nyc-exhibition-opens-in-this-weeks-top-fashion-news"
       ],
       "date": "2026-12-10",
-      "url": "https://wwd.com/fashion-news/designer-luxury/aisling-camps-wins-2026-empowered-vision-award-100000-financial-grant-and-mentoring-1239490094",
+      "url": "https://www.businessoffashion.com/topics/fashion-week/",
       "scores": {
         "sports": "Very low",
-        "fashion": "Medium",
+        "fashion": "High",
         "marketing": "Low"
       }
     }
   ],
   "marketing": [
     {
-      "headline": "OpenAI appoints Uber's Georgie Jeffreys as CMO ahead of expected 2027 IPO",
-      "summary": "Jeffreys spent eleven years at Uber, most recently as CMO. She will lead OpenAI's global marketing team, a post vacant since inaugural CMO Kate Rouch stepped down. She reports to chief corporate affairs officer Jill Hazelbaker, who now oversees both marketing and communications. She joins Colin Fleming, who continues as CMO for business operations, so the role is split between consumer and B2B.",
+      "headline": "OpenAI hires Uber marketing chief Georgie Jeffreys as its CMO",
+      "summary": "OpenAI has appointed Georgie Jeffreys, a veteran of more than a decade at Uber, as chief marketing officer. She reports to chief corporate affairs officer Jill Hazelbaker, herself a recent Uber hire. Her record includes a Cannes Lions Grand Prix and a Grand Effie. She fills a role left empty since Kate Rouch stepped down in April, and the move is seen as an effort to sharpen OpenAI's public messaging under increased scrutiny.",
       "sources": [
-        "Marketing Week",
-        "Social Samosa (citing Bloomberg)",
-        "AI Weekly"
+        "https://www.socialsamosa.com/industry-updates/openai-former-uber-marketing-executive-georgie-jeffreys-cmo-12898193",
+        "https://www.adgully.com/post/24971/openai-appoints-georgie-jeffreys-as-chief-marketing-officer",
+        "https://www.marketingweek.com/"
       ],
       "date": "2026-12-11",
-      "url": "https://www.marketingweek.com/open-ai-cmo-uber/",
+      "url": "https://www.socialsamosa.com/industry-updates/openai-former-uber-marketing-executive-georgie-jeffreys-cmo-12898193",
       "scores": {
         "sports": "Very low",
         "fashion": "Very low",
@@ -68,60 +114,32 @@
       }
     },
     {
-      "headline": "Emirates becomes All Blacks major global partner in eight-year NZR deal from 2028",
-      "summary": "New Zealand Rugby confirmed an eight-year major global partnership with Emirates from 2028. It covers the All Blacks, Black Ferns, the Sevens sides, Māori All Blacks, All Blacks XV, Black Ferns XV and the U20s. Former NZR chief executive David Moffett welcomed the deal, noting it is the longest initial term NZR has signed with a partner.",
-      "sources": [
-        "Planet Rugby"
-      ],
-      "date": "2026-12-11",
-      "url": "https://planetrugby.com/news/ex-new-zealand-rugby-boss-verdict-on-sponsorship-deal-for-all-blacks-who-should-always-be-unique",
-      "scores": {
-        "sports": "High",
-        "fashion": "Low",
-        "marketing": "High"
-      }
-    },
-    {
       "headline": "TikTok extends FIFA content partnership to the 2027 Women's World Cup",
-      "summary": "Rights-holding broadcasters can stream the first 10 minutes of games on TikTok, and some games in full. Selected creators get special access at the 64-game tournament in Brazil. The value was not disclosed, and the deal was announced on the eve of the group draw.",
+      "summary": "TikTok's deal with FIFA, which covered the men's World Cup this year, now runs to the 2027 Women's World Cup in Brazil. Rights-holding broadcasters can stream the first 10 minutes of games on the platform, and some games in full. Selected creators get special access at matches, training sessions and fan festivals. The value was not disclosed, and the deal was announced on the eve of the group-stage draw.",
       "sources": [
-        "AP (via The Telegraph)",
-        "News4Jax (AP)"
+        "https://www.thetelegraph.com/sports/article/tiktok-and-fifa-extend-content-deal-to-2027-22574490.php",
+        "https://news4jax.com/sports/2026/12/10/tiktok-and-fifa-extend-content-deal-to-2027-womens-world-cup-in-brazil"
       ],
       "date": "2026-12-10",
       "url": "https://www.thetelegraph.com/sports/article/tiktok-and-fifa-extend-content-deal-to-2027-22574490.php",
       "scores": {
         "sports": "High",
-        "fashion": "Low",
+        "fashion": "Very low",
         "marketing": "High"
       }
     },
     {
-      "headline": "Visa enters pro cycling for the first time with Red Bull-Bora-Hansgrohe",
-      "summary": "Visa branding will appear on the team kit from 2027, adding cycling to a portfolio that includes the Olympics, FIFA, the NFL and Red Bull's F1 operations. The team includes Remco Evenepoel.",
+      "headline": "Premier League clubs get 'brutally honest' fan-written crests in outdoor ads for Formation Games",
+      "summary": "Agency Ace of Hearts has turned fans' weekly grievances into mock club crests for outdoor ads in the UK promoting Formation Games' football club ownership game. One example is a crest reading 'Added to Bezos' Basket'. It is an unconventional use of football's most sacred piece of branding.",
       "sources": [
-        "Reuters (via NewsBreak)"
+        "https://adage.com/creativity/work/aa-formation-games-crests"
       ],
-      "date": "2026-12-09",
-      "url": "https://www.newsbreak.com/reuters-555486/5057794856974-cycling-visa-expands-sports-sponsorship-portfolio-with-red-bull-bora-hansgrohe-deal",
+      "date": "2026-12-10",
+      "url": "https://adage.com/creativity/work/aa-formation-games-crests",
       "scores": {
         "sports": "Medium",
-        "fashion": "Very low",
+        "fashion": "Low",
         "marketing": "High"
-      }
-    },
-    {
-      "headline": "Booking.com on its test-and-learn creator pivot",
-      "summary": "Booking.com is leaving more room for experimentation in its creator strategy while looking to prove cost effectiveness. Its influencer team is integrating further with the wider marketing function.",
-      "sources": [
-        "Marketing Week"
-      ],
-      "date": "2026-12-11",
-      "url": "https://www.marketingweek.com/booking-com-influencers-test-learn/",
-      "scores": {
-        "sports": "Very low",
-        "fashion": "Very low",
-        "marketing": "Medium"
       }
     }
   ]
