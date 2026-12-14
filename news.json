@@ -1,65 +1,80 @@
 {
-  "updated": "2026-12-13T19:36:50.379Z",
+  "updated": "2026-12-14T21:47:44.621Z",
   "intersection": [],
   "sports": [
     {
-      "headline": "2027 Women's World Cup draw sets the groups for Brazil",
-      "summary": "The final draw for the 2027 Women's World Cup took place on 11 December. It split the 32 teams and placeholders into eight groups of four ahead of the first Women's World Cup in South America. Commercial interest is high: Nike and Adidas are preparing for a brand battle in Brazil, and Germany's women move from Adidas to Nike in 2027.",
+      "headline": "Indiana Fever fire head coach Stephanie White, completing front-office overhaul",
+      "summary": "The Fever finished their offseason overhaul by announcing that Stephanie White will not return as head coach. Assistant coaches were also let go. New general manager Becky Bonner was introduced last week, and the club has started a search for a new coach. Caitlin Clark's team is the WNBA's biggest commercial draw, so the changes matter. The only link I found is an aggregator that credits Front Office Sports as the original reporter, so check the original FOS piece before use.",
       "sources": [
-        "https://www.espn.com/soccer/story/_/id/48983407/everything-need-know-2027-womens-world-cup-format-qualified-more",
-        "https://en.wikipedia.org/wiki/2027_FIFA_Women's_World_Cup"
+        "Front Office Sports (via urgent.news)"
       ],
-      "date": "2026-12-11",
-      "url": "https://www.espn.com/soccer/story/_/id/48983407/everything-need-know-2027-womens-world-cup-format-qualified-more",
-      "scores": {
-        "sports": "Very high",
-        "fashion": "Low",
-        "marketing": "Medium"
-      }
-    },
-    {
-      "headline": "WNBA star A'ja Wilson signs multiyear deal with The Farmer's Dog",
-      "summary": "The Farmer's Dog announced a multiyear partnership with WNBA superstar A'ja Wilson. She will promote the pet food brand and link it with her A'ja Wilson Foundation. The deal adds to the growing commercial value of women's basketball stars.",
-      "sources": [
-        "https://www.sportico.com/personalities/people/2026/sportico-transactions-moves-mergers-roundup-december-11-26-1234960611/",
-        "https://sports.yahoo.com/sports-business/articles/sportico-transactions-moves-mergers-roundup-190000122.html"
-      ],
-      "date": "2026-12-11",
-      "url": "https://www.sportico.com/personalities/people/2026/sportico-transactions-moves-mergers-roundup-december-11-26-1234960611/",
+      "date": "2026-12-14",
+      "url": "https://urgent.news/2026/12/14/fever-fire-stephanie-white-to-complete-front-office-overhaul",
       "scores": {
         "sports": "High",
-        "fashion": "Low",
-        "marketing": "Medium"
+        "fashion": "Very low",
+        "marketing": "Low"
       }
     }
   ],
-  "fashion": [],
-  "marketing": [
+  "fashion": [
     {
-      "headline": "OpenAI appoints ex-Uber marketer Georgie Jeffreys as chief marketing officer",
-      "summary": "OpenAI has hired Georgie Jeffreys, who spent more than a decade at Uber and was most recently its CMO. She fills a role left open since Kate Rouch stepped back. She will report to chief corporate affairs officer Jill Hazelbaker, another recent Uber hire. The appointment, first reported by Bloomberg from an internal memo, builds OpenAI's marketing and communications bench ahead of a reported 2027 IPO.",
+      "headline": "Armani nears sale of 15% stake to L'Oréal, EssilorLuxottica and heirs, and restructures European business",
+      "summary": "Reuters reported on Sunday that Giorgio Armani's estate could agree to sell an initial 15% stake by the end of the year. L'Oréal would take about 10%, with EssilorLuxottica and the heirs taking smaller slices. This would be the first ownership sale since the founder's death, and local reports on Monday said it could close by Friday. BoF separately reports that Armani is restructuring its European business to cut costs ahead of the deal.",
       "sources": [
-        "https://www.storyboard18.com/brand-makers/openai-appoints-former-uber-marketing-executive-georgie-jeffreys-as-cmo-ws-l-116546.htm",
-        "https://mediabrief.com/openai-appoints-georgie-jeffreys-as-chief-marketing-officer/",
-        "https://aiweekly.co/alerts/openai-names-ubers-georgie-jeffreys-as-cmo-before-2027-ipo"
+        "Reuters (via The Company Chronicle)",
+        "Wisevoter",
+        "Business of Fashion"
       ],
-      "date": "2026-12-11",
-      "url": "https://www.storyboard18.com/brand-makers/openai-appoints-former-uber-marketing-executive-georgie-jeffreys-as-cmo-ws-l-116546.htm",
+      "date": "2026-12-13",
+      "url": "https://thecompanychronicle.com/story/armani-15-percent-stake-sale-year-end-loreal-essilorluxottica-2026",
       "scores": {
         "sports": "Very low",
+        "fashion": "Very high",
+        "marketing": "Low"
+      }
+    },
+    {
+      "headline": "Puma shares fall about 12% after profit warning over unpaid licensing partner",
+      "summary": "Puma shares fell 10–13% on Monday. On Friday evening the company warned that its 2026 operating loss will be wider than its €80–130m guidance. A North American licensing partner, identified as United Legwear, cannot meet its payments, which costs about €30m. Puma says the problem will also hit 2027, a blow to its turnaround against Nike and Adidas. The warning itself came on Friday 11 December, so the Monday market reaction is the new development.",
+      "sources": [
+        "Reuters (via Investing.com)",
+        "TheIndustry.fashion",
+        "Business of Fashion"
+      ],
+      "date": "2026-12-14",
+      "url": "https://www.investing.com/news/stock-market-news/puma-shares-drop-10-after-warning-of-wider-operating-loss-5084595",
+      "scores": {
+        "sports": "Medium",
+        "fashion": "High",
+        "marketing": "Low"
+      }
+    }
+  ],
+  "marketing": [
+    {
+      "headline": "Etihad replaces HSBC as BWF World Tour title sponsor in four-year deal from 2027",
+      "summary": "Etihad Airways and the Badminton World Federation announced a four-year title sponsorship, and the circuit becomes the Etihad BWF World Tour from 2027. HSBC had held the title since 2018. Etihad is tying the deal to a new Hangzhou–Abu Dhabi route from March 2027, aimed at badminton's biggest fanbase in China. The deal is announced by press release, and I found no independent trade-press report.",
+      "sources": [
+        "Zawya (Etihad/BWF press release)",
+        "World Today News"
+      ],
+      "date": "2026-12-14",
+      "url": "https://www.zawya.com/en/press-release/companies-news/etihad-takes-centre-court-as-title-sponsor-of-the-bwf-world-tour-2941879",
+      "scores": {
+        "sports": "High",
         "fashion": "Very low",
         "marketing": "High"
       }
     },
     {
-      "headline": "Kalshi's Martha Stewart insider-trading ad voted Ad Age's best campaign of 2026",
-      "summary": "Ad Age readers chose the best campaign of 2026. The vote came down to a showdown between Kalshi's 'Pecan Pie' and K18's 'Tumblehair', with Levi's and Etsy also in the top four. Kalshi's Martha Stewart spot, an insider-trading awareness campaign, reportedly took the title.",
+      "headline": "General Mills names Ben Irby chief marketing officer",
+      "summary": "General Mills promoted 25-year company veteran Ben Irby to CMO from 1 January 2027. He will report to incoming chief commercial officer Josh Yates. The company says he will expand work with creators and retail media. This is a senior marketing leadership move at a global FMCG giant, but the source is a company release rather than trade-press reporting.",
       "sources": [
-        "https://adage.com/events-awards/year-in-review/2026/aa-best-campaign-2026-readers-choice-winner",
-        "https://nextpredict.io/market-news/industry/kalshi-martha-stewart-ad-age"
+        "Business Wire (General Mills)"
       ],
-      "date": "2026-12-11",
-      "url": "https://adage.com/events-awards/year-in-review/2026/aa-best-campaign-2026-readers-choice-winner",
+      "date": "2026-12-14",
+      "url": "https://www.financialcontent.com/article/bizwire-2026-12-14-general-mills-names-ben-irby-chief-marketing-officer",
       "scores": {
         "sports": "Very low",
         "fashion": "Very low",
