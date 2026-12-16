@@ -1,28 +1,74 @@
 {
-  "updated": "2026-12-16T00:49:59.084Z",
-  "intersection": [],
+  "updated": "2026-12-16T15:42:55.961Z",
+  "intersection": [
+    {
+      "headline": "USA Fencing courts luxury brands ahead of LA28 with Brittny and Jenson Button as ambassadors",
+      "summary": "Modern Retail reports USA Fencing is betting on luxury hospitality, an affluent audience and athlete-led marketing to attract partners for the 2028 Olympics. The federation is still finalising its LA28 commercial agreements. Cloudflare is already on board, and it is courting luxury sponsors beyond tennis, golf and F1.",
+      "sources": [
+        "https://modernretail.co/marketing/usa-fencing-is-courting-luxury-brands-ahead-of-the-2028-olympics"
+      ],
+      "date": "2026-12-16",
+      "url": "https://modernretail.co/marketing/usa-fencing-is-courting-luxury-brands-ahead-of-the-2028-olympics",
+      "scores": {
+        "sports": "Medium",
+        "fashion": "Medium",
+        "marketing": "High"
+      }
+    }
+  ],
   "sports": [
     {
-      "headline": "UFC and US Army launch marketing partnership with 'Service Member Walkouts'",
-      "summary": "The Army becomes title sponsor of every UFC BJJ event. It also gets Octagon branding at selected UFC numbered events and Fight Nights. Active-duty and retired service members, including Medal of Honor recipients, can accompany fighters on main-card walkouts. Fighters may also appear in Army campaigns.",
+      "headline": "FIFA says more than one million tickets sold for the 2027 Women's World Cup",
+      "summary": "FIFA reports over one million tickets sold for the Brazil-hosted tournament, with more than 400,000 bought online in nine hours in the latest sales phase. The opening match and the Maracanã final sold out in about 70 minutes. This is strong evidence of growing demand for women's football. The report comes from a Romanian outlet citing FIFA; I could not retrieve FIFA's own release.",
       "sources": [
-        "https://www.sherdog.com/news/news/UFC-US-Army-announce-marketing-deal-with-service-member-walkouts-204017"
+        "https://informat.ro/en/sport/2027-womens-world-cup-surpasses-one-million-tickets-sold-152365"
       ],
       "date": "2026-12-15",
-      "url": "https://www.sherdog.com/news/news/UFC-US-Army-announce-marketing-deal-with-service-member-walkouts-204017",
+      "url": "https://informat.ro/en/sport/2027-womens-world-cup-surpasses-one-million-tickets-sold-152365",
+      "scores": {
+        "sports": "Very high",
+        "fashion": "Very low",
+        "marketing": "Medium"
+      }
+    },
+    {
+      "headline": "Aston Martin F1 ends Ondas sponsorship less than a month after announcing it",
+      "summary": "Aston Martin terminated its multi-year deal with US defence-technology firm Ondas with immediate effect, after The Guardian reported staff had resigned over promoting the company. The deal, announced on 18 November, was meant to run to 2029. Ondas branding had appeared on the cars at the final three races. The original Autosport report is dated 13 December, so the story is at the edge of the 48-hour window.",
+      "sources": [
+        "https://www.grandprix247.com/formula-1-news/aston-martin-terminate-ondas-sponsorship-deal-with-immediate-effect-following-staff-resignations",
+        "https://www.autosport.com/f1/news/aston-martin-ends-controversial-ondas-f1-sponsorship-agreement/10882654/",
+        "https://insidersport.com/2026/12/15/aston-martin-ends-ondas-deal-staff-exi/"
+      ],
+      "date": "2026-12-14",
+      "url": "https://www.grandprix247.com/formula-1-news/aston-martin-terminate-ondas-sponsorship-deal-with-immediate-effect-following-staff-resignations",
       "scores": {
         "sports": "High",
         "fashion": "Very low",
         "marketing": "High"
+      }
+    },
+    {
+      "headline": "Lionel Messi wins Major League Soccer MVP for a third time",
+      "summary": "Reuters' daily sports summary reports Messi has taken the MLS MVP award for the third time, extending his impact on the league and its commercial profile.",
+      "sources": [
+        "https://www.devdiscourse.com/article/international/4021831-reuters-sports-news-summary"
+      ],
+      "date": "2026-12-16",
+      "url": "https://www.devdiscourse.com/article/international/4021831-reuters-sports-news-summary",
+      "scores": {
+        "sports": "High",
+        "fashion": "Very low",
+        "marketing": "Medium"
       }
     }
   ],
   "fashion": [
     {
       "headline": "Armani Group stake sale nears completion",
-      "summary": "WWD reports the sale of a minority stake in Giorgio Armani's group is close to completion. Armani's main heirs are said to be investing alongside L'Oréal and EssilorLuxottica. FashionNetwork separately reported that Armani is working on a European restructuring plan ahead of the deal. The link is WWD's Digital Daily for 15 December, which lists the story.",
+      "summary": "WWD reports the sale of an initial stake in the Armani Group is close to completion. It follows reports the Italian house is restructuring its European business and could seal a deal for a 15% stake by year-end. The stake is reported to involve investors including L'Oréal and EssilorLuxottica.",
       "sources": [
-        "https://wwd.com/wwd-publications/digital-daily/2026-12-15-1239498263/"
+        "https://wwd.com/wwd-publications/digital-daily/2026-12-15-1239498263/",
+        "https://us.fashionnetwork.com/"
       ],
       "date": "2026-12-15",
       "url": "https://wwd.com/wwd-publications/digital-daily/2026-12-15-1239498263/",
@@ -33,45 +79,87 @@
       }
     },
     {
-      "headline": "Puma warns of wider 2026 loss after licensing partner United Legwear fails to pay",
-      "summary": "Puma shares fell 12% on Monday after the brand warned its 2026 operating loss would be bigger than forecast. It is taking a €30m impairment because North American licensing partner United Legwear missed payment obligations. WWD reports United Legwear could face restructuring. The sell-off also dragged on Adidas shares ahead of Nike's results.",
+      "headline": "Puma shares fall about 14% as US licensing partner United Legwear fails to meet payments",
+      "summary": "Puma said a €30m impairment on receivables from its US and Canada licensing partner will deepen its 2026 operating loss beyond the previous €80m–€130m forecast. It also warned the problem will affect 2027. The licensing partner supplies a significant share of Puma's royalty income.",
       "sources": [
-        "https://businessoffashion.com/news/retail/puma-falls-as-it-warns-of-wider-operating-loss",
-        "https://rte.ie/news/business/2026/1214/1602841-puma-shares-slide",
-        "https://wwd.com/business-news/financial/united-legwear-apparel-difficulties-brands-1239499221/"
+        "https://wwd.com/footwear-news/shoe-industry-news/puma-united-legwear-payment-failure-stock-price-1239497233/",
+        "https://journalarta.com/en/2026/12/14/puma-shares-plunge-12-percent-wider-2026-loss/"
       ],
       "date": "2026-12-14",
-      "url": "https://businessoffashion.com/news/retail/puma-falls-as-it-warns-of-wider-operating-loss",
+      "url": "https://wwd.com/footwear-news/shoe-industry-news/puma-united-legwear-payment-failure-stock-price-1239497233/",
       "scores": {
         "sports": "Medium",
         "fashion": "High",
+        "marketing": "Low"
+      }
+    },
+    {
+      "headline": "Hermès gets a rare sell call as Barclays sees more pain for luxury",
+      "summary": "Barclays analysts cite lower growth expectations, reduced margin visibility, downside earnings risks and concerns over sector valuation multiples. The call is a notable negative signal on one of luxury's most resilient names.",
+      "sources": [
+        "https://www.businessoffashion.com/news/"
+      ],
+      "date": "2026-12-14",
+      "url": "https://www.businessoffashion.com/news/",
+      "scores": {
+        "sports": "Very low",
+        "fashion": "High",
+        "marketing": "Low"
+      }
+    },
+    {
+      "headline": "Zendaya, Anya Taylor-Joy and Law Roach dissect the 'Dune: Part Three' press tour at FIT",
+      "summary": "The stars joined stylist Law Roach in conversation with FIT's president on how standout red-carpet moments are built for a film campaign. It is an insight into the fashion-led strategy behind a major press tour.",
+      "sources": [
+        "https://wwd.com/fashion-news/fashion-features/zendaya-anya-taylor-joy-law-roach-fit-to-discuss-press-tour-dune-part-three-1239499459/"
+      ],
+      "date": "2026-12-15",
+      "url": "https://wwd.com/fashion-news/fashion-features/zendaya-anya-taylor-joy-law-roach-fit-to-discuss-press-tour-dune-part-three-1239499459/",
+      "scores": {
+        "sports": "Very low",
+        "fashion": "Medium",
+        "marketing": "Medium"
+      }
+    },
+    {
+      "headline": "Converse and Collina Strada debut the ballet-inspired Chuck Taylor Plié",
+      "summary": "A new Chuck Taylor silhouette from Collina Strada's Hillary Taymour, drawing on pointe shoes, with an angular toe, removable tongue and flared outsole. It launched on 15 December at $145–$155.",
+      "sources": [
+        "https://hypebeast.com/2026/12/converse-collina-strada-the-chuck-taylor-plie-multi-egret-silver-birch-black-black-sand-thunderstorm-collaboration-release-info"
+      ],
+      "date": "2026-12-15",
+      "url": "https://hypebeast.com/2026/12/converse-collina-strada-the-chuck-taylor-plie-multi-egret-silver-birch-black-black-sand-thunderstorm-collaboration-release-info",
+      "scores": {
+        "sports": "Very low",
+        "fashion": "Medium",
+        "marketing": "Low"
+      }
+    },
+    {
+      "headline": "Linkin Park and Dickies announce first collaborative collection",
+      "summary": "The workwear collection fuses Dickies staples such as the Eisenhower Jacket and 874 work pants with Linkin Park artwork and symbols. It dropped on 15 December and was announced by Hypebeast around 14 December.",
+      "sources": [
+        "https://hypebeast.com/2026/12/linkin-park-dickies-collaboration-hybrid-theory"
+      ],
+      "date": "2026-12-14",
+      "url": "https://hypebeast.com/2026/12/linkin-park-dickies-collaboration-hybrid-theory",
+      "scores": {
+        "sports": "Very low",
+        "fashion": "Medium",
         "marketing": "Low"
       }
     }
   ],
   "marketing": [
     {
-      "headline": "General Mills names Ben Irby chief marketing officer from January 2027",
-      "summary": "Irby, a 25-year General Mills veteran and current head of its Snacks unit, takes over marketing for 100+ brands including Cheerios and Pillsbury. His remit covers influencer marketing, retail media, content and data. He reports to incoming Chief Commercial Officer Josh Yates, under incoming CEO Dana McNabb.",
+      "headline": "OpenAI's new ChatGPT ads turn a single day into a movie trailer",
+      "summary": "Shot on 35mm film with real actors on location, the campaign uses traditional cinematic craft to humanise AI. Ad Age also ran a separate piece with the creatives behind it.",
       "sources": [
-        "https://www.investing.com/news/company-news/general-mills-names-ben-irby-as-cmo-starting-jan-2027-93CH-5086288"
-      ],
-      "date": "2026-12-14",
-      "url": "https://www.investing.com/news/company-news/general-mills-names-ben-irby-as-cmo-starting-jan-2027-93CH-5086288",
-      "scores": {
-        "sports": "Very low",
-        "fashion": "Very low",
-        "marketing": "High"
-      }
-    },
-    {
-      "headline": "Compare the Market's chief customer officer Tom Wallis leaves to become Wise CMO",
-      "summary": "Marketing Week reports Tom Wallis will join challenger payments business Wise as chief marketing officer in January. He moves from Compare the Market, where he was chief customer officer. The link is Marketing Week's homepage, where the story is listed.",
-      "sources": [
-        "https://www.marketingweek.com/"
+        "https://www.newslocker.com/en-us/profession/advertising/13-campaigns-that-made-creatives-jealous-in-2026/",
+        "https://adage.com/creativity./"
       ],
       "date": "2026-12-15",
-      "url": "https://www.marketingweek.com/",
+      "url": "https://www.newslocker.com/en-us/profession/advertising/13-campaigns-that-made-creatives-jealous-in-2026/",
       "scores": {
         "sports": "Very low",
         "fashion": "Very low",
@@ -80,14 +168,42 @@
     },
     {
       "headline": "Ikea's new ad is a 992-word AI prompt that can redesign a room",
-      "summary": "Shoppers photograph their room and the single-page ad, and AI returns design mockups and shopping lists. Ad Age picks it as one of the day's standout creative campaigns. The link is Ad Age's campaigns listing, where the story is featured.",
+      "summary": "Shoppers photograph their room and the single-page print ad, and AI returns design mock-ups and shopping lists. It is a creative rethink of the catalogue format.",
+      "sources": [
+        "https://adage.com/creativity/work/aa-ikea-prompted-catalog"
+      ],
+      "date": "2026-12-15",
+      "url": "https://adage.com/creativity/work/aa-ikea-prompted-catalog",
+      "scores": {
+        "sports": "Very low",
+        "fashion": "Very low",
+        "marketing": "High"
+      }
+    },
+    {
+      "headline": "Netflix and Kieran Culkin make a 'deranged' case for what counts as Christmas viewing",
+      "summary": "The streamer subverts holiday ad conventions with a campaign built on what viewers actually watch in December.",
+      "sources": [
+        "https://adage.com/creativity./"
+      ],
+      "date": "2026-12-15",
+      "url": "https://adage.com/creativity./",
+      "scores": {
+        "sports": "Very low",
+        "fashion": "Very low",
+        "marketing": "High"
+      }
+    },
+    {
+      "headline": "Sephora Canada drops its least subtle holiday hint yet, on a Zamboni",
+      "summary": "With agency Courage, the beauty retailer took shoppers' Instagram wish lists onto the ice at a Toronto Maple Leafs game. It is an unconventional use of a live sports environment.",
       "sources": [
         "https://adage.com/creativity/campaigns-commercials/"
       ],
       "date": "2026-12-15",
       "url": "https://adage.com/creativity/campaigns-commercials/",
       "scores": {
-        "sports": "Very low",
+        "sports": "Low",
         "fashion": "Low",
         "marketing": "High"
       }
