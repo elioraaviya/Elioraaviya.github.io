@@ -1,15 +1,16 @@
 {
-  "updated": "2026-12-17T11:20:08.949Z",
+  "updated": "2026-12-18T10:53:05.174Z",
   "intersection": [
     {
-      "headline": "Nike reports Q2 results today as Wall Street braces for an 11% revenue drop",
-      "summary": "Nike reports fiscal Q2 results after the US market close on 17 December. Analysts expect revenue down nearly 11% to about $11.1bn, with weak sportswear demand, Jordan inventory excess and declining Greater China sales weighing on the quarter. Moody's has cut Nike's credit rating to A3. This is the first earnings report since the company's November turnaround strategy, and the stock is down roughly 47% this year.",
+      "headline": "Nike misses Q2 estimates as sales fall in all key markets, with Greater China down 32%",
+      "summary": "Revenue fell 11% to $11.02bn against $11.10bn expected, and earnings per share were 37 cents against 38 expected. Nike reaffirmed its full-year guidance, and CEO Elliott Hill said the company is prioritising quality of revenue over volume under its 'Full Stride Ahead' strategy. The results show how slow the turnaround at the world's biggest sportswear brand is.",
       "sources": [
-        "TheStreet",
-        "Seeking Alpha"
+        "CNBC",
+        "FashionNetwork",
+        "Business of Fashion"
       ],
-      "date": "2026-12-16",
-      "url": "https://www.thestreet.com/investing/stocks/nke-nike-oppenheimer-expects-nikes-q2-results-to-be-soft-but-in-line",
+      "date": "2026-12-17",
+      "url": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html",
       "scores": {
         "sports": "Medium",
         "fashion": "High",
@@ -19,161 +20,178 @@
   ],
   "sports": [
     {
-      "headline": "Charter to shut Spectrum SportsNet, putting Lakers' $200M TV rights deal in doubt",
-      "summary": "Charter told the Lakers on 15 December that it will close Spectrum SportsNet, the regional sports network that airs the team's games. It also intends to stop carrying games after this season and to skip a $200M rights-fee payment due at the end of 2026. The Lakers have publicly pushed back, and local media provides more than 25% of their revenue. The dispute lands four months after Joshua Kushner and Bob Iger agreed to buy the team for $12.5bn.",
+      "headline": "Netflix wins exclusive US rights to the 2030 and 2034 men's World Cups",
+      "summary": "FIFA confirmed that Netflix has the exclusive English and Spanish rights in the US to all 104 matches of both tournaments. Variety reports the price at nearly $4bn, and Netflix outbid Fox. FIFA calls Netflix the first streamer to hold exclusive US rights to both the men's and women's World Cups. It is a major shift in how the sport reaches American audiences.",
       "sources": [
-        "Sportico"
+        "FIFA",
+        "NBC News",
+        "Variety"
       ],
-      "date": "2026-12-16",
-      "url": "https://www.sportico.com/leagues/basketball/2026/los-angeles-lakers-local-media-rsn-deal-charter-spectrum-1234960965/",
+      "date": "2026-12-17",
+      "url": "https://inside.fifa.com/en/news/netflix-2030-and-2034-editions-of-the-fifa-world-cup",
       "scores": {
-        "sports": "High",
+        "sports": "Very high",
         "fashion": "Very low",
         "marketing": "Medium"
       }
     },
     {
-      "headline": "Virginia Tech and Nike agree 10-year partnership running to 2037",
-      "summary": "Virginia Tech announced a 10-year deal with Nike, effective 1 July 2026 and running to 30 June 2037. Nike stays exclusive supplier of footwear, apparel and equipment for the university's 22 varsity programmes. The agreement also includes opportunities for student-athletes to build their own brands with Nike.",
-      "sources": [
-        "WSLS"
-      ],
-      "date": "2026-12-16",
-      "url": "https://www.wsls.com/news/local/2026/12/16/virginia-tech-nike-announce-landmark-10-year-partnership/",
-      "scores": {
-        "sports": "Medium",
-        "fashion": "Low",
-        "marketing": "Medium"
-      }
-    }
-  ],
-  "fashion": [
-    {
-      "headline": "Armani Foundation approves sale of 15% stake to L'Oréal, EssilorLuxottica and Armani heirs",
-      "summary": "The board of the Fondazione Giorgio Armani approved the sale of a 15% stake to L'Oréal, EssilorLuxottica and the Armani heirs, with an agreement expected on 17 December. The foundation inherited the group's entire share capital after Giorgio Armani died in September 2025. This is a major ownership shift at one of Italian fashion's most iconic houses.",
-      "sources": [
-        "FashionUnited"
-      ],
-      "date": "2026-12-16",
-      "url": "https://fashionunited.com/",
-      "scores": {
-        "sports": "Very low",
-        "fashion": "Very high",
-        "marketing": "Low"
-      }
-    },
-    {
-      "headline": "Inditex overtakes LVMH as Europe's most valuable fashion stock for the first time since 2017",
-      "summary": "Zara owner Inditex has taken LVMH's crown as Europe's most valuable fashion company by market value. Demand for more affordable clothing is proving resilient while luxury spending slows. It is a notable symbolic shift in the industry's balance of power.",
-      "sources": [
-        "The Business of Fashion"
-      ],
-      "date": "2026-12-16",
-      "url": "https://www.businessoffashion.com/topics/luxury/",
-      "scores": {
-        "sports": "Very low",
-        "fashion": "Very high",
-        "marketing": "Low"
-      }
-    },
-    {
-      "headline": "Valentino issues formal statement that Alessandro Michele is not leaving",
-      "summary": "Valentino took the unusual step of publicly denying persistent rumours that creative director Alessandro Michele is exiting the house. The statement comes amid constant creative-director turnover across luxury fashion.",
-      "sources": [
-        "Daily Front Row"
-      ],
-      "date": "2026-12-16",
-      "url": "https://fashionweekdaily.com/",
-      "scores": {
-        "sports": "Very low",
-        "fashion": "High",
-        "marketing": "Low"
-      }
-    },
-    {
-      "headline": "Puma warns a failed sock licensing partner will hit its 2027 plans",
-      "summary": "On 11 December Puma said its US sock licensee could not meet its payment obligations and that the fallout would extend into 2027. The shares were trading near a 52-week low, about 38% below their 52-week high. Puma is under pressure from rivals Nike, Adidas and Anta.",
-      "sources": [
-        "Yahoo Finance"
-      ],
-      "date": "2026-12-16",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/pumas-sock-partner-stopped-paying-001700142.html",
-      "scores": {
-        "sports": "Low",
-        "fashion": "Medium",
-        "marketing": "Low"
-      }
-    }
-  ],
-  "marketing": [
-    {
-      "headline": "General Mills promotes Ben Irby to CMO, reviving a title retired in 2021",
-      "summary": "Irby, president of the Snacks Operating Unit, becomes chief marketing officer from January 2027. His brief is to build influencer marketing, retail media and data capabilities across more than 100 brands. General Mills dropped the formal CMO title in 2021 after Ivan Pollard left. It is also merging marketing, sales and insights into a new commercial division.",
-      "sources": [
-        "Marketing Dive",
-        "Yahoo Finance (Business Wire)"
-      ],
-      "date": "2026-12-15",
-      "url": "https://www.marketingdive.com/news/general-mills-names-new-cmo-as-lines-between-culture-commerce-blur/877335/",
-      "scores": {
-        "sports": "Very low",
-        "fashion": "Very low",
-        "marketing": "High"
-      }
-    },
-    {
-      "headline": "Omnicom Advertising expands its country-led model to the US and UK",
-      "summary": "Campaign reports that Omnicom is extending its country-based operating model to its two largest advertising markets. It is a structural change for one of the biggest agency groups.",
-      "sources": [
-        "Campaign"
-      ],
-      "date": "2026-12-16",
-      "url": "https://www.campaignlive.co.uk/news",
-      "scores": {
-        "sports": "Very low",
-        "fashion": "Very low",
-        "marketing": "High"
-      }
-    },
-    {
-      "headline": "U.S. Army becomes official UFC sponsor, taking Octagon mat branding and BJJ title rights",
-      "summary": "The Army's brand will appear on the Octagon mat and across advertising assets for numbered events and Fight Nights. It will also be title sponsor of UFC BJJ events. A Service Member Walkout programme will put soldiers alongside fighters during main-card walkouts. Financial terms were not disclosed.",
-      "sources": [
-        "Ministry of Sport"
-      ],
-      "date": "2026-12-15",
-      "url": "https://ministryofsport.com/u-s-army-signs-official-sponsorship-deal-with-ufc-gaining-octagon-mat-branding-and-broadcast-presence/",
-      "scores": {
-        "sports": "Medium",
-        "fashion": "Very low",
-        "marketing": "High"
-      }
-    },
-    {
-      "headline": "Etihad Airways named BWF World Tour title sponsor for 2027–2030, replacing HSBC",
-      "summary": "Etihad signed a four-year title sponsorship of badminton's World Tour. It takes over from HSBC, which had backed the circuit since 2018, and builds on Etihad's role as BWF's global airline partner since January 2025.",
+      "headline": "Etihad Airways becomes title sponsor of the BWF World Tour from 2027",
+      "summary": "Etihad takes over from HSBC in a four-year deal covering the 2027–2030 seasons. It builds on the airline's role as BWF's global airline partner since January 2025. The deal opens a new commercial chapter for the badminton circuit.",
       "sources": [
         "Sportsmint Media"
       ],
       "date": "2026-12-17",
       "url": "https://sportsmintmedia.com/etihad-to-become-title-sponsor-of-bwf-world-tour-from-2027/",
       "scores": {
+        "sports": "High",
+        "fashion": "Very low",
+        "marketing": "High"
+      }
+    },
+    {
+      "headline": "Texas Tech QB Thomas Castellanos wins court order against the NCAA, clearing him for the College Football Playoff",
+      "summary": "A temporary restraining order makes Castellanos eligible for Texas Tech's CFP game against Miami and the rest of the playoff. It settles a story that had put Texas Tech at risk of forfeiting.",
+      "sources": [
+        "Front Office Sports"
+      ],
+      "date": "2026-12-17",
+      "url": "https://frontofficesports.com/article/thomas-castellanos-court-order-texas-tech-run/",
+      "scores": {
+        "sports": "High",
+        "fashion": "Very low",
+        "marketing": "Low"
+      }
+    },
+    {
+      "headline": "Lakers' contested $200m local TV deal with Charter",
+      "summary": "Sportico analyses the contested local media deal, coming four months after Joshua Kushner and Bob Iger agreed to buy the franchise for $12.5bn. Charter's challenge raises questions about the team's regional TV rights.",
+      "sources": [
+        "Sportico"
+      ],
+      "date": "2026-12-16",
+      "url": "https://www.sportico.com/",
+      "scores": {
+        "sports": "Medium",
+        "fashion": "Very low",
+        "marketing": "Medium"
+      }
+    }
+  ],
+  "fashion": [
+    {
+      "headline": "Armani Foundation sells 15% of Armani Group to L'Oréal, EssilorLuxottica and heirs",
+      "summary": "The stake sale is framed as securing the group's 'total independence'. It is a major ownership development for one of the world's most important independent fashion houses.",
+      "sources": [
+        "WWD",
+        "TheIndustry.fashion"
+      ],
+      "date": "2026-12-17",
+      "url": "https://wwd.com/wwd-publications/digital-daily/2026-12-17-1239503140/",
+      "scores": {
+        "sports": "Very low",
+        "fashion": "Very high",
+        "marketing": "Low"
+      }
+    },
+    {
+      "headline": "Burberry opens its largest-ever brand exhibition in Shanghai to close its 170th anniversary year",
+      "summary": "'Ever Forward: The Archive on Stage' opened at West Bund Dome on 17 December and runs to 14 January 2027. It shows archive pieces including a 1917 trench coat, live craft demonstrations by the Castleford team, and coats embroidered with students from Donghua University. It is aimed at deepening Burberry's cultural ties in China.",
+      "sources": [
+        "Culted",
+        "WWD"
+      ],
+      "date": "2026-12-17",
+      "url": "https://culted.com/fashion/burberry-is-bringing-170-years-of-fashion-to-shanghai/",
+      "scores": {
+        "sports": "Very low",
+        "fashion": "High",
+        "marketing": "Medium"
+      }
+    }
+  ],
+  "marketing": [
+    {
+      "headline": "Philippe Krakowsky, architect of the IPG sale, retires as Omnicom co-COO",
+      "summary": "Krakowsky is stepping down from the co-COO role at Omnicom. He led the IPG sale, so this is a notable leadership change at the world's largest agency group.",
+      "sources": [
+        "Campaign"
+      ],
+      "date": "2026-12-16",
+      "url": "https://www.campaignlive.co.uk/",
+      "scores": {
+        "sports": "Very low",
+        "fashion": "Very low",
+        "marketing": "High"
+      }
+    },
+    {
+      "headline": "Global hires former TikTok exec Stuart Flint as commercial chief",
+      "summary": "The media owner has recruited a senior TikTok executive to lead its commercial operation. It is a notable senior move in media and advertising.",
+      "sources": [
+        "Campaign"
+      ],
+      "date": "2026-12-17",
+      "url": "https://www.campaignlive.co.uk/news/media",
+      "scores": {
+        "sports": "Very low",
+        "fashion": "Very low",
+        "marketing": "High"
+      }
+    },
+    {
+      "headline": "Tinder global CMO Melissa Hobley to leave after more than four years",
+      "summary": "Hobley joined Tinder in August 2022 after more than five years as global CMO at OkCupid. Her exit leaves a vacancy at the top of marketing at a major consumer brand.",
+      "sources": [
+        "BestMediaInfo"
+      ],
+      "date": "2026-12-17",
+      "url": "https://bestmediainfo.com/mediainfo/advertising/top-advertising-marketing-and-media-news-headlines-of-today-december-17-2026-12917034",
+      "scores": {
+        "sports": "Very low",
+        "fashion": "Very low",
+        "marketing": "High"
+      }
+    },
+    {
+      "headline": "Autotrader named founding partner of Wrexham's new Kop stand",
+      "summary": "The Kop stand is expected to open in the 2027/28 football season. It is a naming-style partnership with a culturally high-profile club.",
+      "sources": [
+        "Campaign"
+      ],
+      "date": "2026-12-17",
+      "url": "https://www.campaignlive.co.uk/news/brands",
+      "scores": {
         "sports": "Medium",
         "fashion": "Very low",
         "marketing": "High"
       }
     },
     {
-      "headline": "Jones Road Beauty hires Nespresso's Jessica Padula as CMO",
-      "summary": "Padula joins in early January 2027 to set the beauty brand's multi-year marketing vision across brand, creative, influencer and growth. She previously held marketing roles at Nestlé Nespresso, Swarovski and Danone.",
+      "headline": "Porsche brings back the boy from its 2004 ad for a holiday sequel",
+      "summary": "Porsche reunited with the original actor to show what happened to the Porsche-obsessed kid over the next two decades. It is a nostalgia-led creative play.",
       "sources": [
-        "FashionNetwork"
+        "Ad Age"
       ],
-      "date": "2026-12-16",
-      "url": "https://ww.fashionnetwork.com/news/Jones-road-beauty-names-jessica-padula-chief-marketing-officer,1893649.html",
+      "date": "2026-12-17",
+      "url": "https://adage.com/creativity/work/aa-porsche-a-decade-or-two-in-between",
       "scores": {
         "sports": "Very low",
-        "fashion": "Low",
+        "fashion": "Very low",
+        "marketing": "High"
+      }
+    },
+    {
+      "headline": "Telstra and Android turn message bubbles into giant latex 'mates'",
+      "summary": "The 'Messages are now mates' campaign, by +61 and Bear Meets Eagle On Fire, brings green and blue message bubbles to life as giant latex characters. It is an unconventional, physical creative idea.",
+      "sources": [
+        "Campaign Brief"
+      ],
+      "date": "2026-12-17",
+      "url": "https://campaignbrief.com/",
+      "scores": {
+        "sports": "Very low",
+        "fashion": "Very low",
         "marketing": "High"
       }
     }
