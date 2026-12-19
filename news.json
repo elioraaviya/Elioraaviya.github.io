@@ -1,93 +1,92 @@
 {
-  "updated": "2026-12-18T10:53:05.174Z",
+  "updated": "2026-12-19T10:24:23.290Z",
   "intersection": [
     {
-      "headline": "Nike misses Q2 estimates as sales fall in all key markets, with Greater China down 32%",
-      "summary": "Revenue fell 11% to $11.02bn against $11.10bn expected, and earnings per share were 37 cents against 38 expected. Nike reaffirmed its full-year guidance, and CEO Elliott Hill said the company is prioritising quality of revenue over volume under its 'Full Stride Ahead' strategy. The results show how slow the turnaround at the world's biggest sportswear brand is.",
+      "headline": "Nike misses Q2 sales estimates as China slump hits a record, with Jordan and Sportswear still shrinking",
+      "summary": "Revenue fell 11% to about $11bn and net income fell to $543m. Greater China sales fell 29%, and Nike says no relief there until 2029. Performance sports revenue slipped 1% and Converse fell 27%. CEO Elliott Hill said restoring growth for Sportswear, Jordan and China will need more investment and time. BoF also reported a Nike hiring freeze and travel cuts on 18 December.",
       "sources": [
-        "CNBC",
-        "FashionNetwork",
-        "Business of Fashion"
+        "https://www.aol.com/articles/nike-misses-quarterly-revenue-estimates-211714000.html",
+        "https://sportico.com/business/commerce/2026/nike-sales-profits-slump-earnings-report-1234961126",
+        "https://fortune.com/2026/12/19/nike-turnaround-china-jordan-board/"
       ],
       "date": "2026-12-17",
-      "url": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html",
+      "url": "https://www.aol.com/articles/nike-misses-quarterly-revenue-estimates-211714000.html",
       "scores": {
         "sports": "Medium",
         "fashion": "High",
+        "marketing": "Medium"
+      }
+    },
+    {
+      "headline": "Nike honours Ken Griffey Jr. and Gary Payton with Air Griffey Max 1 'Seattle's Finest'",
+      "summary": "The shoe pairs two Seattle sporting icons and ties into the SuperSonics' planned NBA return in 2029-30. Hypebeast's coverage is dated within the last day and a half.",
+      "sources": [
+        "https://hypebeast.com/2026/12/nike-air-griffey-max-1-seattles-finest-release-info"
+      ],
+      "date": "2026-12-18",
+      "url": "https://hypebeast.com/2026/12/nike-air-griffey-max-1-seattles-finest-release-info",
+      "scores": {
+        "sports": "Medium",
+        "fashion": "Medium",
         "marketing": "Medium"
       }
     }
   ],
   "sports": [
     {
-      "headline": "Netflix wins exclusive US rights to the 2030 and 2034 men's World Cups",
-      "summary": "FIFA confirmed that Netflix has the exclusive English and Spanish rights in the US to all 104 matches of both tournaments. Variety reports the price at nearly $4bn, and Netflix outbid Fox. FIFA calls Netflix the first streamer to hold exclusive US rights to both the men's and women's World Cups. It is a major shift in how the sport reaches American audiences.",
+      "headline": "MLB lockout: holiday break narrows the window to save a full 2027 season",
+      "summary": "Front Office Sports leads its Dec. 18 edition with the MLB labor fight. It says the holiday break leaves less time to protect a full season. Of the stories found in the window, this had the most impact on a major league.",
       "sources": [
-        "FIFA",
-        "NBC News",
-        "Variety"
+        "https://frontofficesports.com/"
       ],
-      "date": "2026-12-17",
-      "url": "https://inside.fifa.com/en/news/netflix-2030-and-2034-editions-of-the-fifa-world-cup",
+      "date": "2026-12-18",
+      "url": "https://frontofficesports.com/",
       "scores": {
         "sports": "Very high",
-        "fashion": "Very low",
-        "marketing": "Medium"
-      }
-    },
-    {
-      "headline": "Etihad Airways becomes title sponsor of the BWF World Tour from 2027",
-      "summary": "Etihad takes over from HSBC in a four-year deal covering the 2027–2030 seasons. It builds on the airline's role as BWF's global airline partner since January 2025. The deal opens a new commercial chapter for the badminton circuit.",
-      "sources": [
-        "Sportsmint Media"
-      ],
-      "date": "2026-12-17",
-      "url": "https://sportsmintmedia.com/etihad-to-become-title-sponsor-of-bwf-world-tour-from-2027/",
-      "scores": {
-        "sports": "High",
-        "fashion": "Very low",
-        "marketing": "High"
-      }
-    },
-    {
-      "headline": "Texas Tech QB Thomas Castellanos wins court order against the NCAA, clearing him for the College Football Playoff",
-      "summary": "A temporary restraining order makes Castellanos eligible for Texas Tech's CFP game against Miami and the rest of the playoff. It settles a story that had put Texas Tech at risk of forfeiting.",
-      "sources": [
-        "Front Office Sports"
-      ],
-      "date": "2026-12-17",
-      "url": "https://frontofficesports.com/article/thomas-castellanos-court-order-texas-tech-run/",
-      "scores": {
-        "sports": "High",
         "fashion": "Very low",
         "marketing": "Low"
       }
     },
     {
-      "headline": "Lakers' contested $200m local TV deal with Charter",
-      "summary": "Sportico analyses the contested local media deal, coming four months after Joshua Kushner and Bob Iger agreed to buy the franchise for $12.5bn. Charter's challenge raises questions about the team's regional TV rights.",
+      "headline": "LA Orbit to carry girls' sport foundation on front of jerseys in LOVB's inaugural season",
+      "summary": "LOVB's pro women's volleyball team in Los Angeles has a partnership with the 1896 Foundation. Owner Alexis Ohanian created the foundation to support girls' sports. It will appear on the front of the team's jerseys for the whole inaugural season. This is an unusual use of shirt-front space in women's sport.",
       "sources": [
-        "Sportico"
+        "https://www.sportico.com/personalities/people/2026/sportico-transactions-moves-mergers-roundup-december-18-26-1234961118/"
       ],
-      "date": "2026-12-16",
-      "url": "https://www.sportico.com/",
+      "date": "2026-12-18",
+      "url": "https://www.sportico.com/personalities/people/2026/sportico-transactions-moves-mergers-roundup-december-18-26-1234961118/",
+      "scores": {
+        "sports": "High",
+        "fashion": "Low",
+        "marketing": "Medium"
+      }
+    },
+    {
+      "headline": "Gujarat sign Lotto and Punjab sign Reebok in new IPL kit deals",
+      "summary": "SportBusiness reports two new kit agreements for IPL franchises. Gujarat have agreed with Lotto and Punjab with Reebok.",
+      "sources": [
+        "https://sponsorship.sportbusiness.com/"
+      ],
+      "date": "2026-12-18",
+      "url": "https://sponsorship.sportbusiness.com/",
       "scores": {
         "sports": "Medium",
-        "fashion": "Very low",
+        "fashion": "Low",
         "marketing": "Medium"
       }
     }
   ],
   "fashion": [
     {
-      "headline": "Armani Foundation sells 15% of Armani Group to L'Oréal, EssilorLuxottica and heirs",
-      "summary": "The stake sale is framed as securing the group's 'total independence'. It is a major ownership development for one of the world's most important independent fashion houses.",
+      "headline": "Armani Foundation sells 15% stake to L'Oréal, EssilorLuxottica and Armani heirs",
+      "summary": "The Giorgio Armani Foundation announced the sale on 16 December, following the late designer's will. L'Oréal takes 10% and a board seat, the heirs 3% and EssilorLuxottica 2%. The group is reportedly valued at about €5.3bn. EssilorLuxottica also extended its eyewear licence to 2042. The foundation and heirs keep majority control.",
       "sources": [
-        "WWD",
-        "TheIndustry.fashion"
+        "https://www.theindustry.fashion/armani-secures-total-independence-with-15-stake-sale-to-loreal-essilorluxottica-and-heirs/",
+        "https://www.freemalaysiatoday.com/category/business/2026/12/17/giorgio-armani-foundation-sells-15-of-fashion-group-s-shares",
+        "https://wwd.com/business-news/business-features/giorgio-armani-foundation-loreal-essilorluxottica-heirs-sale-1239501527/"
       ],
       "date": "2026-12-17",
-      "url": "https://wwd.com/wwd-publications/digital-daily/2026-12-17-1239503140/",
+      "url": "https://www.theindustry.fashion/armani-secures-total-independence-with-15-stake-sale-to-loreal-essilorluxottica-and-heirs/",
       "scores": {
         "sports": "Very low",
         "fashion": "Very high",
@@ -95,14 +94,43 @@
       }
     },
     {
-      "headline": "Burberry opens its largest-ever brand exhibition in Shanghai to close its 170th anniversary year",
-      "summary": "'Ever Forward: The Archive on Stage' opened at West Bund Dome on 17 December and runs to 14 January 2027. It shows archive pieces including a 1917 trench coat, live craft demonstrations by the Castleford team, and coats embroidered with students from Donghua University. It is aimed at deepening Burberry's cultural ties in China.",
+      "headline": "Burberry opens its largest-ever exhibition in Shanghai for its 170th anniversary",
+      "summary": "'Ever Forward: The Archive on Stage' opened at West Bund Dome on 17 December and runs to 14 January 2027. It has six theatrical acts, a 1917 trench coat and live craft demonstrations. Burberry also worked with Donghua University students on reinterpreted outerwear. The show comes as the brand regains footing in China.",
       "sources": [
-        "Culted",
-        "WWD"
+        "https://wwd.com/fashion-news/fashion-features/burberry-takes-its-170-year-history-to-shanghai-1239501108/",
+        "https://www.scmp.com/magazines/style/fashion/fashion-news/article/3378399/burberry-celebrates-170-years-shakespeare-inspired-exhibition-shanghai",
+        "https://culted.com/fashion/burberry-is-bringing-170-years-of-fashion-to-shanghai/"
       ],
       "date": "2026-12-17",
-      "url": "https://culted.com/fashion/burberry-is-bringing-170-years-of-fashion-to-shanghai/",
+      "url": "https://wwd.com/fashion-news/fashion-features/burberry-takes-its-170-year-history-to-shanghai-1239501108/",
+      "scores": {
+        "sports": "Very low",
+        "fashion": "High",
+        "marketing": "Medium"
+      }
+    },
+    {
+      "headline": "Dario Vitale on the energy he's bringing to Emporio Armani",
+      "summary": "At BoF VOICES 2026 the first designer from outside Armani to take the creative reins spoke to Tim Blanks. He said he is in no rush to show. He also said talks about the role began with Giorgio Armani himself. Note: the URL is BoF's luxury news page, not the article page.",
+      "sources": [
+        "https://www.businessoffashion.com/topics/luxury/"
+      ],
+      "date": "2026-12-18",
+      "url": "https://www.businessoffashion.com/topics/luxury/",
+      "scores": {
+        "sports": "Very low",
+        "fashion": "High",
+        "marketing": "Low"
+      }
+    },
+    {
+      "headline": "Vogue Ireland to launch in September 2027",
+      "summary": "Irish luxury group Vyko will debut the title as part of a push to spotlight local fashion and culture. No editor-in-chief has been named yet. Note: the URL is BoF's latest-news page, not the article page.",
+      "sources": [
+        "https://www.businessoffashion.com/latest/"
+      ],
+      "date": "2026-12-18",
+      "url": "https://www.businessoffashion.com/latest/",
       "scores": {
         "sports": "Very low",
         "fashion": "High",
@@ -112,12 +140,27 @@
   ],
   "marketing": [
     {
-      "headline": "Philippe Krakowsky, architect of the IPG sale, retires as Omnicom co-COO",
-      "summary": "Krakowsky is stepping down from the co-COO role at Omnicom. He led the IPG sale, so this is a notable leadership change at the world's largest agency group.",
+      "headline": "OpenAI launches 'ChatGPT for Marketing' to take campaigns from brand guidelines to finished creative",
+      "summary": "The workspace follows ChatGPT for Sales by about a month. Early users, including Taboola's demand generation director, described big gains in speed. The same day Google, Meta and Displayce also pushed to automate more of the marketing process.",
       "sources": [
-        "Campaign"
+        "https://ppc.land/openai-takes-chatgpt-into-marketing-as-anthropic-exposes-390-army-job-ads/"
       ],
-      "date": "2026-12-16",
+      "date": "2026-12-18",
+      "url": "https://ppc.land/openai-takes-chatgpt-into-marketing-as-anthropic-exposes-390-army-job-ads/",
+      "scores": {
+        "sports": "Very low",
+        "fashion": "Very low",
+        "marketing": "Very high"
+      }
+    },
+    {
+      "headline": "WPP wins Kotex global creative account, adding to its Kimberly-Clark remit",
+      "summary": "The mandate sits alongside WPP's existing Huggies and Depend work for Kimberly-Clark. It comes weeks after the Kenvue deal closed. Note: the Campaign URL is its homepage, not the article page.",
+      "sources": [
+        "https://www.campaignlive.co.uk/",
+        "https://bestmediainfo.com/mediainfo/advertising/top-advertising-marketing-and-media-news-headlines-of-today-december-18-2026-12920268"
+      ],
+      "date": "2026-12-18",
       "url": "https://www.campaignlive.co.uk/",
       "scores": {
         "sports": "Very low",
@@ -126,13 +169,13 @@
       }
     },
     {
-      "headline": "Global hires former TikTok exec Stuart Flint as commercial chief",
-      "summary": "The media owner has recruited a senior TikTok executive to lead its commercial operation. It is a notable senior move in media and advertising.",
+      "headline": "Cadbury's Christmas ad leads for ad and brand recognition, data finds",
+      "summary": "Marketing Week reports that Lego leads on purchase intent and brand feel-good. Cadbury, a new contender in the Christmas race, pulls ahead on recognition. Note: the URL is Marketing Week's homepage, not the article page.",
       "sources": [
-        "Campaign"
+        "https://www.marketingweek.com/"
       ],
-      "date": "2026-12-17",
-      "url": "https://www.campaignlive.co.uk/news/media",
+      "date": "2026-12-18",
+      "url": "https://www.marketingweek.com/",
       "scores": {
         "sports": "Very low",
         "fashion": "Very low",
@@ -140,59 +183,18 @@
       }
     },
     {
-      "headline": "Tinder global CMO Melissa Hobley to leave after more than four years",
-      "summary": "Hobley joined Tinder in August 2022 after more than five years as global CMO at OkCupid. Her exit leaves a vacancy at the top of marketing at a major consumer brand.",
+      "headline": "GSMA appoints John Williams as Chief Marketing Officer",
+      "summary": "Williams took the CMO role on 15 December. He joined as Head of Marketing Strategy in June and became interim CMO in October. He spent more than 20 years at Verizon Business. He leads global marketing for the organisation that runs MWC.",
       "sources": [
-        "BestMediaInfo"
+        "https://techafricanews.com/2026/12/18/gsma-appoints-john-williams-chief-marketing-officer/",
+        "https://www.telecompaper.com/news/gsma-appoints-new-chief-marketing-officer--1592395"
       ],
-      "date": "2026-12-17",
-      "url": "https://bestmediainfo.com/mediainfo/advertising/top-advertising-marketing-and-media-news-headlines-of-today-december-17-2026-12917034",
+      "date": "2026-12-18",
+      "url": "https://techafricanews.com/2026/12/18/gsma-appoints-john-williams-chief-marketing-officer/",
       "scores": {
         "sports": "Very low",
         "fashion": "Very low",
-        "marketing": "High"
-      }
-    },
-    {
-      "headline": "Autotrader named founding partner of Wrexham's new Kop stand",
-      "summary": "The Kop stand is expected to open in the 2027/28 football season. It is a naming-style partnership with a culturally high-profile club.",
-      "sources": [
-        "Campaign"
-      ],
-      "date": "2026-12-17",
-      "url": "https://www.campaignlive.co.uk/news/brands",
-      "scores": {
-        "sports": "Medium",
-        "fashion": "Very low",
-        "marketing": "High"
-      }
-    },
-    {
-      "headline": "Porsche brings back the boy from its 2004 ad for a holiday sequel",
-      "summary": "Porsche reunited with the original actor to show what happened to the Porsche-obsessed kid over the next two decades. It is a nostalgia-led creative play.",
-      "sources": [
-        "Ad Age"
-      ],
-      "date": "2026-12-17",
-      "url": "https://adage.com/creativity/work/aa-porsche-a-decade-or-two-in-between",
-      "scores": {
-        "sports": "Very low",
-        "fashion": "Very low",
-        "marketing": "High"
-      }
-    },
-    {
-      "headline": "Telstra and Android turn message bubbles into giant latex 'mates'",
-      "summary": "The 'Messages are now mates' campaign, by +61 and Bear Meets Eagle On Fire, brings green and blue message bubbles to life as giant latex characters. It is an unconventional, physical creative idea.",
-      "sources": [
-        "Campaign Brief"
-      ],
-      "date": "2026-12-17",
-      "url": "https://campaignbrief.com/",
-      "scores": {
-        "sports": "Very low",
-        "fashion": "Very low",
-        "marketing": "High"
+        "marketing": "Medium"
       }
     }
   ]
